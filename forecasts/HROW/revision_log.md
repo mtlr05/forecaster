@@ -1,3 +1,17 @@
+# HROW forecast revision log — 5 December 2026 (America/Toronto)
+
+## Valuation update to v07 (15-year horizon)
+
+Trigger: 5 December 2026, “rerun the valuation, keep everything as is but extend the valuation to 15 years. Using only 10 when there are 7 explicit years creates a very abrupt fade.” The operating forecast is unchanged. All v06 prompt inputs are carried forward. Terminal growth was not set.
+
+v07 is `collab/valuation_request_v07.json`, sha256 `fa23fa16af3c3382fbbfe20003217ce0b188d9f10ea7a6076d00321ce3a02d4a`, and `collab/valuation_result_v07.json`, sha256 `8695d7d6f896c4f0e71309de47449ed2293e9b20e3449e07985d02c4ec822637`, run 5 December 2026 at 11:09 ET (America/Toronto) on Finagle commit `fd50e97984c3b7135cf0d17f665c4c115655f471` (the same commit as v06). The request is identical to v06 except `version` v07, `parent_version` v06, and a new prompt input `year` = 15. Value per share is $179.54 base, $217.69 bull and $103.83 bear, against the pinned $28.30 price on 15 November 2026. That is $22.43 / $30.35 / $14.70 a share above v06 ($157.11 / $187.34 / $89.13). Terminal growth remains the valuation default of 5.10%, the 10-year yield, not set by us. not_a_valuation is false and sanity_flags are empty. Validation warnings are unchanged from v06.
+
+The longer horizon delays the terminal value to FY2040E and fades next-period growth over eight extension years rather than three. The present value of FY2036E–FY2040E free cash flow to equity, net of replacing the earlier terminal value, accounts for most of the increase. A smaller part comes from lower near-term capital expenditure, because the reinvestment ramp is spread over more years, and from a slower fade in FY2034E–FY2035E. Terminal share of equity falls from 55.0% to 44.7%.
+
+The Valuation section, the Appendix A valuation tables, Appendix B tags D28, C32, C33 and P15, the run record, and the year statements through FY2040E were updated. The notebooks `collab/notebook_{base,bull,bear}_v07.py` are included. Forecast sections were not changed. This render is 45 pages and 43 figures, and no table splits across a page.
+
+---
+
 # HROW forecast revision log — 23 November 2026 (America/Toronto)
 
 ## Report rewritten to the current forecast-report skill
