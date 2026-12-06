@@ -2,7 +2,7 @@
 
 **Company Update: FY2026E–FY2032E Revenue and EBITDA Forecast**
 
-*15 November 2026, with the valuation as of 22 November 2026 (America/Toronto). US$ millions unless noted; per-share values in US$. This update includes a valuation but carries no rating or price target. The audit record is `forecast.md` and `forecast.json` in this folder, and the valuation result is `collab/valuation_result_v06.json`. Numbered sources are in Appendix B.*
+*15 November 2026, with the valuation as of 5 December 2026 (America/Toronto). US$ millions unless noted; per-share values in US$. This update includes a valuation but carries no rating or price target. The audit record is `forecast.md` and `forecast.json` in this folder, and the valuation result is `collab/valuation_result_v07.json`. Numbered sources are in Appendix B.*
 
 ---
 
@@ -68,7 +68,7 @@ The published FY2026E revenue outlook is the reaffirmed $350–365 range [G2]. T
 
 ■ **We put G-MELT in the FY2028E base at $10.5, rising to $146 in FY2032E, and YOCHIL at $1.71, rising to $27.4, because the company plans 2028 launches if the products are approved.** Both paths are unweighted and conditional. G-MELT runs from 60,000 units in a mid-2028 stub to 750,000 units from FY2031E, at $175 to $195 per unit. YOCHIL is a separate 3 mg midazolam tablet and uses a fraction of that year's IHEEZO units. A 2028 YOCHIL launch is tighter, because Phase 3 is still ahead. See G-MELT and YOCHIL.
 
-■ **We forecast FY2032E revenue of $1,760 and Adjusted EBITDA of $971, a 55.2% margin, because the workbook, the IHEEZO fade, and the G-MELT ramp compound on a cost base that already includes the 2026 commercial build.** Cash operating expenses are $293 in FY2027E and $392 in FY2032E. The 55.2% margin is far above the 20.2% and 22.7% margins reported for FY2024A and FY2025A, and the base is not capped for that gap. Melt approval cash of $87.2 would leave around a Q4 2027 decision, and the first commercial cash milestone of $10.0 falls in FY2030E. The base value is $157.11 a share against a $28.30 price. The cost bridge is in Forecast, the cash items are in Contingent payments, and the value is in Valuation.
+■ **We forecast FY2032E revenue of $1,760 and Adjusted EBITDA of $971, a 55.2% margin, because the workbook, the IHEEZO fade, and the G-MELT ramp compound on a cost base that already includes the 2026 commercial build.** Cash operating expenses are $293 in FY2027E and $392 in FY2032E. The 55.2% margin is far above the 20.2% and 22.7% margins reported for FY2024A and FY2025A, and the base is not capped for that gap. Melt approval cash of $87.2 would leave around a Q4 2027 decision, and the first commercial cash milestone of $10.0 falls in FY2030E. The base value is $179.54 a share against a $28.30 price. The cost bridge is in Forecast, the cash items are in Contingent payments, and the value is in Valuation.
 
 Figure 2 is the base case at the two actual years, the first two explicit years, and the last explicit year. FY2032E growth is vs. FY2031E.
 
@@ -622,17 +622,17 @@ The remaining Melt equity was acquired in November 2025 [A7][D8]. The milestone 
 
 ## 7. Valuation
 
-The valuation puts the base case at $157.11 a share against the $28.30 price on 15 November 2026, about 455% above (derived) [C30][A24][C31]. The result does not report the share of that value that is terminal, so that share is not stated [C30]. The bull is $187.34 and the bear is $89.13 [C30]. The builds are in Appendix A.
+The valuation puts the base case at $179.54 a share against the $28.30 price on 15 November 2026, about 534% above (derived) [C32][A24][C33]. Of that equity value, 44.7% is the present value of the terminal value at FY2040E (derived) [C33]. The bull is $217.69 and the bear is $103.83 [C32]. The builds are in Appendix A.
 
 ### Method
 
-The valuation discounts free cash flow to equity at the cost of equity [D27]. It takes explicit revenue and Adjusted EBITDA for FY2026E–FY2032E as given, seven years, and extends them by three, through FY2035E [C18][C30]. In the extension, revenue starts from next-period growth of 10.6% and fades toward terminal growth, and each extra dollar of revenue earns the 65.6% incremental margin off a 55.2% starting margin [S43][S44][C30]. A terminal value is added at the end of FY2035E [C30]. Terminal growth is the valuation's default of 5.10%, the 10-year yield on the 15 November price date. We do not set it [D27][A24]. Year-0 cash stays positive, and the low in the base is $59.0, so the case does not use a funding plug for negative cash [C30][P9].
+The valuation discounts free cash flow to equity at the cost of equity [D28]. It takes explicit revenue and Adjusted EBITDA for FY2026E–FY2032E as given, seven years, and extends them by eight, through FY2040E [C18][C32][P15]. We assume a 15-year horizon, because using only 10 years when there are 7 explicit years creates a very abrupt fade [P15]. In the extension, revenue starts from next-period growth of 10.6% and fades toward terminal growth, and each extra dollar of revenue earns the 65.6% incremental margin off a 55.2% starting margin [S43][S44][C32]. A terminal value is added at the end of FY2040E [C32]. Terminal growth is the valuation's default of 5.10%, the 10-year yield on the 15 November price date. We do not set it [D28][A24]. Year-0 cash stays positive, and the low in the base is $59.1, so the case does not use a funding plug for negative cash [C32][P9].
 
-We assume inflation passes through fully to the terminal reinvestment rate, which lowers terminal reinvestment and raises the value [P12][S47]. We assume the balance-sheet adjustments are funded with debt rather than cash, so year-0 cash stays at the FY2025 10-K figure of $72.9 and base year-0 debt rises from $250 to $364 [P13][A21][C30]. We also assume the cost of debt stays at 9.67% on the larger balance and that leverage moves to a 2.5x Debt/EBITDA target from FY2028E [P13][C30]. Borrowing up to that target is paid out to shareholders, so part of the value comes from the recapitalization rather than the operations [P13][C30].
+We assume inflation passes through fully to the terminal reinvestment rate, which lowers terminal reinvestment and raises the value [P12][S47]. We assume the balance-sheet adjustments are funded with debt rather than cash, so year-0 cash stays at the FY2025 10-K figure of $72.9 and base year-0 debt rises from $250 to $364 [P13][A21][C32]. We also assume the cost of debt stays at 9.67% on the larger balance and that leverage moves to a 2.5x Debt/EBITDA target from FY2028E [P13][C32]. Borrowing up to that target is paid out to shareholders, so part of the value comes from the recapitalization rather than the operations [P13][C32].
 
 ### Balance Sheet Adjustments
 
-Year-0 cash of $72.9 and the share count of 37.23 are the opening FY2025 figures, used as stated. The cash schedule is not applied to cash a second time [D27][C30][P13]. Year-0 debt is the FY2025 balance of $250 plus the absolute present value of the items below [P13][C30]. These dollars are outside EBITDA and are not in a later cash-flow year [S12][C19]. The TYRVAYA close cash is already paid, so its discount is 1 [C19]. No shares are issued [P9]. The bull and bear schedules are in Appendix A. Bull year-0 debt is $379 and bear year-0 debt is $338, on the same cash treatment [C30].
+Year-0 cash of $72.9 and the share count of 37.23 are the opening FY2025 figures, used as stated. The cash schedule is not applied to cash a second time [D28][C32][P13]. Year-0 debt is the FY2025 balance of $250 plus the absolute present value of the items below [P13][C32]. These dollars are outside EBITDA and are not in a later cash-flow year [S12][C19]. The TYRVAYA close cash is already paid, so its discount is 1 [C19]. No shares are issued [P9]. The bull and bear schedules are in Appendix A. Bull year-0 debt is $379 and bear year-0 debt is $338, on the same cash treatment [C32].
 
 <div class="fig" markdown="1">
 
@@ -649,13 +649,13 @@ Year-0 cash of $72.9 and the share count of 37.23 are the opening FY2025 figures
 | Opening debt (31 Dec 2025) | | | | | 250 | |
 | **Year-0 debt used** | | | | | **364** | |
 
-*Source: worked schedule in the valuation result [D27][C30]. Items [A23][A15][A18][S24][S34][C19][P9][P13]. Full precision: present values -30.00, -77.82, -6.61, total -114.434; opening cash 72.927; shares 37.229705; year-0 debt 364.434 [C30]. Discount is at the 10.60% cost of equity from 15 November 2026. May not sum due to rounding.*
+*Source: worked schedule in the valuation result [D28][C32]. Items [A23][A15][A18][S24][S34][C19][P9][P13]. Full precision: present values -30.00, -77.82, -6.61, total -114.434; opening cash 72.927; shares 37.229705; year-0 debt 364.434 [C32]. Discount is at the 10.60% cost of equity from 15 November 2026. May not sum due to rounding.*
 
 </div>
 
 ### Valuation inputs
 
-Figure 10 is the three cases. The judgments we set are the starting margin, the incremental margin, and next-period growth. The pass-through, the cash and debt treatment, the cost of debt, and the 2.5x target from FY2028E are stated assumptions [P11][P12][P13][S47]. Terminal growth, the cost of equity, the tax rate, and the terminal return are valuation defaults [D27].
+Figure 10 is the three cases. The judgments we set are the starting margin, the incremental margin, and next-period growth. The pass-through, the cash and debt treatment, the cost of debt, the 2.5x target from FY2028E, and the 15-year horizon are stated assumptions [P11][P12][P13][P15][S47]. Terminal growth, the cost of equity, the tax rate, and the terminal return are valuation defaults [D28].
 
 The incremental margin is set halfway between the FY2032E Adjusted EBITDA margin of 55.2% and that year's GAAP gross margin of 76.0%, because an extra dollar of revenue carries the product gross margin less some selling cost [S43]. That 65.6% is well above the reported history of low-20s margins [S43][A3]. Next-period growth is one more year of the same build: the workbook through December 2033 for VEVYE, the sheet's halving growth for IHEEZO, the same unit add for TRIESENCE, one more price step for G-MELT and YOCHIL, and the last step on the other lines [S44][P10].
 
@@ -665,28 +665,29 @@ The incremental margin is set halfway between the FY2032E Adjusted EBITDA margin
 
 | Input | Bull | Base | Bear | Basis |
 |---|---:|---:|---:|---|
-| Cost of equity | 10.60% | 10.60% | 10.60% | Valuation default [D27][A24] |
-| Cost of debt | 9.67% | 9.67% | 9.67% | Stated assumption [P13][C30] |
-| Tax rate | 21.0% | 21.0% | 21.0% | Valuation default [D27] |
-| Terminal growth | 5.10% | 5.10% | 5.10% | Valuation default; not set by us [D27][A24] |
-| Shares (adjusted) | 37.23 | 37.23 | 37.23 | Stated assumption; no new shares [P9][P11][C30] |
+| Cost of equity | 10.60% | 10.60% | 10.60% | Valuation default [D28][A24] |
+| Cost of debt | 9.67% | 9.67% | 9.67% | Stated assumption [P13][C32] |
+| Tax rate | 21.0% | 21.0% | 21.0% | Valuation default [D28] |
+| Terminal growth | 5.10% | 5.10% | 5.10% | Valuation default; not set by us [D28][A24] |
+| Shares (adjusted) | 37.23 | 37.23 | 37.23 | Stated assumption; no new shares [P9][P11][C32] |
 | Price (US$) | 28.30 | 28.30 | 28.30 | Stated assumption, 15 Nov 2026 [P11][A24] |
-| Debt, year 0 | 379 | 364 | 338 | Stated assumption: $250 plus the schedule [P13][C30] |
-| Cash, year 0 | 72.9 | 72.9 | 72.9 | Stated assumption: FY2025 cash, unreduced [P13][C30] |
+| Debt, year 0 | 379 | 364 | 338 | Stated assumption: $250 plus the schedule [P13][C32] |
+| Cash, year 0 | 72.9 | 72.9 | 72.9 | Stated assumption: FY2025 cash, unreduced [P13][C32] |
 | Starting margin | 57.7% | 55.2% | 45.1% | Forecast-file input [C18] |
 | Incremental margin | 67.2% | 65.6% | 60.7% | Judgment [S43] |
 | Next-period growth | 11.8% | 10.6% | 10.0% | Judgment [S44] |
-| Terminal WACC | 9.81% | 9.80% | 9.78% | Valuation output [C30] |
-| Terminal return on invested capital | 15.0% | 15.0% | 15.0% | Valuation default [D27] |
+| Terminal WACC | 9.81% | 9.81% | 9.79% | Valuation output [C32] |
+| Terminal return on invested capital | 15.0% | 15.0% | 15.0% | Valuation default [D28] |
 | Expected inflation | 2.24% | 2.24% | 2.24% | Stated assumption, 13 Nov 2026 [P11][D25] |
 | Inflation pass-through | 1 | 1 | 1 | Stated assumption [P12][S47] |
-| Debt / EBITDA target | 2.5x from FY2028E | 2.5x from FY2028E | 2.5x from FY2028E | Stated assumption [P13][C30] |
+| Debt / EBITDA target | 2.5x from FY2028E | 2.5x from FY2028E | 2.5x from FY2028E | Stated assumption [P13][C32] |
+| Valuation horizon | 15 years | 15 years | 15 years | Stated assumption [P15] |
 
-*Source: valuation result [D27][C30]; forecast file [C18][S43][S44]; stated assumptions [P9][P11][P12][P13][S47]. Full-precision year-0 debt is 378.628 / 364.434 / 337.514 [C30]. May not sum due to rounding.*
+*Source: valuation result [D28][C32]; forecast file [C18][S43][S44]; stated assumptions [P9][P11][P12][P13][P15][S47]. Full-precision year-0 debt is 378.628 / 364.434 / 337.514 [C32]. May not sum due to rounding.*
 
 </div>
 
-*Run record.* We assume the 15 November 2026 price of $28.30, the FY2025 share count, the 5.103% risk-free rate, year-0 interest of $24.2, and inflation of 2.24% as of 13 November 2026 [P11]. We assume the 15 November workbook for VEVYE and IHEEZO [P10], no year-0 equity raise [P9], an 8% VEVYE increment in the bull and a frozen December 2028 share in the bear [P8][S45], a full inflation pass-through [P12], and debt funding of the cash schedule at a 9.67% cost of debt with a 2.5x target from FY2028E [P13]. The result carries no sanity flag [C30]. It warns that average EBITDA growth is 80.2% in the base, with no acquisitions booked, and that the evidence mentions acquisitions the case does not include. For the base, that means no purchase price is deducted: TYRVAYA is already in the lines, and its $30 close cash is on the schedule [C30][C19][C20]. The filled defaults, the fetched market inputs, the version of the valuation process, and the earlier runs are in Appendix B [D27].
+*Run record.* We assume the 15 November 2026 price of $28.30, the FY2025 share count, the 5.103% risk-free rate, year-0 interest of $24.2, and inflation of 2.24% as of 13 November 2026 [P11]. We assume the 15 November workbook for VEVYE and IHEEZO [P10], no year-0 equity raise [P9], an 8% VEVYE increment in the bull and a frozen December 2028 share in the bear [P8][S45], a full inflation pass-through [P12], and debt funding of the cash schedule at a 9.67% cost of debt with a 2.5x target from FY2028E [P13]. We assume a 15-year valuation horizon, because using only 10 years when there are 7 explicit years creates a very abrupt fade [P15]. The result carries no sanity flag [C32]. It warns that average EBITDA growth is 80.2% in the base, with no acquisitions booked, and that the evidence mentions acquisitions the case does not include. For the base, that means no purchase price is deducted: TYRVAYA is already in the lines, and its $30 close cash is on the schedule [C32][C19][C20]. The filled defaults, the fetched market inputs, the version of the valuation process, and the earlier runs are in Appendix B [D28].
 
 ### Medium-term organic growth
 
@@ -740,7 +741,7 @@ The bull has its own next-year line build, in Figure 12, and growth of 11.8% (de
 
 ### Value bridge
 
-Figure 13 is the three cases. The spread is the operating cases: the bear freezes VEVYE share after December 2028, delays G-MELT, and gives YOCHIL no revenue in the window, so FY2032E Adjusted EBITDA is $560 against $971 in the base and $1,127 in the bull [C14][S21][S15][S32]. The result does not report the present value of explicit-period cash flows or the terminal value, so those rows are not filled [C30]. Equity value below is the value per share times the share count (derived). Year-0 cash is already the cash the valuation uses and is not added again [C31][P13].
+Figure 13 is the three cases. The spread is the operating cases: the bear freezes VEVYE share after December 2028, delays G-MELT, and gives YOCHIL no revenue in the window, so FY2032E Adjusted EBITDA is $560 against $971 in the base and $1,127 in the bull [C14][S21][S15][S32]. Equity value equals year-0 cash plus the present value of free cash flow to equity over FY2026E–FY2040E plus the present value of terminal equity at FY2040E, discounted at the 10.60% cost of equity (derived) [C33]. Year-0 cash is already in that total and is not added again [C33][P13].
 
 <div class="fig" markdown="1">
 
@@ -748,23 +749,23 @@ Figure 13 is the three cases. The spread is the operating cases: the bear freeze
 
 | | Bull | Base | Bear |
 |---|---:|---:|---:|
-| Present value of explicit-period cash flows | n/a (not reported) | n/a (not reported) | n/a (not reported) |
-| Terminal value | n/a (not reported) | n/a (not reported) | n/a (not reported) |
-| Terminal share of the total | n/a (not reported) | n/a (not reported) | n/a (not reported) |
-| Firm value (derived) | 7,353 | 6,214 | 3,656 |
+| Present value of explicit-period cash flows (derived) | 4,381 | 3,621 | 2,057 |
+| Terminal value, present (derived) | 3,651 | 2,990 | 1,736 |
+| Terminal share of equity (derived) | 45.0% | 44.7% | 44.9% |
+| Firm value (derived) | 8,483 | 7,049 | 4,203 |
 | Less year-0 debt | 379 | 364 | 338 |
-| Plus year-0 cash (not added again) | 72.9 | 72.9 | 72.9 |
-| Equity value (derived) | 6,975 | 5,849 | 3,318 |
-| **Value per share (US$)** | **187.34** | **157.11** | **89.13** |
-| vs. price (derived) | 562% | 455% | 215% |
+| Plus year-0 cash (already in equity; not added again) | 72.9 | 72.9 | 72.9 |
+| Equity value (derived) | 8,105 | 6,684 | 3,866 |
+| **Value per share (US$)** | **217.69** | **179.54** | **103.83** |
+| vs. price (derived) | 669% | 534% | 267% |
 
-*Source: valuation result [D27][C30]. Equity, firm value, and vs. price (derived) [C31]. Price [A24][P11]. Full-precision equity is 6,974.579 / 5,849.255 / 3,318.177, and firm value is equity plus year-0 debt [C31]. May not sum due to rounding.*
+*Source: valuation result [D28][C32]. Present values, equity, firm value, terminal share, and vs. price (derived) [C33]. Price [A24][P11]. Full-precision equity is 8,104.683 / 6,684.227 / 3,865.563, and firm value is equity plus year-0 debt [C33]. May not sum due to rounding.*
 
 </div>
 
 ### Base-case year statement
 
-Figure 14 is the base-case statement from FY2025A through FY2035E. The value per share of $157.11 is the result for the case and is not a row in the statement [C30]. The per-year value-per-share series is in Appendix B [C30]. Debt stays at $364 through FY2027E and then follows the 2.5x target, so the FY2028E increase is the step up to 2.5 times that year's EBITDA, and later borrowing is paid out [P13][C30]. Cash stays positive. The low is $59.0 in FY2026E [C30]. Capital expenditure is the valuation's reinvestment rule with a pass-through of 1. It rises from $0.9 in FY2025A to $234 in FY2032E, far above reported capital expenditure. Nine-month 2026 capital expenditure was $1.06 [A6][C30][S47]. Debt change and Debt/EBITDA are derived [C31].
+Figure 14 is the base-case statement from FY2025A through FY2040E. The value per share of $179.54 is the result for the case and is not a row in the statement [C32]. The per-year value-per-share series is in Appendix B [C32]. Debt stays at $364 through FY2027E and then follows the 2.5x target, so the FY2028E increase is the step up to 2.5 times that year's EBITDA, and later borrowing is paid out [P13][C32]. Cash stays positive. The low is $59.1 in FY2026E [C32]. Capital expenditure is the valuation's reinvestment rule with a pass-through of 1. It rises from $0.9 in FY2025A to $231 in FY2032E, far above reported capital expenditure. Nine-month 2026 capital expenditure was $1.06 [A6][C32][S47]. Debt change and Debt/EBITDA are derived [C33].
 
 <div class="fig" markdown="1">
 
@@ -776,18 +777,24 @@ Figure 14 is the base-case statement from FY2025A through FY2035E. The value per
 |---|---:|---:|---:|---:|---:|---:|
 | Revenue | 272 | 347 | 665 | 899 | 1,125 | 1,353 |
 | EBITDA | 61.9 | 42.5 | 217 | 371 | 535 | 692 |
+| Depreciation and amortization | 18.9 | 24.1 | 46.1 | 62.4 | 78.1 | 94.0 |
 | Stock-based compensation | 12.5 | 8.6 | 43.8 | 74.9 | 108 | 140 |
 | Interest | 24.2 | 35.2 | 35.2 | 35.2 | 89.7 | 129 |
+| Pretax income | 6.3 | -25.4 | 91.9 | 198 | 259 | 329 |
+| Tax | 3.8 | 0.0 | 19.3 | 41.6 | 54.5 | 69.2 |
 | Cash tax | 3.8 | 0.0 | 14.0 | 41.6 | 54.5 | 69.2 |
-| Capital expenditure | 0.9 | 12.6 | 62.4 | 99.2 | 135 | 171 |
+| NOL | 0.0 | 25.4 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Taxable income | 6.3 | 0.0 | 66.4 | 198 | 259 | 329 |
+| Capital expenditure | 0.9 | 12.4 | 61.5 | 97.7 | 133 | 168 |
 | Debt | 364 | 364 | 364 | 927 | 1,338 | 1,731 |
 | Debt change (derived) | — | 0.0 | 0.0 | 563 | 411 | 393 |
 | Debt / EBITDA (derived) | 5.9x | 8.6x | 1.7x | 2.5x | 2.5x | 2.5x |
-| Cash | 72.9 | 59.0 | 121 | 803 | 1,362 | 1,939 |
+| Cash | 72.9 | 59.1 | 122 | 806 | 1,367 | 1,946 |
+| Free cash flow to equity | 20.6 | -13.8 | 62.6 | 684 | 561 | 580 |
 | Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
-| WACC | 10.4% | 10.4% | 10.5% | 10.3% | 10.1% | 10.0% |
+| WACC | 10.4% | 10.5% | 10.5% | 10.3% | 10.2% | 10.1% |
 
-*Source: valuation result [D27][C30]. Debt change and Debt/EBITDA (derived) [C31]. FY2025A is year 0. Revenue and EBITDA through FY2032E are the forecast [C18]. May not sum due to rounding.*
+*Source: valuation result [D28][C32]. Debt change and Debt/EBITDA (derived) [C33]. FY2025A is year 0. Revenue and EBITDA through FY2032E are the forecast [C18]. May not sum due to rounding.*
 
 </div>
 
@@ -797,28 +804,63 @@ Figure 14 is the base-case statement from FY2025A through FY2035E. The value per
 
 | | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E |
 |---|---:|---:|---:|---:|---:|
-| Revenue | 1,582 | 1,760 | 1,946 | 2,117 | 2,264 |
-| EBITDA | 850 | 971 | 1,093 | 1,205 | 1,302 |
-| Stock-based compensation | 172 | 196 | 221 | 243 | 263 |
-| Interest | 167 | 206 | 235 | 264 | 291 |
-| Cash tax | 84.2 | 93.9 | 106 | 116 | 124 |
-| Capital expenditure | 206 | 234 | 264 | 290 | 313 |
-| Debt | 2,125 | 2,427 | 2,733 | 3,013 | 3,254 |
-| Debt change (derived) | 394 | 302 | 306 | 280 | 241 |
+| Revenue | 1,582 | 1,760 | 1,946 | 2,140 | 2,337 |
+| EBITDA | 850 | 971 | 1,093 | 1,220 | 1,349 |
+| Depreciation and amortization | 110 | 122 | 135 | 149 | 162 |
+| Stock-based compensation | 172 | 196 | 221 | 246 | 272 |
+| Interest | 167 | 206 | 235 | 264 | 295 |
+| Pretax income | 401 | 447 | 503 | 561 | 620 |
+| Tax | 84.2 | 93.9 | 106 | 118 | 130 |
+| Cash tax | 84.2 | 93.9 | 106 | 118 | 130 |
+| NOL | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Taxable income | 401 | 447 | 503 | 561 | 620 |
+| Capital expenditure | 203 | 231 | 260 | 289 | 320 |
+| Debt | 2,125 | 2,427 | 2,733 | 3,050 | 3,374 |
+| Debt change (derived) | 394 | 302 | 306 | 317 | 324 |
 | Debt / EBITDA (derived) | 2.5x | 2.5x | 2.5x | 2.5x | 2.5x |
-| Cash | 2,553 | 3,096 | 3,671 | 4,242 | 4,793 |
+| Cash | 2,564 | 3,110 | 3,689 | 4,307 | 4,963 |
+| Free cash flow to equity | 617 | 546 | 579 | 619 | 656 |
 | Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
-| WACC | 10.0% | 9.9% | 9.9% | 9.8% | 9.8% |
+| WACC | 10.0% | 10.0% | 10.0% | 9.9% | 9.9% |
 
-*Source: valuation result [D27][C30]. Debt change and Debt/EBITDA (derived) [C31]. May not sum due to rounding.*
+*Source: valuation result [D28][C32]. Debt change and Debt/EBITDA (derived) [C33]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Figure 14 (continued) – Base-case year statement, FY2036E–FY2040E (US$ millions unless noted)**
+
+| | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
+|---|---:|---:|---:|---:|---:|
+| Revenue | 2,537 | 2,736 | 2,933 | 3,123 | 3,303 |
+| EBITDA | 1,480 | 1,611 | 1,740 | 1,864 | 1,983 |
+| Depreciation and amortization | 176 | 190 | 204 | 217 | 229 |
+| Stock-based compensation | 299 | 325 | 351 | 376 | 400 |
+| Interest | 326 | 358 | 390 | 421 | 451 |
+| Pretax income | 679 | 738 | 795 | 851 | 903 |
+| Tax | 143 | 155 | 167 | 179 | 190 |
+| Cash tax | 143 | 155 | 167 | 179 | 190 |
+| NOL | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Taxable income | 679 | 738 | 795 | 851 | 903 |
+| Capital expenditure | 351 | 382 | 412 | 441 | 469 |
+| Debt | 3,701 | 4,028 | 4,350 | 4,661 | 4,958 |
+| Debt change (derived) | 328 | 327 | 322 | 312 | 297 |
+| Debt / EBITDA (derived) | 2.5x | 2.5x | 2.5x | 2.5x | 2.5x |
+| Cash | 5,653 | 6,371 | 7,113 | 7,872 | 8,641 |
+| Free cash flow to equity | 689 | 718 | 742 | 759 | 770 |
+| Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
+| WACC | 9.9% | 9.9% | 9.8% | 9.8% | 9.8% |
+
+*Source: valuation result [D28][C32]. Debt change and Debt/EBITDA (derived) [C33]. May not sum due to rounding.*
 
 </div>
 
 ### Caveats
 
-The 2.5x target from FY2028E pays new borrowing out to equity once the target is above the starting balance, so part of the value is that recapitalization [P13][C30]. Base debt stays at $364 through FY2027E, when Debt/EBITDA is 5.9x, 8.6x, and 1.7x, and then rises to $3,254 by FY2035E, at a cost of debt held at 9.67% [C30][P13][C31]. That rate is year-0 interest divided by the unadjusted $250 of 10-K debt. It is not reset as the balance grows. The 8.625% coupon, the 2030 maturity, and any refinancing are not modelled beyond it [A6][P13]. Year-0 debt and cash start from the FY2025 10-K and exclude the $50 of notes issued in March 2026 and their proceeds [A6][D27].
+The 2.5x target from FY2028E pays new borrowing out to equity once the target is above the starting balance, so part of the value is that recapitalization [P13][C32]. Base debt stays at $364 through FY2027E, when Debt/EBITDA is 5.9x, 8.6x, and 1.7x, and then rises to $4,958 by FY2040E, at a cost of debt held at 9.67% [C32][P13][C33]. That rate is year-0 interest divided by the unadjusted $250 of 10-K debt. It is not reset as the balance grows. The 8.625% coupon, the 2030 maturity, and any refinancing are not modelled beyond it [A6][P13]. Year-0 debt and cash start from the FY2025 10-K and exclude the $50 of notes issued in March 2026 and their proceeds [A6][D28].
 
-The result warns that average EBITDA growth is 80.2% in the base, 78.0% in the bull, and 68.7% in the bear, with no acquisitions booked [C30]. G-MELT and YOCHIL revenue, and the Melt approval cash, are unweighted and conditional on approval [S15][S32][S25]. The stock milestone of about 1.11 million shares is not in the share count. Samsung's net-sales milestones and the up to $70 of TYRVAYA milestones are not in cash [S12][C7][A8][C19]. The 65.6% incremental margin keeps margins rising after FY2032E [S43]. The reinvestment rule lifts capital expenditure far above Harrow's reported level, which lowers the value [C30][A6][S47]. The fetch of the breakeven series did not load, so inflation remains the pinned 2.24% print [D25][P11]. This report draws no rating or price target.
+The result warns that average EBITDA growth is 80.2% in the base, 78.0% in the bull, and 68.7% in the bear, with no acquisitions booked [C32]. G-MELT and YOCHIL revenue, and the Melt approval cash, are unweighted and conditional on approval [S15][S32][S25]. The stock milestone of about 1.11 million shares is not in the share count. Samsung's net-sales milestones and the up to $70 of TYRVAYA milestones are not in cash [S12][C7][A8][C19]. The 65.6% incremental margin keeps margins rising after FY2032E [S43]. The reinvestment rule lifts capital expenditure far above Harrow's reported level, which lowers the value [C32][A6][S47]. The fetch of the breakeven series did not load, so inflation remains the pinned 2.24% print [D25][P11]. This report draws no rating or price target.
 
 ---
 
@@ -836,7 +878,7 @@ The VEVYE path assumes the workbook's share gains, 1% monthly market growth, and
 
 Compounded products are not FDA-approved. A California license surrender is one state restriction already on the record [D2]. Further state action, observations at a compounding facility, or a larger shift of MKO users to branded G-MELT would change the compounding path [P3][S13].
 
-Coverage and out-of-pocket cost drive VEVYE and TYRVAYA. Medicare Part B reimbursement drives IHEEZO, TRIESENCE, and the biosimilars [D2]. Inflation rebates, 340B, and discarded-drug refunds apply to Part B products [D2]. Contract-manufacturer concentration and starting-material supply are named risks in the annual report [D2]. Leverage is real: $300 of 8.625% notes due 2030 sat against $75.3 of cash at 30 September, and $30 was paid for TYRVAYA after that date [A6][G14]. Melt approval cash of $87.2 could also come due around a decision [S12]. The valuation does not add a year-0 equity raise. Year-0 cash stays at the FY2025 figure of $72.9, and the added present value sits in debt rather than in a lower cash balance [P9][P13][C30].
+Coverage and out-of-pocket cost drive VEVYE and TYRVAYA. Medicare Part B reimbursement drives IHEEZO, TRIESENCE, and the biosimilars [D2]. Inflation rebates, 340B, and discarded-drug refunds apply to Part B products [D2]. Contract-manufacturer concentration and starting-material supply are named risks in the annual report [D2]. Leverage is real: $300 of 8.625% notes due 2030 sat against $75.3 of cash at 30 September, and $30 was paid for TYRVAYA after that date [A6][G14]. Melt approval cash of $87.2 could also come due around a decision [S12]. The valuation does not add a year-0 equity raise. Year-0 cash stays at the FY2025 figure of $72.9, and the added present value sits in debt rather than in a lower cash balance [P9][P13][C32].
 
 ---
 
@@ -936,7 +978,7 @@ The bear cost build differs from the base. The bull keeps the base cost build, s
 
 </div>
 
-In the bull case, year-0 cash stays at $72.9 and the share count stays at 37.23. Year-0 debt is $250 plus the absolute present value of the bull schedule. These dollars are outside EBITDA and are not in a later cash-flow year [A21][P9][P13][C30].
+In the bull case, year-0 cash stays at $72.9 and the share count stays at 37.23. Year-0 debt is $250 plus the absolute present value of the bull schedule. These dollars are outside EBITDA and are not in a later cash-flow year [A21][P9][P13][C32].
 
 <div class="fig" markdown="1">
 
@@ -954,11 +996,11 @@ In the bull case, year-0 cash stays at $72.9 and the share count stays at 37.23.
 | Opening debt (31 Dec 2025) | | | | | 250 | |
 | **Year-0 debt used** | | | | | **379** | |
 
-*Source: [D27][C30][A23][A15][A18][A20][S34][S38][C19][P13]. Full precision: present values -30.00, -77.82, -7.31, -13.49, total -128.628; year-0 debt 378.628 [C30]. May not sum due to rounding.*
+*Source: [D28][C32][A23][A15][A18][A20][S34][S38][C19][P13]. Full precision: present values -30.00, -77.82, -7.31, -13.49, total -128.628; year-0 debt 378.628 [C32]. May not sum due to rounding.*
 
 </div>
 
-In the bear case, year-0 cash stays at $72.9 and the share count stays at 37.23. Year-0 debt is $250 plus the absolute present value of the bear schedule [A21][P9][P13][C30].
+In the bear case, year-0 cash stays at $72.9 and the share count stays at 37.23. Year-0 debt is $250 plus the absolute present value of the bear schedule [A21][P9][P13][C32].
 
 <div class="fig" markdown="1">
 
@@ -974,11 +1016,11 @@ In the bear case, year-0 cash stays at $72.9 and the share count stays at 37.23.
 | Opening debt (31 Dec 2025) | | | | | 250 | |
 | **Year-0 debt used** | | | | | **338** | |
 
-*Source: [D27][C30][A23][A15][C19][P13]. Full precision: present values -30.00 and -57.51, total -87.514; year-0 debt 337.514 [C30]. May not sum due to rounding.*
+*Source: [D28][C32][A23][A15][C19][P13]. Full precision: present values -30.00 and -57.51, total -87.514; year-0 debt 337.514 [C32]. May not sum due to rounding.*
 
 </div>
 
-The bull and bear year statements below are the rows the result carries for those cases. The value per share is the result for the case and is not a row. The per-year series is in Appendix B [C30]. In the bear series, value per share falls from $105.86 in FY2027E to $104.58 in FY2028E. That dip is left as printed [C30].
+The bull and bear year statements below are the rows the result carries for those cases, from FY2025A through FY2040E. The value per share is the result for the case and is not a row. The per-year series is in Appendix B [C32].
 
 <div class="fig" markdown="1">
 
@@ -989,14 +1031,14 @@ The bull and bear year statements below are the rows the result carries for thos
 | | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E |
 |---|---:|---:|---:|---:|---:|---:|
 | Revenue | 272 | 359 | 700 | 967 | 1,240 | 1,493 |
-| EBITDA | 61.9 | 51.7 | 247 | 425 | 625 | 804 |
-| Capital expenditure | 0.9 | 14.6 | 68.6 | 111 | 154 | 194 |
+| EBITDA | 61.9 | 51.6 | 247 | 425 | 625 | 804 |
+| Capital expenditure | 0.9 | 14.4 | 67.7 | 109 | 152 | 192 |
 | Debt | 379 | 379 | 379 | 1,063 | 1,563 | 2,009 |
-| Debt change (derived) | — | 0.0 | 0.0 | 684 | 499 | 447 |
+| Debt change (derived) | — | 0.0 | 0.0 | 685 | 499 | 447 |
 | Debt / EBITDA (derived) | 6.1x | 7.3x | 1.5x | 2.5x | 2.5x | 2.5x |
-| Cash | 72.9 | 62.9 | 135 | 962 | 1,638 | 2,300 |
+| Cash | 72.9 | 63.1 | 137 | 965 | 1,643 | 2,307 |
 
-*Source: [D27][C30]. Debt change and Debt/EBITDA (derived) [C31]. May not sum due to rounding.*
+*Source: [D28][C32]. Debt change and Debt/EBITDA (derived) [C33]. May not sum due to rounding.*
 
 </div>
 
@@ -1006,15 +1048,33 @@ The bull and bear year statements below are the rows the result carries for thos
 
 | | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E |
 |---|---:|---:|---:|---:|---:|
-| Revenue | 1,735 | 1,954 | 2,184 | 2,393 | 2,569 |
-| EBITDA | 974 | 1,127 | 1,282 | 1,423 | 1,541 |
-| Capital expenditure | 233 | 267 | 304 | 337 | 365 |
-| Debt | 2,434 | 2,818 | 3,205 | 3,557 | 3,852 |
-| Debt change (derived) | 425 | 384 | 388 | 351 | 295 |
+| Revenue | 1,735 | 1,954 | 2,184 | 2,424 | 2,669 |
+| EBITDA | 974 | 1,127 | 1,282 | 1,443 | 1,608 |
+| Capital expenditure | 229 | 264 | 300 | 337 | 375 |
+| Debt | 2,434 | 2,818 | 3,205 | 3,608 | 4,020 |
+| Debt change (derived) | 425 | 384 | 388 | 403 | 413 |
 | Debt / EBITDA (derived) | 2.5x | 2.5x | 2.5x | 2.5x | 2.5x |
-| Cash | 2,978 | 3,647 | 4,356 | 5,057 | 5,725 |
+| Cash | 2,988 | 3,662 | 4,375 | 5,141 | 5,955 |
 
-*Source: [D27][C30][C31]. May not sum due to rounding.*
+*Source: [D28][C32][C33]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Bull-case year statement (continued), FY2036E–FY2040E (US$ millions unless noted)**
+
+| | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
+|---|---:|---:|---:|---:|---:|
+| Revenue | 2,917 | 3,164 | 3,405 | 3,636 | 3,852 |
+| EBITDA | 1,775 | 1,941 | 2,103 | 2,258 | 2,403 |
+| Capital expenditure | 414 | 453 | 490 | 526 | 560 |
+| Debt | 4,437 | 4,852 | 5,257 | 5,644 | 6,007 |
+| Debt change (derived) | 417 | 414 | 405 | 388 | 363 |
+| Debt / EBITDA (derived) | 2.5x | 2.5x | 2.5x | 2.5x | 2.5x |
+| Cash | 6,812 | 7,705 | 8,624 | 9,561 | 10,504 |
+
+*Source: [D28][C32][C33]. May not sum due to rounding.*
 
 </div>
 
@@ -1028,13 +1088,13 @@ The bull and bear year statements below are the rows the result carries for thos
 |---|---:|---:|---:|---:|---:|---:|
 | Revenue | 272 | 337 | 602 | 782 | 920 | 1,018 |
 | EBITDA | 61.9 | 35.3 | 170 | 286 | 375 | 435 |
-| Capital expenditure | 0.9 | 10.7 | 50.7 | 78.0 | 98.8 | 114 |
+| Capital expenditure | 0.9 | 10.6 | 49.8 | 76.5 | 96.9 | 111 |
 | Debt | 338 | 338 | 338 | 715 | 938 | 1,087 |
 | Debt change (derived) | — | 0.0 | 0.0 | 378 | 222 | 150 |
 | Debt / EBITDA (derived) | 5.5x | 9.6x | 2.0x | 2.5x | 2.5x | 2.5x |
-| Cash | 72.9 | 57.7 | 103 | 569 | 888 | 1,141 |
+| Cash | 72.9 | 57.9 | 104 | 572 | 892 | 1,148 |
 
-*Source: [D27][C30][C31]. May not sum due to rounding.*
+*Source: [D28][C32][C33]. May not sum due to rounding.*
 
 </div>
 
@@ -1044,15 +1104,33 @@ The bull and bear year statements below are the rows the result carries for thos
 
 | | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E |
 |---|---:|---:|---:|---:|---:|
-| Revenue | 1,126 | 1,240 | 1,365 | 1,479 | 1,579 |
-| EBITDA | 492 | 560 | 635 | 705 | 765 |
-| Capital expenditure | 130 | 147 | 166 | 183 | 198 |
-| Debt | 1,229 | 1,400 | 1,588 | 1,762 | 1,913 |
-| Debt change (derived) | 142 | 170 | 189 | 174 | 151 |
+| Revenue | 1,126 | 1,240 | 1,365 | 1,493 | 1,625 |
+| EBITDA | 492 | 560 | 635 | 713 | 793 |
+| Capital expenditure | 128 | 145 | 163 | 182 | 202 |
+| Debt | 1,229 | 1,400 | 1,588 | 1,783 | 1,983 |
+| Debt change (derived) | 142 | 170 | 189 | 195 | 199 |
 | Debt / EBITDA (derived) | 2.5x | 2.5x | 2.5x | 2.5x | 2.5x |
-| Cash | 1,397 | 1,697 | 2,033 | 2,368 | 2,692 |
+| Cash | 1,406 | 1,709 | 2,048 | 2,411 | 2,796 |
 
-*Source: [D27][C30][C31]. May not sum due to rounding.*
+*Source: [D28][C32][C33]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Bear-case year statement (continued), FY2036E–FY2040E (US$ millions unless noted)**
+
+| | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
+|---|---:|---:|---:|---:|---:|
+| Revenue | 1,758 | 1,891 | 2,022 | 2,150 | 2,273 |
+| EBITDA | 874 | 954 | 1,034 | 1,112 | 1,187 |
+| Capital expenditure | 221 | 241 | 260 | 279 | 298 |
+| Debt | 2,184 | 2,386 | 2,585 | 2,780 | 2,966 |
+| Debt change (derived) | 202 | 202 | 199 | 194 | 187 |
+| Debt / EBITDA (derived) | 2.5x | 2.5x | 2.5x | 2.5x | 2.5x |
+| Cash | 3,202 | 3,625 | 4,063 | 4,513 | 4,970 |
+
+*Source: [D28][C32][C33]. May not sum due to rounding.*
 
 </div>
 
@@ -1115,6 +1193,8 @@ Canonical tags only. Instance suffixes such as C10_1 in `forecast.json` distingu
 **D26** Valuation result for HROW, run 22 November 2026 at 20:49 UTC. The recorded commit is 377f177b4013e713fe7c4603962e5f883a67e298, and the checkout also held the uncommitted inflation pass-through. File `collab/valuation_result_v04.json` in this folder, with the case files and notebooks beside it (local file; no public URL). The request is `collab/valuation_request_v04.json`.
 
 **D27** Valuation results for HROW on 22 November 2026 at commit fd50e97984c3b7135cf0d17f665c4c115655f471. v05 (lam=1, cash-funded schedule, flagged not a valuation) is `collab/valuation_result_v05.json`, run at 21:33 ET; the v04 control on the same commit is `collab/valuation_result_v04_control.json`. v06 (lam=1, debt-funded schedule, 2.5x Debt/EBITDA from year 3) is `collab/valuation_result_v06.json`, run at 22:03 ET (America/Toronto), with the request `collab/valuation_request_v06.json`, sha256 8cad3282baaf7389837b3db6339d4db29c30fc60e7ca03f446108f2b150d757e, and the case files and notebooks beside it (local files; no public URL).
+
+**D28** Valuation result for HROW on 5 December 2026 at 11:09 ET (America/Toronto), commit fd50e97984c3b7135cf0d17f665c4c115655f471, already up to date after a fast-forward of the valuation checkout to origin/main. File `collab/valuation_result_v07.json`, sha256 8695d7d6f896c4f0e71309de47449ed2293e9b20e3449e07985d02c4ec822637, with the request `collab/valuation_request_v07.json`, sha256 fa23fa16af3c3382fbbfe20003217ce0b188d9f10ea7a6076d00321ce3a02d4a, whole-request hash 3b0f25adfd41c9ab4f51f1f7d59a231577cd6eb46bc3fa091f37f6de8198eed4, and the case files and notebooks beside it (local files; no public URL). v07 keeps the v06 operating path and prompt inputs and adds a 15-year horizon (P15). Terminal growth remains a valuation default of 0.05103, equal to the 10-year yield, source assumption, not set in the forecast or the request (C32). Defaults filled, without year: no net operating assets, no net operating loss, no distribution, no working-capital change, terminal growth, cost of equity, terminal return, and the tax rate. Fetched then replaced by the pinned prompt inputs: price 35.84 on 5 December 2026, risk-free 0.05076 on that date, inflation 0.02 because the FRED T10YIE fetch timed out, and shares 37.229705 from the 10-K.
 
 
 ### Actuals
@@ -1369,9 +1449,13 @@ No post-Q3 2026 consensus pull was taken. A pre-Q3 print is not used as a curren
 
 **C29** Valuation arithmetic (derived) from D26 rows: PV of FCFE = Σ FCFE_t / 1.10603^t for t = 1–10, and PV of terminal value = [terminal FCFE / (0.10603 − 0.05103)] / 1.10603^10. Base 3348.9 + 2444.6 = 5793.5, terminal share 42.2%; bull 3988.8 + 2922.8 = 6911.6, 42.3%; bear 1912.9 + 1372.6 = 3285.5, 41.8%. Value per share vs. price = value / 28.30 − 1: base +446%, bull +551%, bear +210%. Compared with the 15 November values in C25, the base is 154.50 − 149.78 = 4.72 a share, about 3%. Inputs: C28, C25, A24.
 
-**C30** Valuation outputs as printed in D27 on 22 November 2026, v06, commit fd50e97: value per share base 157.1125845943119, bull 187.3390897055385, bear 89.12714549267243 (FCFE equals DDM); not_a_valuation false in every case; sanity_flags empty; year-0 cash 72.927 in every case; year-0 debt 364.4342838591708 / 378.62794453974345 / 337.51446718581144; rd 0.09672 (prompt); lam 1 (prompt); debt.mode target, leverage 2.5, start_year 3; min cash 58.964958985787 / 62.908003555047955 / 57.73675189965847; terminal WACC (last-year WACC) 0.098048 / 0.098098 / 0.097815; shares 37.229705 in every case; price 28.30; cash-schedule present value, unchanged from v05, −114.4342838591708 / −128.62794453974342 / −87.51446718581147, discounted at re 0.10603 from 2026-11-15; year rows as in Figure 14 and the bull and bear year statements in Appendix A. Per-year value per share, which is not a row in those statements: base 157.11 / 171.98 / 188.56 / 190.22 / 195.37 / 200.59 / 205.36 / 212.56 / 219.66 / 227.60 / 236.94; bull 187.34 / 205.31 / 225.13 / 226.79 / 232.67 / 239.58 / 246.77 / 254.95 / 262.94 / 271.98 / 282.89; bear 89.13 / 96.82 / 105.86 / 104.58 / 107.10 / 111.65 / 116.63 / 120.93 / 124.72 / 128.95 / 133.92, FY2025A through FY2035E. The bear series falls from 105.86 in FY2027E to 104.58 in FY2028E; that dip is left as printed. v05 on the same commit, cash-funded, was 171.13952467729268 / 203.89197867182205 / 97.4769527622448 and was flagged not a valuation for negative cash. Validation warnings: average EBITDA growth 80.2% / 78.0% / 68.7% with no acquisitions, and forecast evidence mentions acquisitions but the case has none. The FRED T10YIE fetch timed out; inflation remains the pinned 0.0224. Inputs: D27, P11, P12, P13, S47.
+**C30** Valuation outputs as printed in D27 on 22 November 2026, v06, commit fd50e97: value per share base 157.1125845943119, bull 187.3390897055385, bear 89.12714549267243 (FCFE equals DDM); not_a_valuation false in every case; sanity_flags empty; year-0 cash 72.927 in every case; year-0 debt 364.4342838591708 / 378.62794453974345 / 337.51446718581144; rd 0.09672 (prompt); lam 1 (prompt); debt.mode target, leverage 2.5, start_year 3; min cash 58.964958985787 / 62.908003555047955 / 57.73675189965847; terminal WACC (last-year WACC) 0.098048 / 0.098098 / 0.097815; shares 37.229705 in every case; price 28.30; cash-schedule present value, unchanged from v05, −114.4342838591708 / −128.62794453974342 / −87.51446718581147, discounted at re 0.10603 from 2026-11-15; year rows as then printed through FY2035E in the prior report. Per-year value per share, which is not a row in those statements: base 157.11 / 171.98 / 188.56 / 190.22 / 195.37 / 200.59 / 205.36 / 212.56 / 219.66 / 227.60 / 236.94; bull 187.34 / 205.31 / 225.13 / 226.79 / 232.67 / 239.58 / 246.77 / 254.95 / 262.94 / 271.98 / 282.89; bear 89.13 / 96.82 / 105.86 / 104.58 / 107.10 / 111.65 / 116.63 / 120.93 / 124.72 / 128.95 / 133.92, FY2025A through FY2035E. The bear series falls from 105.86 in FY2027E to 104.58 in FY2028E; that dip is left as printed. v05 on the same commit, cash-funded, was 171.13952467729268 / 203.89197867182205 / 97.4769527622448 and was flagged not a valuation for negative cash. Validation warnings: average EBITDA growth 80.2% / 78.0% / 68.7% with no acquisitions, and forecast evidence mentions acquisitions but the case has none. The FRED T10YIE fetch timed out; inflation remains the pinned 0.0224. Inputs: D27, P11, P12, P13, S47.
 
 **C31** Valuation arithmetic (derived) from C30. Equity value = value per share × 37.229705 shares: base 5,849.255, bull 6,974.579, bear 3,318.177. Firm value = equity + year-0 debt: base 6,213.689, bull 7,353.207, bear 3,655.692. Value per share vs. price = value / 28.30 − 1: base +455%, bull +562%, bear +215%. v06 minus v04 (154.49667362283273 / 184.14972926641576 / 87.85383991041672): +2.616 / +3.189 / +1.273. v06 minus v05 (171.13952467729268 / 203.89197867182205 / 97.4769527622448): −14.027 / −16.553 / −8.350. Debt change is this year's debt minus the prior year's debt. Debt/EBITDA is that year's debt divided by that year's EBITDA. Inputs: C30, D26, D27, A24.
+
+**C32** Valuation outputs as printed in D28 on 5 December 2026, v07, commit fd50e97: value per share base 179.5401519652263, bull 217.69399771930148, bear 103.83008426123956 (FCFE equals DDM); not_a_valuation false in every case; sanity_flags empty; year 15 in every case; year-0 cash 72.927 in every case; year-0 debt 364.4342838591708 / 378.62794453974345 / 337.51446718581144; rd 0.09672 (prompt); lam 1 (prompt); debt.mode target, leverage 2.5, start_year 3; min cash 59.14494168383614 / 63.100449822774124 / 57.9223974307076; terminal WACC (last-year WACC) 0.098099 / 0.098142 / 0.097923; terminal growth 0.05103, source assumption, evidence "Terminal growth equals the 10-year yield," derived from rates.risk_free, the same value as in v06; cost of equity 0.10603, source assumption, 0.055 plus the 10-year yield; shares 37.229705 in every case; price 28.30; cash-schedule present value, unchanged from v06, −114.4342838591708 / −128.62794453974342 / −87.51446718581147, discounted at re 0.10603 from 2026-11-15; year rows as in Figure 14. Per-year value per share, which is not a row in that statement: base 179.54 / 196.78 / 215.96 / 220.49 / 228.80 / 237.49 / 246.09 / 257.51 / 269.27 / 281.20 / 293.40 / 305.99 / 319.14 / 333.06 / 347.98 / 364.21; bull 217.69 / 238.87 / 262.23 / 267.78 / 277.95 / 289.59 / 302.00 / 315.93 / 330.28 / 344.72 / 359.40 / 374.48 / 390.21 / 406.89 / 424.88 / 444.61; bear 103.83 / 113.08 / 123.82 / 124.40 / 128.97 / 135.78 / 143.26 / 150.31 / 157.13 / 164.04 / 171.08 / 178.33 / 185.87 / 193.81 / 202.28 / 211.44, FY2025A through FY2040E. Validation warnings, unchanged from v06: average EBITDA growth 80.2% / 78.0% / 68.7% with no acquisitions, and forecast evidence mentions acquisitions but the case has none. The FRED T10YIE fetch timed out; inflation remains the pinned 0.0224. Inputs: D28, P11, P12, P13, P15, S47.
+
+**C33** Valuation arithmetic (derived) from C32. Equity value = value per share × 37.229705 shares: base 6,684.226893, bull 8,104.683315, bear 3,865.563407. Firm value = equity + year-0 debt: base 7,048.661177, bull 8,483.311260, bear 4,203.077874. Value per share vs. price = value / 28.30 − 1: base +534%, bull +669%, bear +267%. Equity also equals year-0 cash 72.927 plus the present value of free cash flow to equity for t = 1–15 at the 10.60% cost of equity plus the present value of terminal equity at FY2040E, discounted 15 years at the same rate. That identity holds to rounding. Present value of those cash flows: base 3,620.861354, bull 4,381.179966, bear 2,056.560932. Present value of terminal equity: base 2,990.438539, bull 3,650.576349, bear 1,736.075475. Terminal share of equity: base 44.74%, bull 45.04%, bear 44.91%. v07 minus v06 (157.1125845943119 / 187.3390897055385 / 89.12714549267243): +22.427567 / +30.354908 / +14.702939. Debt change is this year's debt minus the prior year's debt. Debt/EBITDA is that year's debt divided by that year's EBITDA. Inputs: C32, C30, D28, A24.
 
 
 ### Prompt / task overrides
@@ -1403,6 +1487,8 @@ No post-Q3 2026 consensus pull was taken. A pre-Q3 print is not used as a curren
 **P13** Prompt [P], David May, 22 November 2026: "rather than reduce cash for these adjustments, increase debt. Then after use the method to run to a target leverage of 2.5x, starting in year 3." and, answering the choice of method, "Add the present value to debt and keep rd at 9.67%." Year-0 cash stays at the FY2025 10-K figure of 72.927 with includes_adjustments true. Year-0 debt is 250 plus the absolute present value of that scenario's cash_share_adjustments as computed in v05 at re 0.10603 from 15 November 2026. The cost of debt is held at 0.09672. Request `collab/valuation_request_v06.json`. (chat and card t242s879, n/a.)
 
 **P14** Prompt [P], David May, 22 November 2026: "Yes", approving an update of the report's valuation section and PDF to v06. (chat, n/a.)
+
+**P15** Prompt [P], 5 December 2026: "rerun the valuation, keep everything as is but extend the valuation to 15 years. Using only 10 when there are 7 explicit years creates a very abrupt fade." Request `collab/valuation_request_v07.json`. Path `year`, value 15, applied to the base, the bull, and the bear. Terminal growth was not set. (chat, n/a.)
 
 
 ### Not verified
