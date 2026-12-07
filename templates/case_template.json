@@ -34,7 +34,7 @@
   },
   "forecast.dwc.mode": {
     "value": null,
-    "note": "zero or path. Silence is an assumption and has to be labeled. path needs one value per year, including the baseline."
+    "note": "zero, path, or revenue. Finagle's default is revenue when year-0 working capital loads, and zero otherwise. revenue holds that balance at its share of revenue. path needs one value per year, including the baseline. Silence is an assumption and has to be labeled."
   },
   "distribution.mode": {
     "value": null,

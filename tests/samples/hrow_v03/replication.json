@@ -35,6 +35,13 @@
       "applies_to": ["base", "bull", "bear"],
       "quote": "replication only: pinned v03 inflation pass-through of zero",
       "date": "2026-11-15"
+    },
+    {
+      "path": "forecast.dwc.mode",
+      "value": "zero",
+      "applies_to": ["base", "bull", "bear"],
+      "quote": "replication only: working-capital mode used in the v03 run",
+      "date": "2026-11-15"
     }
   ]
 }

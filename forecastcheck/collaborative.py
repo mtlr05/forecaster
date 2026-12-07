@@ -17,6 +17,7 @@ FINAGLE_DETERMINED = (
     "rates.re",
     "rates.gt",
     "rates.inflation",
+    "baseline.wc",
 )
 
 # forecast.json ``finagle`` keys, and the request paths they match.
@@ -288,7 +289,7 @@ def render_valuation_section(result, request):
     fetched = (result or {}).get("fetched") or {}
     if fetched:
         lines.append(
-            "Fetched price %s on %s, risk-free rate %s on %s, inflation %s on %s (%s), shares %s (%s)."
+            "Fetched price %s on %s, risk-free rate %s on %s, inflation %s on %s (%s), shares %s (%s), working capital %s (%s), working-capital change %s (%s)."
             % (
                 _fmt(fetched.get("price")),
                 fetched.get("price_date"),
@@ -299,6 +300,10 @@ def render_valuation_section(result, request):
                 fetched.get("inflation_source"),
                 _fmt(fetched.get("shares")),
                 fetched.get("shares_source"),
+                _fmt(fetched.get("wc")),
+                fetched.get("wc_source"),
+                _fmt(fetched.get("dwc")),
+                fetched.get("dwc_source"),
             )
         )
         lines.append("")

@@ -131,6 +131,9 @@ def _fetched(case):
     shares = market.get("shares") if isinstance(market.get("shares"), dict) else {}
     risk_free = rates.get("risk_free") if isinstance(rates.get("risk_free"), dict) else {}
     inflation = rates.get("inflation") if isinstance(rates.get("inflation"), dict) else {}
+    baseline = case.get("baseline") or {}
+    wc = baseline.get("wc") if isinstance(baseline.get("wc"), dict) else {}
+    dwc = baseline.get("dwc") if isinstance(baseline.get("dwc"), dict) else {}
     return {
         "price": price.get("value"),
         "price_date": price.get("as_of"),
@@ -141,6 +144,10 @@ def _fetched(case):
         "inflation_source": inflation.get("source"),
         "shares": shares.get("value"),
         "shares_source": shares.get("source"),
+        "wc": wc.get("value"),
+        "wc_source": wc.get("source"),
+        "dwc": dwc.get("value"),
+        "dwc_source": dwc.get("source"),
     }
 
 

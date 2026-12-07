@@ -21,13 +21,18 @@ co = cmp.company(
     year=year, dividend=dividend,
 )
 
+# FY2025 10-K. AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0).
+# Short-term investments and current debt were not in the filing. dwc0 is that balance minus 2024-12-31.
+wc0 = 42.521
+dwc0 = -8.54
+
 n = year + 1
 financials = {
     'date': '2025-12-31',
     'revenue': [272.303, 347.06600002266305, 664.5620000968172, 898.6890003395662, 1125.3910006425767, 1353.3400011887072, 1582.0680015563107, 1759.7010020465077],  # leave [0] if forecast_ebitda is commented; that call overwrites it
     'ebitda': [61.923],  # TTM only, or a full list of year + 1 values
     'capex': [0.887],
-    'dwc': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    'dwc': [dwc0],
     'sbc': [12.502],
     'tax': [3.771],
     'da': [18.906],
@@ -57,6 +62,7 @@ gsnext = 0.106135
 co.forecast_ebitda(ebitda_ttm, gf, financials, me=me, mc=mc, gsnext=gsnext)
 
 co.forecast_sbc(sbc_f=[12.502], financials=financials)
+co.forecast_dwc(dwc_f=[dwc0], financials=financials, wc0=wc0)
 # method omitted: 1 when revenue was forecast, 2 when revenue stays 0.
 co.forecast_capex(capex_f=[0.887], method=1, lam=1, inflation=0.0224, financials=financials)
 
