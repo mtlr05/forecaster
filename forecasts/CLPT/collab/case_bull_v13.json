@@ -1,0 +1,332 @@
+{
+ "path": "ebitda",
+ "ticker": "CLPT",
+ "year": 15,
+ "market": {
+  "shares": {
+   "value": 32.05,
+   "source": "prompt",
+   "evidence": "David 2026-10-31: \"Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1.\" 32.05M shares (32,054,268 at 21 Oct 2026, after 1,530,000 ATM shares), as in CLPT v12. Price is not pinned; Finagle fetches it live. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "price": {
+   "value": 7.01,
+   "source": "yahoo",
+   "evidence": "info.previousClose",
+   "as_of": "2026-12-12",
+   "currency": "USD"
+  }
+ },
+ "rates": {
+  "risk_free": {
+   "value": 0.04929,
+   "source": "yahoo",
+   "evidence": "^TNX info.previousClose 4.929 on 2026-12-12, percent divided by 100",
+   "as_of": "2026-12-12"
+  },
+  "re": {
+   "value": 0.10429,
+   "source": "assumption",
+   "evidence": "0.055 plus the 10-year yield.",
+   "derived_from": [
+    "rates.risk_free"
+   ]
+  },
+  "gt": {
+   "value": 0.04929,
+   "source": "assumption",
+   "evidence": "Terminal growth equals the 10-year yield.",
+   "derived_from": [
+    "rates.risk_free"
+   ]
+  },
+  "roict": {
+   "value": 0.25,
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" Terminal ROIC 25%, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "inflation": {
+   "value": 0.0209,
+   "source": "prompt",
+   "evidence": "David 2026-12-12: \"Yes to all of those suggested modifications. Why did you revert the version numbering?\" David, 12 December 2026, approved pinning rates.inflation = 0.0209, the FRED 10-year breakeven (T10YIE) of 2.09 percent on 11 December 2026, in all three scenarios, because FRED timed out in Finagle's build_baseline for v01 and inflation fell back to 0.02. The Finagle bot fetched this FRED value outside the v01 run and recorded it in valuation_result_v01.json. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+   "as_of": "2026-12-11"
+  },
+  "lam": {
+   "value": 1,
+   "source": "prompt",
+   "evidence": "David 2026-12-12: \"Update the CLPT valuation too. I am curious how the base case changes with the updates to forecasting Capex and working capital. Use lam=1 and N=15.\" Inflation pass-through 1, the Bradley-Jarrell reinvestment rate. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "t": {
+   "value": 0.21,
+   "source": "assumption",
+   "evidence": "US federal statutory tax rate. No marginal rate was stated."
+  },
+  "rd": {
+   "value": 0.092,
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" Cost of debt 9.2%, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  }
+ },
+ "baseline": {
+  "date": {
+   "value": "2025-12-31",
+   "source": "10k",
+   "evidence": "Period end of the latest 10-K.",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "note": "Period end of the latest 10-K."
+  },
+  "revenue": {
+   "value": 36.971,
+   "source": "10k",
+   "evidence": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "ebitda": {
+   "value": -15.17,
+   "source": "10k",
+   "evidence": "OperatingIncomeLoss, DepreciationDepletionAndAmortization, ShareBasedCompensation",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Operating income plus depreciation and amortization plus stock-based compensation."
+  },
+  "capex": {
+   "value": 0.522,
+   "source": "10k",
+   "evidence": "PaymentsToAcquirePropertyPlantAndEquipment",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Positive cash outflow."
+  },
+  "da": {
+   "value": 0.814,
+   "source": "10k",
+   "evidence": "DepreciationDepletionAndAmortization",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "tax": {
+   "value": 0.055,
+   "source": "10k",
+   "evidence": "IncomeTaxExpenseBenefit",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "interest": {
+   "value": 2.388,
+   "source": "yahoo",
+   "evidence": "Interest Expense",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Interest expense, as a positive number."
+  },
+  "sbc": {
+   "value": 8.18,
+   "source": "10k",
+   "evidence": "ShareBasedCompensation",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "debt": {
+   "value": 49.077,
+   "source": "10k",
+   "evidence": "LongTermDebt",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "LongTermDebt plus short-term borrowings and commercial paper. DebtCurrent and LongTermDebtCurrent were not added, because they are often already inside LongTermDebt."
+  },
+  "cash": {
+   "value": 67.923,
+   "source": "prompt",
+   "evidence": "David 2026-10-31: \"Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1.\" FY2025A 10-K cash 45.923 + 22.0 of Q3 2026 ATM net proceeds = 67.923, as in CLPT v12. Stated as the opening figure. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "gross_margin": {
+   "value": 0.6137783668280545,
+   "source": "10k",
+   "evidence": "us-gaap:GrossProfit / revenue",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "note": "Gross profit 22.692 million divided by revenue 36.971 million."
+  },
+  "wc": {
+   "value": 6.912,
+   "source": "10k",
+   "evidence": "AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0)",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+  },
+  "dwc": {
+   "value": 4.006,
+   "source": "10k",
+   "evidence": "AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0) minus AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0)",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Year-0 working capital minus the prior-year balance at 2024-12-31."
+  },
+  "ebitda_definition": {
+   "value": "before_sbc",
+   "source": "10k",
+   "evidence": "last_10k adds stock-based compensation back to EBITDA"
+  },
+  "nol": {
+   "value": 258.2,
+   "source": "prompt",
+   "evidence": "David 2026-12-12: \"Yes to all of those suggested modifications. Why did you revert the version numbering?\" David, 12 December 2026, approved restoring baseline.nol = 258.2, the federal net operating loss carryforwards of approximately $258.2 million at 31 December 2025 in the FY2025 Form 10-K, in all three scenarios, as in CLPT v12 (run_finagle.py, source 10k). v01 left it at Finagle's default of 0. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "noa": {
+   "value": 0,
+   "source": "assumption",
+   "evidence": "No non-operating assets were stated."
+  }
+ },
+ "forecast": {
+  "margin_path": {
+   "me": {
+    "value": 0.44801246837039105,
+    "source": "prompt",
+    "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" bull: FY2031E EBITDA / FY2031E revenue = 224.966867 / 502.14421, the end of the six-year explicit window, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+   },
+   "mc": {
+    "value": 0.55,
+    "source": "assumption",
+    "evidence": "Forecaster [S] cite: S17 Incremental EBITDA per incremental revenue dollar after FY32: procedure GM 70% less 10% specialists, blended with core."
+   },
+   "gsnext": {
+    "value": 0.15,
+    "source": "prompt",
+    "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" bull: sales growth 15% in FY2032E, the first year after the explicit window, fading to terminal growth by FY2040E, as in CLPT v12. Replaces the forecast.json gsnext. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+   }
+  },
+  "dwc": {
+   "mode": {
+    "value": "revenue",
+    "source": "assumption",
+    "evidence": "Working capital held at its year-0 share of revenue.",
+    "derived_from": [
+     "baseline.wc"
+    ]
+   }
+  },
+  "sales_growth": {
+   "value": [
+    0.352411,
+    0.554,
+    1.154157,
+    0.699184,
+    0.368315,
+    0.290338
+   ],
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" bull: explicit revenue growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "ebitda_growth": {
+   "value": [
+    0.511271,
+    -0.507308,
+    -4.431097,
+    1.656541,
+    0.568941,
+    0.392705
+   ],
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" bull: explicit EBITDA growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "ebitda_basis": {
+   "value": "total",
+   "source": "assumption",
+   "evidence": "Forecaster [C] cite: C11 EBITDA basis total; no deal after year 0 (forecast.json finagle.ebitda_basis)."
+  },
+  "acquisition_disclosure": {
+   "status": {
+    "value": "none",
+    "source": "assumption",
+    "evidence": "Forecaster [C] cite: C11 No acquisition after year 0 is forecast (forecast.json finagle.acquisition_disclosure.status)."
+   }
+  },
+  "sbc": {
+   "value": [
+    8.18,
+    8.0,
+    8.0,
+    8.0,
+    9.945717209159552,
+    11.891434418319106,
+    13.837151627478658,
+    15.782868836638212,
+    17.728586045797762,
+    19.674303254957316,
+    21.62002046411687,
+    23.565737673276423,
+    25.511454882435974,
+    27.457172091595528,
+    29.402889300755078,
+    31.34860650991463
+   ],
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" bull SBC dollar path from CLPT v12 case_bull_v12.json, 16 values, index 0 = FY2025A 8.18 (2025 10-K) through FY2040E. Full list with source prompt, so it is kept. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  }
+ },
+ "debt": {
+  "mode": {
+   "value": "target",
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" Target Debt/EBITDA policy, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "leverage": {
+   "value": 2.0,
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" 2.0x Debt/EBITDA target, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "start_year": {
+   "value": 3,
+   "source": "prompt",
+   "evidence": "David 2026-10-26: \"David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.\" First forecast year with positive EBITDA in the CLPT v12 base and bull runs (year 3 = FY2028E). Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "values": {
+   "value": [
+    49.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077
+   ],
+   "source": "prompt",
+   "evidence": "David 2026-10-31: \"Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1.\" Baseline 49.077 (2025 10-K LongTermDebt) + 50 draw in 2026 - 25 repaid after the Q3 2026 ATM = FY2026E debt 74.077, held until the 2.0x target applies, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  }
+ },
+ "distribution": {
+  "mode": {
+   "value": "none",
+   "source": "assumption",
+   "evidence": "No distribution was stated."
+  }
+ }
+}

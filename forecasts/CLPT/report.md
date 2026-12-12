@@ -2,7 +2,7 @@
 
 ## Company Update: FY2026E–FY2031E Revenue and EBITDA Forecast
 
-*October 31, 2026. US$ millions unless stated. Scenario forecast: it assumes uniQure's AMT-130 and Bayer/BlueRock's bemdaneprocel are approved, counts every one-time Parkinson's cell/gene therapy procedure as one class delivered on ClearPoint's platform, and prices every procedure at $20k, as requested. AMT-130 volume follows ClearPoint's stated capacity; Parkinson's volume ramps over three years to modelled class demand. The explicit forecast ends at FY2031E; after that only Finagle's valuation fade is shown (Section 7). It includes a Finagle discounted-cash-flow valuation but carries no rating. The valuation reflects ClearPoint's Q3 2026 at-the-market (ATM) share sales through the share count (32.05M), opening cash (+$22M) and FY2026E debt ($74.1M). Every tag resolves in Appendix B. Appendix C sets out the Parkinson's eligible-pool model behind the Parkinson's class line. Appendix D sets out the treatable-pool accounting that the Parkinson's, AMT-130 and partner demand models share. Appendix E applies it to AMT-130 patient demand. Appendix F lists ClearPoint's partner programs; outside the Parkinson's class and AMT-130 they are not in the forecast. Appendix G describes the method.*
+*October 31, 2026. US$ millions unless stated. Scenario forecast: it assumes uniQure's AMT-130 and Bayer/BlueRock's bemdaneprocel are approved, counts every one-time Parkinson's cell/gene therapy procedure as one class delivered on ClearPoint's platform, and prices every procedure at $20k, as requested. AMT-130 volume follows ClearPoint's stated capacity; Parkinson's volume ramps over three years to modelled class demand. The explicit forecast ends at FY2031E; after that only the valuation fade is shown (Section 7). It includes a discounted-cash-flow valuation dated 12 December 2026 but carries no rating. The valuation reflects ClearPoint's Q3 2026 at-the-market (ATM) share sales through the share count (32.05M), opening cash (+$22M) and FY2026E debt ($74.1M). Every tag resolves in Appendix B. Appendix C sets out the Parkinson's eligible-pool model behind the Parkinson's class line. Appendix D sets out the treatable-pool accounting that the Parkinson's, AMT-130 and partner demand models share. Appendix E applies it to AMT-130 patient demand. Appendix F lists ClearPoint's partner programs; outside the Parkinson's class and AMT-130 they are not in the forecast. Appendix G describes the method.*
 
 ---
 
@@ -16,9 +16,10 @@
 
 ■ **One-time Parkinson's cell/gene therapy procedures (the class, all on ClearPoint's platform) ramp over three years from the FY2029E launch to class demand: about 3,900 in FY2029E, 7,600 in FY2030E and 11,100 in FY2031E [S31][S62][S63][S64][C40] ★.** We size demand for the whole class of one-time Parkinson's cell and gene therapies from published prevalence, label-style eligibility (levodopa-responsive, at least four years since diagnosis, motor complications, no dementia, fit for surgery) and a stock-and-flow pool (Appendix C) [A30][C42]. About 180,000 US patients are medically eligible in FY2026E, 16% of PD [C42]. DBS and one-time therapy are not treated as mutually exclusive: trials exclude patients who have had DBS, but that is an entry rule and we found no biological or safety reason for it, so these patients stay in the pool [S44][A41]–[A43] ★. About 3,990 eligible patients receive DBS each year, 2.2% of the pool [A10][C49]. We assume 6% of the pool a year would receive a one-time, potentially disease-modifying therapy from FY2029E, about 2.7 times the DBS rate. DBS continues alongside and is not deducted [S45] ★. Class demand is about 11,800 in the launch year, eases to about 10,800 in FY2033E–35E as the backlog is drawn down, then rises with the pool to 11,500 in FY2040E [C40]; the post-FY2031E path is demand context only, as the valuation fades revenue growth from FY2032E [P3]. Volume reaches demand in FY2031E. The three-year ramp is David's judgment that it also gives time for other Parkinson's therapies to be approved [S64] ★. Running 11,100 Parkinson's procedures a year needs about 74 centres at 3 cases a week, far beyond the 20–30 centres management talks about, an aggressive judgment [S43][G7] ★. We treat all one-time PD cell/gene procedures as one class on ClearPoint's platform (100% share, David's view) [S62][S63] ★. The bull treats 8% of the pool a year on the same ramp, giving 14,300 procedures in FY2031E [S59][C46] ★; bull revenue by line is in Figure 5b. The bear excludes patients who have had DBS, as trials do (pool about 138,000), and is limited by a capacity ramp after a 2030 approval, reaching 2,500 procedures in FY2031E [S22][S43][C55]. AMT-130 is unchanged at 3,000 a year from FY2030E [S30].
 
-■ **Finagle values the shares at $62.70 in the base case vs. a $9.25 price (derived) [C56][C59].** The bull case gives $84.74 and the bear $14.47 [C57][C58]. The values are on 32.05M shares and already include ClearPoint's Q3 2026 ATM sales of 1,530,000 shares for $22.0M net [A44]. The model carries the issuance through the share count, $22M more opening cash and FY2026E debt of $74.1M, $25M lower than before, so no separate dilution allowance is applied [P4][C67]. The base value is $4.02 above the previous update's $58.68, which had a ×0.90 dilution allowance (Figure 12b) [C66]. The other balance-sheet assumptions are David's and unchanged: debt at 2× EBITDA from the first profitable year, 9.2% interest, stock-based compensation of $8M a year until EBITDA turns positive, and a cost of equity of 10.45% (10-year yield plus a 5.5% premium) [P3]. Explicit growth ends at FY2031E; Finagle then fades revenue growth from 15% to 4.95% by FY2040E [P3][C65]. About 85% of base value comes from cash flows after FY2031E and 53% from terminal value (derived) [C60]. These are scenario values, not a target.
+■ **The valuation puts the base case at $62.95 a share at FY2025A, about 798% above the $7.01 price of 12 December 2026, and nearly unchanged from the prior $62.70 because two large method changes offset.** In nominal end-of-year dollars, the base value is $67.62 at the end of FY2026E and $94.06 at the end of FY2030E. The new capital-expenditure convergence lowers the base by $8.11, while applying inflation fully to terminal reinvestment raises it by $7.85. Revenue-based working capital lowers it by $0.08 at Year 0 and raises it by $1.67 by FY2030E, expected inflation of 2.09% adds $0.43, and the live 4.929% risk-free rate adds $0.17. The bull is $84.95 and the bear $14.78 at Year 0. The values are on 32.05M shares and include the Q3 2026 ATM sales through the share count, $22 more opening cash and FY2026E debt of $74.1. About 85% of base value comes from cash flows after FY2031E and 52% from the terminal value. The bridge and the year statements are in Section 7. These are scenario values, not a target.
 
 Figure 1 shows the procedure line turning losses into profits from FY2028E.
+<div class="fig" markdown="1">
 
 **Figure 1 – Financial summary (base case)**
 
@@ -33,6 +34,8 @@ Figure 1 shows the procedure line turning losses into profits from FY2028E.
 
 *Source: A1, A3, C7, C8, C9, C10, C11, E1, S13, S15, S23, S32, S37, S38. EBITDA growth is not meaningful (n/m) on a negative base. FY2024A EBITDA is not built in this forecast.*
 
+</div>
+
 ### 2. Business Description and Reporting Lines
 
 ClearPoint Neuro sells an MRI- and CT-guided platform for delivering therapies into the brain: frames, cannulae, software and services. Its customers are hospitals (for neurosurgery) and biopharma companies (for cell and gene therapy trials) [A2]. It reports three lines [A2]:
@@ -42,6 +45,7 @@ ClearPoint Neuro sells an MRI- and CT-guided platform for delivering therapies i
 - **Capital equipment and software (8%).** ClearPoint consoles, robotics, the operating-room navigation software and the IRRAflow control units, sold as capital or placed [A2].
 
 Figure 2 shows that biologics and drug delivery is still the largest line, but neurosurgery is gaining share quickly.
+<div class="fig" markdown="1">
 
 **Figure 2 – Revenue by line, FY2025A**
 
@@ -54,6 +58,8 @@ Figure 2 shows that biologics and drug delivery is still the largest line, but n
 
 *Source: A1, A2, C1; shares derived [C18].*
 
+</div>
+
 ### 3. Management
 
 Joe Burnett has been President and CEO since November 7, 2017. He joined when the company was still called MRI Interventions and became a director at the same time [D13]. He came from Royal Philips, where he was VP and GM of Neuro Diagnostics and Therapy from March 2016. Before that he was SVP of Image Guided Therapy Devices and GM of Volcano (a Philips company) in 2015–16 [D13]. He spent November 2004–February 2015 at Volcano, ending as EVP/GM of its Coronary & Systems unit. Earlier he was an R&D engineer and product manager at Guidant (1999–2004) [D13]. He holds a BSE in biomedical engineering and an MBA from Duke (Fuqua) [D13].
@@ -63,6 +69,7 @@ Joe Burnett has been President and CEO since November 7, 2017. He joined when th
 ### 4. Key Developments
 
 Figure 3 lists the events that set our assumptions.
+<div class="fig" markdown="1">
 
 **Figure 3 – Key developments**
 
@@ -77,6 +84,8 @@ Figure 3 lists the events that set our assumptions.
 | Sep 2, 2026 | uniQure submits AMT-130 BLA; with priority review, action date late Apr/early May 2027 | [D9][S8] |
 | Oct 28, 2026 | Q3 2026A revenue $12.1M (+36%); 2026 guidance narrowed to $48.0–50.0M; 1,530,000 ATM shares sold in Q3 for $22.0M net; 32,054,268 shares at Oct 21 | [A44][G13] |
 
+</div>
+
 The guidance cut shows slower core growth. The Q3 report narrows the range around our $49.0M FY2026E; the operating forecast is unchanged [G13][E1]. The AMT-130 BLA gives a dated path to the procedure line, while bemdaneprocel's later readout pushes it to FY2029E.
 
 ### 5. Business Drivers by Line
@@ -90,6 +99,7 @@ The guidance cut shows slower core growth. The Q3 report narrows the range aroun
 **Parkinson's demand: eligible-pool model ★.** We size demand for the class of one-time Parkinson's cell and gene therapies, not for bemdaneprocel alone, using label-style criteria modelled on DBS rather than trial entry criteria. The model starts from published US prevalence of about 1.10 million in FY2026E [A30][C41] and keeps patients who have had PD for at least four years and do not have dementia (45%) [A31][A32], have motor complications (50%, a judgment anchored to cohort data) [A33][A34][S46], have levodopa-responsive idiopathic PD (81%) [A35] and are fit for surgery (90%) [S47]. That leaves about 180,000 medically eligible patients (179,813), 16% of PD, close to the roughly 15% in two published references [C42][A36][A12]. Patients who have already had DBS stay in the pool. Every Parkinson's cell/gene trial we checked excludes them, but that is a trial-entry rule: no registry entry gives a biological or safety reason, DBS has been added after grafts in small case series, and grafts have been placed in three patients who already had DBS [A41]–[A43][S44] ★. Each year new patients enter, others leave through death or dementia, and from FY2029E 6% of the pool receives a one-time therapy [A31][A39][S45] ★. Nobody receives a one-time therapy before launch, and entrants of (m + g) × the starting pool keep the pool growing at the 2.9% prevalence rate to FY2028E [C45]. The 6% is anchored on today's DBS rate: 3,990 DBS procedures a year are 2.2% of the 180,000 pool [A10][C49]. We assume about 2.7 times as many patients a year would choose a one-time, potentially disease-modifying therapy as choose DBS, which is symptomatic hardware surgery. That multiple is our judgment; no published willingness study supports it [S45]. DBS continues alongside: it is not deducted from one-time demand, and patients who have had DBS remain eligible [S44]. Appendix C gives the full method, sources and weak points.
 
 Figure 4b shows class demand and the three-year ramp to it in the base.
+<div class="fig" markdown="1">
 
 **Figure 4b – One-time Parkinson's therapy class demand and ClearPoint class volume (base case)**
 
@@ -103,6 +113,9 @@ Figure 4b shows class demand and the three-year ramp to it in the base.
 | Implied centres at 3 cases/wk × 50 wks | 26 | 51 | 74 | 73 | 72 | 72 | 76 |
 
 *Source: A10, A30–A35, A39, S31, S43–S45, S62–S64, C40, C42, C45; Appendix C. FY2032E–FY2040E columns are demand and pool context only: the revenue forecast ends at FY2031E, and Finagle extends revenue after FY2031E by its growth fade (Section 7), not by this path. Pool rounded to the nearest thousand. Centres derived.*
+
+</div>
+<div class="fig" markdown="1">
 
 *What this implies.* In the base, demand, not capacity, sets volume from FY2031E. Class demand peaks in the launch year, because 6% is applied to a pool that has grown untouched to FY2028E. It then eases by about 8% to FY2034E as that backlog is drawn down, and grows again with prevalence, about 0.8% a year over FY2033E–40E (derived; demand context) [C40]. Under the three-year ramp the launch-year peak is never reached in volume: FY2029E–30E volume is below demand, and from FY2031E volume equals demand. David's reason for three years is that this also gives time for other Parkinson's therapies to be approved [S64] ★. That rationale is a judgment, not a timeline match: bemdaneprocel launches in FY2029E, but the other quantified Parkinson's therapies are not expected until after FY2031E, in 2033–34 (Appendix F), after the ramp has ended. For FY2031E the model therefore has the first product, or the platform generally, meeting all class demand. Because the line is the whole class, no product split is needed (Appendix F shows an illustrative split). *Bull and bear.* The bull keeps the base pool and the three-year ramp and raises the share treated to 8% a year [S59] ★ (Figure 4c). The bear applies the trial-style exclusion: patients who have had DBS (about 42,000, i.e. 3,990 a year ÷ the 0.095 leave rate) are removed, leaving about 138,000, and 6% of that gives class demand of about 8,500 in FY2031E and about 8,400 in FY2032E (demand context) [C55]. Approval slips to 2030, and a capacity ramp gives 330 procedures in FY2030E and 2,500 in FY2031E, below demand in both years [S22][S43].
 
@@ -118,7 +131,10 @@ Figure 4b shows class demand and the three-year ramp to it in the base.
 
 *Source: A30–A35, A39, S21, S59, S62–S64, C45, C46; Appendix C. Same pool inputs as the base; only the treated share changes. Pool rounded to the nearest thousand. Centres derived.*
 
+</div>
+
 With 8% treated, the pool settles at a steady 39% of each year's entrants treated, against 33% at 6% (derived) [C46]. 8% is a third above the base rate and about 3.6 times the 2.2% DBS rate [C49]. We chose the smallest change that keeps the bull clearly above the base in every year: a bull defined by a capacity build to 10,000 a year would now sit below the base, which exceeds 10,000 from FY2031E. With the base already on a three-year ramp, the bull differs from it only in the treated share [S59] ★. Bull volume is 14,300 in FY2031E, against 11,100 in the base. Bull class demand is about 13,800 in FY2032E and in FY2040E, against 10,900 and 11,500 in the base (demand context) [C46][C40]. David earlier asked for a bull growing to 10,000 a year; this bull exceeds that, which needs his confirmation [S59].
+<div class="fig" markdown="1">
 
 *Capacity is not the limit in the base or bull.* S20 assumes 4,500 a year per therapy (30 centres × 3 a week × 50 weeks). Burnett's "20–30 centres … 50 to 100 cases a week" [G7] reaches 5,000 a year at the top end. Base Parkinson's volume of about 11,000 a year from FY2031E needs about 74 centres at 3 cases a week, and the bull's 14,300 about 95, on top of AMT-130's 3,000 (about 20 more centres if the networks are separate) (derived) [S43] ★. That is two and a half to three times the top of management's comments. We accept it as an aggressive but bounded judgment: volume is driven by the eligible pool (6% of about 180,000), not by a capacity plan, and the three-year ramp implies adding about 25 centres a year in the base (about 30 in the bull). Limiting the ramp by an explicit build of 25 centres a year would give almost the same path, so we keep the simpler rule [S64]. Burnett's quote may cover all therapies. Launch analogs such as Hemgenix and Roctavian were slow [D22][D23], but those are small rare-disease markets without a surgical delivery network. AMT-130 still follows the S20 capacity ramp: 330 → 2,500 → 3,170 → 3,000 [S32]. The bear remains limited by its 4,500 capacity [S43].
 
@@ -134,6 +150,8 @@ With 8% treated, the pool settles at a steady 39% of each year's entrants treate
 | Binding constraint | AMT capacity | AMT capacity | AMT pool / PD ramp | PD ramp | PD class demand |
 
 *Source: S20, S30–S32, S37, S62–S64, G7, G8, G9, P2. The PD row is the class of one-time Parkinson's cell/gene therapy procedures on ClearPoint's platform; bemdaneprocel is the first launch.*
+
+</div>
 
 ### 6. Risks
 
@@ -163,6 +181,7 @@ With 8% treated, the pool settles at a steady 39% of each year's entrants treate
 #### How the evidence becomes the numbers
 
 Totals for FY2026E and the FY2027E core come from consensus, because guidance was revised [E1][G2]. The core lines were scaled up by about 7% (H2 2026E) and 4% (FY2027E) to match those totals [C4][C6]. Core growth after FY2027E is our judgment [S7][S26]. The procedure line is a volume build at $20k, added on top: AMT-130 follows a capacity ramp and the Parkinson's class a three-year ramp to class demand [P2][S19][S64]. The CAL uplift is also added on top of core growth [S37]. EBITDA is a cost build, because there is no EBITDA guidance or consensus [C9]. Figure 4 maps each piece of evidence to the assumption it sets.
+<div class="fig" markdown="1">
 
 **Figure 4 – Evidence → assumption → forecast impact**
 
@@ -184,9 +203,12 @@ Totals for FY2026E and the FY2027E core come from consensus, because guidance wa
 
 *Source: tags as shown. ★ = judgment call.*
 
+</div>
+
 #### Base case
 
 Figure 5 shows the procedure line reaching 61% of revenue in FY2029E and 69% in FY2031E, with CAL at 7% (derived). Growth peaks in FY2028E–29E as AMT-130 and then the Parkinson's class launch, then slows to 28.3% in FY2031E as the Parkinson's ramp completes. The explicit forecast ends at FY2031E. The underlying line model (forecast.json) also carries an FY2032E year, which is not presented; the valuation uses Finagle's fade from FY2032E instead. Figure 5b shows the same view for the bull case.
+<div class="fig" markdown="1">
 
 **Figure 5 – Base case by line**
 
@@ -204,6 +226,9 @@ Figure 5 shows the procedure line reaching 61% of revenue in FY2029E and 69% in 
 
 *Source: A1–A4, C2, C5, C7, C9, C10, S1–S7, S15, S20–S26, S30–S32, S37, S38, P2. CAL revenue is reported inside biologics and drug delivery; it is shown separately here. May not sum due to rounding.*
 
+</div>
+<div class="fig" markdown="1">
+
 **Figure 5b – Bull case by line**
 
 | US$M | FY2024A | FY2025A | H1 2026A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
@@ -220,256 +245,283 @@ Figure 5 shows the procedure line reaching 61% of revenue in FY2029E and 69% in 
 
 *Source: forecast.json bull scenario: A1–A4, C2, C7, C9, C10, E1 (bull FY2026E consensus), S1–S7, S15, S20, S21, S26, S30–S32, S37, S38, S59, C46, P2. Growth derived. H1 2026A growth as in Figure 5. CAL revenue is reported inside biologics and drug delivery; it is shown separately here. May not sum due to rounding.*
 
+</div>
+
 *What differs from the base.* The bull adds about $92M of revenue and $54M of EBITDA in FY2031E (derived), mostly from procedures: AMT-130 settles at 3,500 a year instead of 3,000, and 8% of the Parkinson's pool is treated each year instead of 6%, giving 17,772 procedures against 14,126 [S21][S59][C46]. Core lines grow faster and the CAL reaches $36M instead of $29M, and because extra procedure revenue carries a high margin, the FY2031E EBITDA margin is 44.8% against 41.6% (derived from C10) [S26][S37].
 
-#### Valuation (Finagle)
+#### Valuation
 
-**Method.** Finagle values equity as free cash flow to equity (FCFE) discounted at the cost of equity [C56][S29]. FCFE is EBITDA less interest, tax, stock-based compensation, capex and working capital, plus net borrowing. It takes our FY2026E–FY2031E revenue and EBITDA as given (six explicit years), on David's instruction to end explicit EBITDA growth at FY2031E [P3]. From FY2032E Finagle sets revenue growth to 15% (gsnext), about half of the FY2031E base growth, and fades it in a straight line to its default terminal growth of 4.95% by FY2040E, year 15 of the horizon [P3][C65]. EBITDA after FY2031E grows at the incremental margin (mc) on each extra dollar of revenue. Terminal reinvestment is set by a 25% return on new invested capital (roict) [P3][C64]. Finagle's terminal value is the FY2040E FCFE grown once at 4.95% and capitalised at the cost of equity less that growth [C56].
+The valuation puts the base case at $62.95 a share at FY2025A (Year 0) against the $7.01 price on 12 December 2026, about 798% above (derived) [C75][C77]. Of that value, 52.3% is the present value of the terminal value after FY2040E (derived) [C80]. The bull is $84.95 and the bear is $14.78 [C75]. The bull and bear builds are in Appendix A.
 
-The balance-sheet assumptions are David's, set on Oct 26, 2026 and updated on Oct 31, 2026 for the Q3 2026 ATM issuance [P3][P4]:
+These are values per share at the end of each year, in that year's nominal dollars, not discounted back to today [C76]. On that basis the base case is worth $67.62 at the end of FY2026E and $94.06 at the end of FY2030E [C76]. The bull is $91.90 and $124.47, and the bear $14.46 and $27.16 [C76]. Year 0 includes opening cash of $67.9; the later values are the equity value at that year end divided by 32.05M shares and exclude cash on hand, because each year's free cash flow to equity is treated as paid out [C76]. The free-cash-flow and dividend-discount calculations give the same values at every date [C75][C76].
 
-- **Debt.** Debt is $49.077M at FY2025A (10-K) and $74.077M in FY2026E, a $25M note draw, $25M less than the $50M assumed before the ATM sales [P4][D1]. ClearPoint can sell $25M of further notes at its option, in up to two $12.5M increments, before December 31, 2026; no notes were drawn in the nine months to September 30, 2026, when the notes were carried at $50.8M [A44]. From the first year of positive EBITDA (FY2028E base and bull, FY2031E bear), debt is set to 2.0× EBITDA. David's reference point is Medtronic, which he notes runs at about 2× [P3].
-- **Interest.** 9.2% = 8.25% minimum coupon + about 0.7% for the 98% issue price and costs + about 0.25% for the revenue participation [C63][D2]. Using the 11.3% reported effective rate as well would count the discount and costs twice [P3].
-- **Stock-based compensation.** Held at $8.0M a year until the first positive-EBITDA year, then moved in a straight line, in dollars, to 5% of FY2040E EBITDA [P3][C56].
-- **Cost of equity.** 10.45% = 10-year Treasury yield 4.953% (Yahoo ^TNX, Oct 23, 2026) + Finagle's 5.5% default equity risk premium, with no beta adjustment. David's view is that med-tech betas are low [P3][C56].
-- **Distributions.** Finagle's "none" setting treats each year's FCFE as paid out (negative FCFE as a call on shareholders). No buybacks are modelled [P3][S29].
-- **Equity issuance (ATM).** In Q3 2026 ClearPoint sold 1,530,000 shares under its ATM program for $22.0M, net of $0.5M of costs; $27.5M remained available at September 30, 2026 [A44]. The valuation carries this through 32.05M shares (32,054,268 at October 21, 2026), $22M more opening cash and the lower FY2026E debt [P4][C67]. No separate dilution allowance is applied, and no further ATM sales are modelled.
+The operating forecast is unchanged from the 31 October 2026 update [C75]. The prior valuation of that date gave $62.70 in the base, $84.74 in the bull and $14.47 in the bear, so the base Year 0 value is $0.26 higher (derived) [C79][C56]. The base case ends nearly flat because two large changes nearly offset. The new capital-expenditure convergence lowers the base by $8.11, and applying inflation fully to terminal reinvestment (a pass-through of 1) raises it by $7.85 [C79]. Holding working capital at its year-0 share of revenue lowers the base by $0.08 at Year 0 but raises it by $1.67 by FY2030E, and expected inflation of 2.09% adds $0.43 and the live 4.929% risk-free rate adds $0.17 [C79].
 
-**Figure 7 – Valuation inputs**
+### Method
 
-| Input | Bear | Base | Bull | Source |
+The valuation discounts free cash flow to equity at the cost of equity [C75]. Free cash flow to equity is EBITDA less interest, cash tax, stock-based compensation, capital expenditure and the increase in working capital, plus net borrowing [C78]. It takes our FY2026E–FY2031E revenue and EBITDA as given, six explicit years, because we assume explicit EBITDA growth ends at FY2031E [P3]. It extends them by nine years, through FY2040E, on a 15-year horizon [P3][P5]. In the extension, revenue growth starts at the medium-term organic growth forecast of 15% and fades in a straight line to terminal growth by FY2040E, and each extra dollar of revenue earns the incremental margin [P3][C81]. A terminal value is added at the end of FY2040E [C75]. Terminal growth is the valuation's default of 4.929%, equal to the 10-year Treasury yield on the price date. We do not set it [C83]. A negative free cash flow to equity is treated as a call on shareholders, and no buybacks or further share issues are modelled [P3][C83].
+
+Capital expenditure follows the valuation's convergence method [C78]. The method bridges capital expenditure from the FY2025A figure to a terminal level set together with terminal depreciation, where terminal depreciation equals terminal capital expenditure times the share of a straight-line 15-year asset base that is depreciated each year [C78]. Depreciation follows a growth bridge from FY2025A to that terminal level [C78]. We assume inflation passes through fully to the terminal reinvestment rate, which lowers the share of after-tax profit that must be reinvested to grow at terminal growth and so raises the value [P6][C78]. Working capital is held at its year-0 share of revenue, the valuation's default when that balance loads from the filing [C78]. Year-0 non-cash working capital is $6.9, and it rose by $4.0 in FY2025A [C78].
+
+The balance-sheet assumptions are carried over from 26 and 31 October 2026 [P3][P4][P5]:
+
+- **Debt.** Debt is $49.1 at FY2025A and $74.1 in FY2026E, after a $25 note draw, $25 less than assumed before the Q3 2026 at-the-market (ATM) share sales [P4][D1]. ClearPoint can sell $25 of further notes at its option, in up to two $12.5 increments, before December 31, 2026; no notes were drawn in the nine months to September 30, 2026, when the notes were carried at $50.8 [A44]. From the first year of positive EBITDA (FY2028E in the base and bull, FY2031E in the bear), debt is set to 2.0 times EBITDA, a reference point taken from Medtronic, which runs at about 2 times [P3].
+- **Interest.** We assume 9.2%, the 8.25% minimum coupon plus about 0.7% for the 98% issue price and costs and about 0.25% for the revenue participation [P3][C63].
+- **Stock-based compensation.** Held at $8.0 a year until the first positive-EBITDA year, then moved in a straight line, in dollars, to 5% of FY2040E EBITDA [P3].
+- **Cost of equity.** 10.43% is the 10-year Treasury yield of 4.929% (12 December 2026) plus the valuation's 5.5% default equity risk premium, with no beta adjustment, because med-tech betas are low [P3][C83].
+- **Net operating losses.** We assume the $258.2 of federal net operating loss carryforwards at 31 December 2025 in the FY2025 Form 10-K, as in the prior valuation [P8][D1].
+- **Equity issuance (ATM).** In Q3 2026 ClearPoint sold 1,530,000 shares under its ATM program for $22.0, net of $0.5 of costs; $27.5 remained available at September 30, 2026 [A44]. The valuation carries this through 32.05M shares (32,054,268 at October 21, 2026), $22 more opening cash and the lower FY2026E debt [P4][C67]. No separate dilution allowance is applied, and no further ATM sales are modelled.
+
+### Balance Sheet Adjustments
+
+Year-0 cash of $67.9 is the FY2025A cash of $45.9 plus the $22 of Q3 2026 ATM net proceeds, used as stated, and the share count of 32.05M is the 21 October 2026 count after those sales, used as stated [P4][C75]. Neither is adjusted again. The result carries no separate schedule of milestone payments, contingent cash or later equity offerings. These dollars are outside EBITDA and are not in a later cash-flow year [P4].
+
+### Valuation inputs
+
+Figure 7 shows the three cases. The judgments are the incremental margin and the medium-term organic growth forecast, both unchanged [S17][P3]. The balance-sheet inputs, the 15-year horizon, the full inflation pass-through, the loss carryforwards and the pinned inflation are stated assumptions [P3][P4][P5][P6][P7][P8]. The price, risk-free rate, cost of equity, terminal growth, tax rate, non-operating assets, distributions and working-capital mode are fetched market inputs or valuation defaults [C83].
+
+The incremental margin is 50% in the base (55% bull, 45% bear), reflecting the 70% procedure gross margin less 10% for clinical specialists, blended with the core business [S17][S23][S24]. The medium-term organic growth forecast is 15% in all three cases, about half the FY2031E base growth, set when the explicit window was cut to FY2031E [P3]. The return on new invested capital is 25%, within the range supported by ClearPoint's capital-light history [P3][C64].
+
+<div class="fig" markdown="1">
+
+**Figure 7 – Valuation inputs, three cases**
+
+| Input | Bull | Base | Bear | Basis |
 |---|---|---|---|---|
-| FY2031E EBITDA margin (me) | 14.3% | 41.6% | 44.8% | C65 |
-| Incremental margin after FY2031E (mc) ★ | 45% | 50% | 55% | S17 |
-| FY2032E revenue growth (gsnext) ★ | 15.0% | 15.0% | 15.0% | P3 |
-| Horizon (years) / years after explicit | 15 / 9 | 15 / 9 | 15 / 9 | P3 |
-| Terminal growth (gt, Finagle default) | 4.95% | 4.95% | 4.95% | C56 |
-| Cost of equity (re = 10-year + 5.5% ERP) ★ | 10.45% | 10.45% | 10.45% | P3, C56 |
-| Return on new invested capital (roict) ★ | 25% | 25% | 25% | P3, C64 |
-| Cost of debt / tax rate ★ | 9.2% / 21% | 9.2% / 21% | 9.2% / 21% | C63, S29 |
-| Debt FY2026E / leverage from | $74.1M / FY2031E | $74.1M / FY2028E | $74.1M / FY2028E | P4, P3 |
-| Debt-to-EBITDA target ★ | 2.0× | 2.0× | 2.0× | P3 |
-| Terminal WACC (Finagle output) | 9.9% | 9.9% | 9.9% | C56–C58 |
-| Debt FY2025A / opening cash incl. $22M ATM (US$M) | 49.1 / 67.9 | 49.1 / 67.9 | 49.1 / 67.9 | D1, P4 |
-| Federal NOL (US$M) | 258.2 | 258.2 | 258.2 | D1 |
-| Shares (M) / price (US$) | 32.05 / 9.25 | 32.05 / 9.25 | 32.05 / 9.25 | A44, P4, C59 |
+| Cost of equity | 10.43% | 10.43% | 10.43% | Valuation default: risk-free + 5.5% [C83] |
+| Risk-free rate (10-year Treasury, 12 Dec 2026) | 4.929% | 4.929% | 4.929% | Fetched market input [C83] |
+| Cost of debt | 9.2% | 9.2% | 9.2% | Stated assumption [P3] |
+| Tax rate | 21% | 21% | 21% | Valuation default [C83] |
+| Terminal growth | 4.929% | 4.929% | 4.929% | Valuation default; not set by us [C83] |
+| Shares (M) | 32.05 | 32.05 | 32.05 | Stated assumption [P4] |
+| Price (US$, 12 Dec 2026) | 7.01 | 7.01 | 7.01 | Fetched market input [C83] |
+| Debt, FY2025A / FY2026E | 49.1 / 74.1 | 49.1 / 74.1 | 49.1 / 74.1 | Stated assumption [P4][D1] |
+| Debt / EBITDA target, from | 2.0x, FY2028E | 2.0x, FY2028E | 2.0x, FY2031E | Stated assumption [P3] |
+| Cash, year 0 (incl. $22 ATM proceeds) | 67.9 | 67.9 | 67.9 | Stated assumption [P4] |
+| Federal net operating losses, year 0 | 258.2 | 258.2 | 258.2 | Stated assumption [P8][D1] |
+| Starting margin (FY2031E EBITDA / revenue) | 44.8% | 41.6% | 14.3% | Forecast-file input [P3][C81] |
+| Incremental margin | 55% | 50% | 45% | Judgment [S17] |
+| Medium-term organic growth forecast (FY2032E) | 15.0% | 15.0% | 15.0% | Stated assumption [P3] |
+| Return on new invested capital | 25% | 25% | 25% | Stated assumption [P3] |
+| Expected inflation | 2.09% | 2.09% | 2.09% | Stated assumption, 11 Dec 2026 [P7] |
+| Inflation pass-through | 1 | 1 | 1 | Stated assumption [P6] |
+| Valuation horizon | 15 years | 15 years | 15 years | Stated assumption [P5] |
+| Capital expenditure | Convergence, 15-year asset life | Convergence, 15-year asset life | Convergence, 15-year asset life | Valuation default [C78] |
+| Working capital | Held at year-0 share of revenue | Held at year-0 share of revenue | Held at year-0 share of revenue | Valuation default; year-0 balance 6.9 [C78] |
 
-*Source: tags as shown. ★ = judgment call. me is FY2031E EBITDA ÷ revenue from our forecast [C65]. mc reflects procedure gross margin less specialist cost, blended with core [S17].*
+*Source: valuation result [C75][C78][C83]; stated assumptions [P3][P4][P5][P6][P7][P8]; judgment [S17]. Full precision: cost of equity 0.10429, risk-free rate and terminal growth 0.04929 [C83].*
 
-**Figure 8a – Revenue growth path, FY2027E–FY2040E (explicit to FY2031E, Finagle fade after)**
+</div>
+
+*Run record.* We assume the inputs of the prior valuation carry over: cash 67.9, 32.05M shares, a 25% return on new invested capital, 9.2% cost of debt, the stock-based compensation paths, the debt target, and six explicit years to FY2031E with 15% medium-term growth; we assume the earlier zero working-capital change is left out so revenue-based working capital applies, and we assume the live price, risk-free rate and inflation, an inflation pass-through of 1 and a 15-year horizon (12 December 2026) [P5]. We assume full inflation pass-through and the 15-year horizon (12 December 2026) [P6]. We assume expected inflation of 2.09%, the 10-year breakeven on 11 December 2026 (12 December 2026) [P7]. We assume federal net operating losses of 258.2 (12 December 2026) [P8]. The earlier balance-sheet assumptions are those of 26 and 31 October 2026 [P3][P4]. All three cases returned a valid valuation [C75]. Each case flags negative free cash flow to equity after year 1, because FY2026E and FY2027E are loss-making; in the base the cash low is $15.0 in FY2027E–FY2028E, so the flag does not imply a funding gap [C82]. The bear also flags negative cash [C82]. The base warns that average EBITDA growth is 80.2% with no acquisitions booked, and all three cases warn that the evidence mentions acquisitions the case does not include. For the base, this means no purchase price is deducted; the forecast has no acquisitions, and the growth comes from new procedure lines, so acquisitions are correctly zero [C82]. The filled defaults, the fetched market inputs, the version of the valuation process and the earlier runs are in Appendix B [C83][C84].
+
+### Medium-term organic growth
+
+Next-period growth is the medium-term organic growth forecast [P3]. The starting margin is FY2031E EBITDA divided by revenue: 41.6% in the base, 44.8% in the bull and 14.3% in the bear [C81]. The incremental margin is the contribution margin, 50% in the base, and it did not move [S17]. The medium-term organic growth forecast is a stated 15% in all three cases, not a line build for FY2032E, so no next-year line build is shown [P3]. Figure 8 shows revenue growth in the explicit years and the fade after FY2031E, which is the same in all three cases from FY2032E.
+
+<div class="fig" markdown="1">
+
+**Figure 8 – Revenue growth path, three cases, FY2027E–FY2040E (%)**
 
 | Revenue growth | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 | 2038 | 2039 | 2040 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bear | 16.7% | 21.2% | 31.6% | 33.4% | 51.2% | 15.0% | 13.9% | 12.8% | 11.7% | 10.5% | 9.4% | 8.3% | 7.2% | 6.1% |
-| Base | 28.9% | 93.2% | 88.9% | 38.7% | 28.3% | 15.0% | 13.9% | 12.8% | 11.7% | 10.5% | 9.4% | 8.3% | 7.2% | 6.1% |
-| Bull | 55.4% | 115.4% | 69.9% | 36.8% | 29.0% | 15.0% | 13.9% | 12.8% | 11.7% | 10.5% | 9.4% | 8.3% | 7.2% | 6.1% |
+| Bear | 16.7% | 21.2% | 31.6% | 33.4% | 51.2% | 15.0% | 13.9% | 12.8% | 11.6% | 10.5% | 9.4% | 8.3% | 7.2% | 6.0% |
+| Base | 28.9% | 93.2% | 88.9% | 38.7% | 28.3% | 15.0% | 13.9% | 12.8% | 11.6% | 10.5% | 9.4% | 8.3% | 7.2% | 6.0% |
+| Bull | 55.4% | 115.4% | 69.9% | 36.8% | 29.0% | 15.0% | 13.9% | 12.8% | 11.6% | 10.5% | 9.4% | 8.3% | 7.2% | 6.0% |
 
-*Source: C65 (consecutive Finagle revenue). Growth falls by about 1.1 points a year after FY2032E and reaches the 4.95% terminal rate after FY2040E.*
+*Source: consecutive revenue in the valuation result (derived) [C81]. FY2027E–FY2031E are explicit; FY2032E–FY2040E are the valuation's fade. Growth falls by about 1.1 points a year after FY2032E and reaches the 4.929% terminal rate after FY2040E.*
 
-The explicit forecast ends at FY2031E; Finagle's fade begins in FY2032E. All figures from FY2032E onward in this section are Finagle's fade and terminal calculation, not a line forecast [P3][C65].
+</div>
 
-**Figure 8 – Where the value comes from (US$ per share)**
+The explicit forecast ends at FY2031E, and the valuation's fade begins in FY2032E. All figures from FY2032E onward in this section are the valuation's fade and terminal calculation, not a line forecast [P3][C81].
+
+### Value bridge
+
+Figure 9 splits each case's value per share into the present value of free cash flow to equity in the explicit years and the fade years, the terminal value and opening cash. The spread is driven by the operating cases: the bear delays the Parkinson's class to a 2030 approval and limits it by capacity, while the bull treats 8% of the Parkinson's pool a year instead of 6% (Appendix A) [S22][S59]. About 85% of base value comes from cash flows after FY2031E [C80].
+
+<div class="fig" markdown="1">
+
+**Figure 9 – Value bridge, three cases (US$ per share)**
 
 | | Bear | Base | Bull |
 |---|---|---|---|
-| PV of FCFE, FY2026E–FY2031E (explicit) | −3.68 | 7.35 | 11.49 |
-| PV of FCFE, FY2032E–FY2040E (fade) | 6.12 | 20.02 | 26.57 |
-| PV of terminal value (after FY2040E) | 9.92 | 33.21 | 44.55 |
-| Opening cash, FY2025A plus $22M ATM proceeds | 2.12 | 2.12 | 2.12 |
-| **Value per share** | **14.47** | **62.70** | **84.74** |
-| Share from after FY2031E (fade + terminal) | 110.8% | 84.9% | 83.9% |
-| Share from terminal value alone | 68.5% | 53.0% | 52.6% |
+| PV of FCFE, FY2026E–FY2031E (explicit) | −3.87 | 7.16 | 11.50 |
+| PV of FCFE, FY2032E–FY2040E (fade) | 6.20 | 20.74 | 27.56 |
+| PV of terminal value (after FY2040E) | 10.34 | 32.94 | 43.77 |
+| Opening cash, FY2025A plus $22 ATM proceeds | 2.12 | 2.12 | 2.12 |
+| **Value per share** | **14.78** | **62.95** | **84.95** |
+| Share from after FY2031E (fade + terminal) | 111.9% | 85.3% | 84.0% |
+| Share from terminal value alone | 69.9% | 52.3% | 51.5% |
 
-*Source: C60. Each year's FCFE per share is discounted at 10.45% to FY2025A; terminal value is the remainder after explicit, fade and opening cash, which matches Finagle's own terminal value discounted 15 years. The bear's explicit years are negative, so its post-FY2031E share is above 100%.*
+*Source: derived from the valuation result [C75]: each year's free cash flow to equity per share discounted at 10.43% to FY2025A; terminal value is the FY2040E equity value discounted 15 years; opening cash $67.9 ÷ 32.05M = $2.12 [C80]. The bear's explicit years are negative, so its post-FY2031E share is above 100%.*
 
-**Figure 9 – Finagle template table, base case, FY2025A–FY2031E (explicit)**
+</div>
+
+Figure 10 shows the value per share at each year end from FY2025A to FY2030E, in nominal end-of-year dollars, beside the prior valuation on the same convention. The base rises from $62.95 at Year 0 to $67.62 at FY2026E and $94.06 at FY2030E, as the procedure launches turn free cash flow positive from FY2028E [C76][C78]. The bear dips to $14.46 at FY2026E because its cash burn continues.
+
+<div class="fig" markdown="1">
+
+**Figure 10 – Value per share at each year end, FY2025A–FY2030E, nominal end-of-year dollars (US$)**
+
+| | FY2025A (Year 0) | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E |
+|---|---|---|---|---|---|---|
+| Bear, this valuation | 14.78 | 14.46 | 17.30 | 20.45 | 23.76 | 27.16 |
+| Bear, prior valuation (31 Oct 2026) | 14.47 | 14.07 | 16.85 | 19.92 | 23.11 | 26.36 |
+| Base, this valuation | 62.95 | 67.62 | 75.88 | 83.80 | 90.03 | 94.06 |
+| Base, prior valuation (31 Oct 2026) | 62.70 | 67.30 | 75.50 | 83.39 | 89.20 | 93.23 |
+| Bull, this valuation | 84.95 | 91.90 | 102.52 | 112.98 | 118.92 | 124.47 |
+| Bull, prior valuation (31 Oct 2026) | 84.74 | 91.64 | 102.17 | 112.40 | 118.23 | 123.93 |
+
+*Source: valuation result, forward values [C76]; prior valuation of 31 October 2026 on the same convention [C79]. Year 0 includes opening cash; later years are equity value at that year end ÷ 32.05M shares, excluding cash on hand, and are not discounted back to today [C76].*
+
+</div>
+
+Figure 11 shows how the Year 0 values moved from the prior valuation. Each step is a rerun that adds one change to the one before, so the steps include the interaction between changes. Capital expenditure and the inflation pass-through move the value through the same terminal reinvestment: convergence alone lifts base terminal capital expenditure to $168 and terminal depreciation to $117, and the full pass-through then brings them back to $88.2 and $61.3, close to the prior terminal capital expenditure of $88.5, but with much higher terminal depreciation than the prior $22.2 [C79]. Higher terminal depreciation shelters more terminal profit from tax, which is why the pass-through offsets most of the convergence effect.
+
+<div class="fig" markdown="1">
+
+**Figure 11 – Change in value per share at Year 0 from the prior valuation, three cases (US$)**
+
+| Step | Bear | Base | Bull |
+|---|---|---|---|
+| Prior valuation, 31 Oct 2026 | 14.47 | 62.70 | 84.74 |
+| Capital-expenditure convergence | −0.49 | −8.11 | −10.76 |
+| Revenue-based working capital | −0.36 | −0.08 | −0.18 |
+| Full inflation pass-through  at 2.00% inflation | +1.07 | +7.85 | +10.36 |
+| Inflation 2.00% → 2.09% | +0.06 | +0.43 | +0.57 |
+| Risk-free rate 4.953% → 4.929% | +0.04 | +0.17 | +0.23 |
+| Price $9.25 → $7.01 (comparison only) | +0.00 | +0.00 | +0.00 |
+| **This valuation, 12 Dec 2026** | **14.78** | **62.95** | **84.95** |
+| Change (derived) | +0.31 | +0.26 | +0.21 |
+
+*Source: single-change reruns recorded with the valuation result [C79]. May not sum due to rounding. The price enters only the comparison with the market price, not the value. Federal net operating losses are unchanged from the prior valuation [P8].*
+
+</div>
+
+Figure 12 shows the same base-case steps at FY2026E and FY2030E. By FY2030E the base is $0.82 higher, mainly because revenue-based working capital adds $1.67 at that date: working-capital investment is higher in the launch years, but the balance grows more slowly than revenue later, so the drag is smaller by FY2030E [C79][C78].
+
+<div class="fig" markdown="1">
+
+**Figure 12 – Base-case change in value per share from the prior valuation, Year 0, FY2026E and FY2030E, nominal end-of-year dollars (US$)**
+
+| Step | FY2025A (Year 0) | FY2026E | FY2030E |
+|---|---|---|---|
+| Prior valuation, 31 Oct 2026 | 62.70 | 67.30 | 93.23 |
+| Capital-expenditure convergence | −8.11 | −8.98 | −14.49 |
+| Revenue-based working capital | −0.08 | −0.02 | +1.67 |
+| Full inflation pass-through  at 2.00% inflation | +7.85 | +8.67 | +12.78 |
+| Inflation 2.00% → 2.09% | +0.43 | +0.47 | +0.70 |
+| Risk-free rate 4.953% → 4.929% | +0.17 | +0.17 | +0.17 |
+| Price $9.25 → $7.01 (comparison only) | +0.00 | +0.00 | +0.00 |
+| **This valuation, 12 Dec 2026** | **62.95** | **67.62** | **94.06** |
+| Change (derived) | +0.26 | +0.32 | +0.82 |
+
+*Source: single-change reruns recorded with the valuation result [C79]. May not sum due to rounding.*
+
+</div>
+
+### Base-case year statement
+
+Figures 13 and 13 (continued) show the base-case statement from FY2025A through FY2040E. The value per share of $62.95 is the result for the case and is not a row in the statement [C75]. The rows are those the result file contains; interest, pretax income and debt change are derived because the result does not carry them [C85]. Interest is 9.2% of the prior year's debt, and pretax income is EBITDA less stock-based compensation, depreciation and amortization, and interest [C85]. The result does not carry free cash flow before borrowing, firm value, enterprise value or the weighted average cost of capital, so those rows are not shown.
+
+Capital expenditure stays close to the reported level early, at $1.0 in FY2026E and $2.8 in FY2028E, then rises to $88.2 in FY2040E, while depreciation rises from $1.3 to $61.3 [C78]. Working capital absorbs $2.2 in FY2026E and $20.3 in FY2029E as procedure revenue ramps, and about $11–13 a year from FY2032E [C78]. The loss carryforwards are used up by FY2032E, and cash tax starts that year at $14.5 [C78]. Cash stays positive, with a low of $15.0 in FY2027E–FY2028E [C82]. Debt reaches $938 by FY2040E at the 2.0 times EBITDA target [C78].
+
+<div class="fig" markdown="1">
+
+**Figure 13 – Base-case year statement, FY2025A–FY2031E (US$M unless noted)**
+
+*CLPT. Price $7.01. Shares 32.05M. Cost of equity 10.43%. Cost of debt 9.2%. Tax 21%. Terminal growth 4.929%.*
 
 | US$M | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
 |---|---|---|---|---|---|---|---|
 | Revenue | 37.0 | 49.0 | 63.2 | 122 | 231 | 320 | 410 |
-| Revenue growth (derived) | – | 32.5% | 28.9% | 93.2% | 88.9% | 38.7% | 28.3% |
 | EBITDA | −15.2 | −23.6 | −19.5 | 12.0 | 71.2 | 121 | 171 |
+| Depreciation and amortization | 0.8 | 1.3 | 2.1 | 3.3 | 5.0 | 7.3 | 10.3 |
 | Stock-based compensation | 8.2 | 8.0 | 8.0 | 8.0 | 9.3 | 10.6 | 11.9 |
-| Interest | 2.4 | 4.5 | 6.8 | 6.8 | 7.8 | 13.1 | 22.2 |
-| Pre-tax Income | −26.6 | −37.1 | −35.7 | −5.5 | 49.0 | 89.9 | 128 |
-| Net Operating Loss (NOL) | 258 | 295 | 331 | 337 | 288 | 198 | 70.0 |
-| Cash Taxes | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Capex | 0.5 | 1.6 | 2.9 | 8.2 | 18.1 | 26.2 | 34.4 |
-| MnA | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| dWC | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| dDebt | 0.0 | 25.0 | 0.0 | 11.1 | 57.3 | 98.8 | 100 |
-| FCF, 'Owners Earnings' | −26.3 | −37.7 | −37.2 | −11.1 | 36.0 | 70.8 | 102 |
-| FCFE | −26.3 | −12.7 | −37.2 | 0.0 | 93.3 | 170 | 203 |
-| FCFF | −24.4 | −34.1 | −31.9 | −5.7 | 42.2 | 81.1 | 120 |
-| Firm, Intrinsic Value | 1,991 | 2,231 | 2,494 | 2,758 | 3,001 | 3,229 | 3,439 |
-| Debt, Market Value | 49.1 | 74.1 | 74.1 | 85.1 | 142 | 241 | 342 |
-| Enterprise Value | 1,991 | 2,231 | 2,494 | 2,758 | 3,001 | 3,229 | 3,439 |
-| Equity, Intrinsic Value | 1,941 | 2,157 | 2,420 | 2,673 | 2,859 | 2,988 | 3,098 |
-| Cash | 67.9 | 55.2 | 18.0 | 18.0 | 111 | 281 | 484 |
-| Cost of Capital, WACC | 10.4% | 10.3% | 10.4% | 10.4% | 10.3% | 10.2% | 10.1% |
-| Intrinsic Value per Share (US$) | 62.70 | 67.30 | 75.50 | 83.39 | 89.20 | 93.23 | 96.65 |
+| Interest (derived) | 2.4 | 4.5 | 6.8 | 6.8 | 8.3 | 13.1 | 22.2 |
+| Pretax income (derived) | −26.6 | −37.4 | −36.5 | −6.1 | 48.6 | 89.6 | 126 |
+| Cash tax | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| NOL balance | 258 | 296 | 332 | 338 | 290 | 200 | 73.6 |
+| Capital expenditure | 0.5 | 1.0 | 1.7 | 2.8 | 4.6 | 7.2 | 11.0 |
+| Change in working capital | 4.0 | 2.2 | 2.6 | 11.0 | 20.3 | 16.7 | 16.9 |
+| Debt | 49.1 | 74.1 | 74.1 | 90.7 | 142 | 241 | 342 |
+| Debt change (derived) | 0.0 | 25.0 | 0.0 | 16.6 | 51.7 | 98.8 | 100 |
+| Cash | 67.9 | 53.7 | 15.0 | 15.0 | 95.4 | 267 | 476 |
+| Free cash flow to equity | −30.3 | −14.3 | −38.7 | 0.0 | 80.4 | 172 | 209 |
+| Equity value at year end | 1,950 | 2,167 | 2,432 | 2,686 | 2,885 | 3,015 | 3,120 |
 
-*Source: C30, C56. Finagle output in its standard company template. dDebt = new borrowing; FCFE = FCF + dDebt. Under "none" distributions, FCFE is paid out each year, so Finagle's cash line is a running total that Finagle does not count again in value.*
+*Source: valuation result [C75][C78]. Interest, pretax income and debt change (derived) [C85]. FY2025A is Year 0. Revenue and EBITDA through FY2031E are the forecast [C7][C10]. May not sum due to rounding.*
 
-**Figure 9 (cont.) – Finagle template table, base case, FY2032E–FY2040E (Finagle fade)**
+</div>
+
+<div class="fig" markdown="1">
+
+**Figure 13 (continued) – Base-case year statement, FY2032E–FY2040E, valuation fade (US$M unless noted)**
 
 | US$M | FY2032E | FY2033E | FY2034E | FY2035E | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
 |---|---|---|---|---|---|---|---|---|---|
-| Revenue | 472 | 538 | 606 | 677 | 748 | 819 | 886 | 950 | 1,008 |
-| Revenue growth (derived) | 15.0% | 13.9% | 12.8% | 11.7% | 10.5% | 9.4% | 8.3% | 7.2% | 6.1% |
-| EBITDA | 202 | 234 | 269 | 304 | 340 | 375 | 409 | 441 | 470 |
+| Revenue | 472 | 538 | 606 | 677 | 748 | 818 | 886 | 950 | 1,007 |
+| EBITDA | 202 | 234 | 269 | 304 | 340 | 375 | 409 | 440 | 469 |
+| Depreciation and amortization | 14.2 | 18.9 | 24.5 | 30.7 | 37.5 | 44.3 | 50.9 | 56.7 | 61.3 |
 | Stock-based compensation | 13.2 | 14.4 | 15.7 | 17.0 | 18.3 | 19.6 | 20.9 | 22.2 | 23.5 |
-| Interest | 31.4 | 37.1 | 43.1 | 49.4 | 55.9 | 62.5 | 69.0 | 75.2 | 81.1 |
-| Pre-tax Income | 147 | 171 | 196 | 223 | 249 | 275 | 299 | 322 | 343 |
-| Net Operating Loss (NOL) | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Cash Taxes | 16.1 | 35.9 | 41.3 | 46.7 | 52.3 | 57.7 | 62.9 | 67.7 | 72.0 |
-| Capex | 40.0 | 45.9 | 52.1 | 58.5 | 65.0 | 71.4 | 77.5 | 83.3 | 88.5 |
-| MnA | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| dWC | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| dDebt | 61.6 | 65.5 | 68.6 | 70.6 | 71.3 | 70.5 | 68.0 | 63.7 | 57.7 |
-| FCF, 'Owners Earnings' | 101 | 101 | 116 | 132 | 148 | 164 | 179 | 192 | 204 |
-| FCFE | 163 | 167 | 185 | 203 | 219 | 234 | 246 | 256 | 262 |
-| FCFF | 126 | 130 | 150 | 171 | 192 | 213 | 233 | 252 | 268 |
-| Firm, Intrinsic Value | 3,662 | 3,902 | 4,144 | 4,389 | 4,636 | 4,886 | 5,140 | 5,399 | 5,667 |
-| Debt, Market Value | 403 | 469 | 537 | 608 | 679 | 750 | 818 | 881 | 939 |
-| Enterprise Value | 3,662 | 3,902 | 4,144 | 4,389 | 4,636 | 4,886 | 5,140 | 5,399 | 5,667 |
-| Equity, Intrinsic Value | 3,259 | 3,433 | 3,607 | 3,781 | 3,957 | 4,136 | 4,322 | 4,518 | 4,728 |
-| Cash | 646 | 813 | 998 | 1,201 | 1,420 | 1,654 | 1,901 | 2,157 | 2,419 |
-| Cost of Capital, WACC | 10.1% | 10.1% | 10.0% | 10.0% | 10.0% | 10.0% | 9.9% | 9.9% | 9.9% |
-| Intrinsic Value per Share (US$) | 101.68 | 107.12 | 112.54 | 117.98 | 123.46 | 129.06 | 134.86 | 140.97 | 147.53 |
+| Interest (derived) | 31.4 | 37.1 | 43.1 | 49.4 | 55.9 | 62.5 | 68.9 | 75.2 | 81.0 |
+| Pretax income (derived) | 143 | 164 | 185 | 207 | 228 | 248 | 268 | 286 | 303 |
+| Cash tax | 14.5 | 34.4 | 38.9 | 43.4 | 47.8 | 52.1 | 56.2 | 60.1 | 63.7 |
+| NOL balance | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Capital expenditure | 16.0 | 22.5 | 30.6 | 40.0 | 50.4 | 61.3 | 71.8 | 81.0 | 88.2 |
+| Change in working capital | 11.5 | 12.2 | 12.8 | 13.2 | 13.3 | 13.2 | 12.7 | 11.9 | 10.7 |
+| Debt | 403 | 469 | 537 | 608 | 679 | 749 | 817 | 881 | 938 |
+| Debt change (derived) | 61.6 | 65.5 | 68.6 | 70.6 | 71.2 | 70.3 | 67.8 | 63.5 | 57.4 |
+| Cash | 653 | 832 | 1,028 | 1,240 | 1,464 | 1,701 | 1,947 | 2,200 | 2,460 |
+| Free cash flow to equity | 177 | 179 | 196 | 211 | 225 | 236 | 246 | 253 | 259 |
+| Equity value at year end | 3,269 | 3,430 | 3,592 | 3,755 | 3,922 | 4,094 | 4,276 | 4,468 | 4,675 |
 
-*Source: C30, C56.*
+*Source: valuation result [C75][C78]. Interest, pretax income and debt change (derived) [C85]. May not sum due to rounding.*
 
-**Figure 10a – Finagle key rows, bull case (FY2025A–FY2031E explicit; FY2032E–FY2040E Finagle fade)**
+</div>
 
-| US$M | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
-|---|---|---|---|---|---|---|---|
-| Revenue | 37.0 | 50.0 | 77.7 | 167 | 284 | 389 | 502 |
-| Revenue growth (derived) | – | 35.2% | 55.4% | 115.4% | 69.9% | 36.8% | 29.0% |
-| EBITDA | −15.2 | −22.9 | −11.3 | 38.8 | 103 | 162 | 225 |
-| Stock-based compensation | 8.2 | 8.0 | 8.0 | 8.0 | 9.9 | 11.9 | 13.8 |
-| Interest | 2.4 | 4.5 | 6.8 | 6.8 | 7.1 | 18.9 | 29.7 |
-| Cash Taxes | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 14.7 |
-| Capex | 0.5 | 1.8 | 4.5 | 13.1 | 24.4 | 34.6 | 45.5 |
-| Debt, Market Value | 49.1 | 74.1 | 74.1 | 77.5 | 206 | 323 | 450 |
-| FCFE | −26.3 | −12.2 | −30.6 | 14.2 | 190 | 213 | 248 |
-| Equity, Intrinsic Value | 2,648 | 2,937 | 3,274 | 3,603 | 3,789 | 3,972 | 4,139 |
-| Cash | 67.9 | 55.7 | 25.1 | 39.4 | 229 | 443 | 691 |
-| Intrinsic Value per Share (US$) | 84.74 | 91.64 | 102.17 | 112.40 | 118.23 | 123.93 | 129.15 |
+Figure 14 compares the three cases with the market price. Even the bear value of $14.78 is about 111% above the $7.01 price, but every case assumes both approvals [P1][C77].
 
-| US$M | FY2032E | FY2033E | FY2034E | FY2035E | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
-|---|---|---|---|---|---|---|---|---|---|
-| Revenue | 577 | 658 | 742 | 828 | 915 | 1,001 | 1,085 | 1,163 | 1,233 |
-| Revenue growth (derived) | 15.0% | 13.9% | 12.8% | 11.7% | 10.5% | 9.4% | 8.3% | 7.2% | 6.1% |
-| EBITDA | 266 | 310 | 357 | 404 | 452 | 500 | 545 | 588 | 627 |
-| Stock-based compensation | 15.8 | 17.7 | 19.7 | 21.6 | 23.6 | 25.5 | 27.5 | 29.4 | 31.3 |
-| Interest | 41.4 | 49.0 | 57.1 | 65.6 | 74.4 | 83.2 | 91.9 | 100 | 108 |
-| Cash Taxes | 41.3 | 48.1 | 55.3 | 62.7 | 70.2 | 77.5 | 84.4 | 90.9 | 96.7 |
-| Capex | 52.8 | 60.5 | 68.6 | 77.0 | 85.4 | 93.7 | 102 | 109 | 116 |
-| Debt, Market Value | 533 | 621 | 713 | 808 | 904 | 999 | 1,091 | 1,176 | 1,254 |
-| FCFE | 198 | 223 | 248 | 272 | 295 | 314 | 331 | 344 | 352 |
-| Equity, Intrinsic Value | 4,374 | 4,608 | 4,841 | 5,075 | 5,311 | 5,551 | 5,800 | 6,063 | 6,344 |
-| Cash | 889 | 1,112 | 1,360 | 1,633 | 1,927 | 2,242 | 2,573 | 2,917 | 3,269 |
-| Intrinsic Value per Share (US$) | 136.47 | 143.76 | 151.05 | 158.34 | 165.70 | 173.20 | 180.98 | 189.16 | 197.95 |
+<div class="fig" markdown="1">
 
-*Source: C30, C57.*
-
-**Figure 10b – Finagle key rows, bear case (FY2025A–FY2031E explicit; FY2032E–FY2040E Finagle fade)**
-
-| US$M | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
-|---|---|---|---|---|---|---|---|
-| Revenue | 37.0 | 48.0 | 56.0 | 67.9 | 89.3 | 119 | 180 |
-| Revenue growth (derived) | – | 29.8% | 16.7% | 21.2% | 31.6% | 33.4% | 51.2% |
-| EBITDA | −15.2 | −24.7 | −25.2 | −24.5 | −16.4 | −5.5 | 25.8 |
-| Stock-based compensation | 8.2 | 8.0 | 8.0 | 8.0 | 8.0 | 8.0 | 8.0 |
-| Interest | 2.4 | 4.5 | 6.8 | 6.8 | 6.8 | 6.8 | 6.8 |
-| Cash Taxes | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Capex | 0.5 | 1.3 | 1.9 | 2.7 | 4.3 | 6.4 | 10.8 |
-| Debt, Market Value | 49.1 | 74.1 | 74.1 | 74.1 | 74.1 | 74.1 | 73.9 |
-| FCFE | −26.3 | −13.6 | −41.9 | −42.1 | −35.5 | −26.7 | 0.0 |
-| Equity, Intrinsic Value | 396 | 451 | 540 | 638 | 741 | 845 | 933 |
-| Cash | 67.9 | 54.4 | 12.5 | −29.6 | −65.1 | −91.8 | −91.8 |
-| Intrinsic Value per Share (US$) | 14.47 | 14.07 | 16.85 | 19.92 | 23.11 | 26.36 | 29.12 |
-
-| US$M | FY2032E | FY2033E | FY2034E | FY2035E | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
-|---|---|---|---|---|---|---|---|---|---|
-| Revenue | 207 | 236 | 266 | 297 | 328 | 359 | 389 | 417 | 442 |
-| Revenue growth (derived) | 15.0% | 13.9% | 12.8% | 11.7% | 10.5% | 9.4% | 8.3% | 7.2% | 6.1% |
-| EBITDA | 37.9 | 50.9 | 64.4 | 78.4 | 92.5 | 106 | 120 | 132 | 144 |
-| Stock-based compensation | 7.9 | 7.8 | 7.7 | 7.6 | 7.5 | 7.5 | 7.4 | 7.3 | 7.2 |
-| Interest | 6.8 | 7.0 | 9.4 | 11.9 | 14.4 | 17.0 | 19.6 | 22.0 | 24.4 |
-| Cash Taxes | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 6.5 | 21.5 |
-| Capex | 12.7 | 14.8 | 17.0 | 19.2 | 21.4 | 23.6 | 25.8 | 27.8 | 29.6 |
-| Debt, Market Value | 75.8 | 102 | 129 | 157 | 185 | 213 | 240 | 265 | 288 |
-| FCFE | 12.4 | 47.2 | 57.5 | 67.6 | 77.2 | 86.1 | 93.9 | 93.9 | 83.9 |
-| Equity, Intrinsic Value | 1,018 | 1,078 | 1,133 | 1,184 | 1,230 | 1,272 | 1,312 | 1,355 | 1,412 |
-| Cash | −79.4 | −32.2 | 25.3 | 92.9 | 170 | 256 | 350 | 444 | 528 |
-| Intrinsic Value per Share (US$) | 31.77 | 33.62 | 35.34 | 36.93 | 38.38 | 39.70 | 40.92 | 42.27 | 44.07 |
-
-*Source: C30, C58. The bear's SBC falls slightly after FY2031E because 5% of its FY2040E EBITDA ($7.2M) is below $8.0M.*
-
-**Figure 11 – Sensitivity of value per share (US$), one input at a time**
-
-| Change (Finagle rerun) | Bear | Base | Bull |
-|---|---|---|---|
-| As modelled | 14.47 | 62.70 | 84.74 |
-| Cost of equity −1 pt (9.45%) | 19.01 | 78.47 | 105.92 |
-| Cost of equity +1 pt (11.45%) | 11.39 | 51.81 | 70.12 |
-| Incremental margin (mc) −10 pts | 12.95 | 55.95 | 76.50 |
-| Incremental margin (mc) +10 pts | 17.52 | 69.44 | 92.98 |
-| gsnext −5 pts (10%) | 11.84 | 51.03 | 68.99 |
-| gsnext +5 pts (20%) | 20.03 | 76.65 | 103.58 |
-| roict 20% | 13.41 | 59.05 | 79.82 |
-| roict 30% | 15.19 | 65.12 | 88.01 |
-
-*Source: C61. Terminal growth unchanged in every run.*
-
-**Figure 12 – Scenarios vs. price**
+**Figure 14 – Scenarios vs. price**
 
 | | Bear | Base | Bull |
 |---|---|---|---|
-| Value per share, Finagle (US$) | 14.47 | 62.70 | 84.74 |
-| Equity value / enterprise value (US$M) | 396.0 / 445.1 | 1,941.5 / 1,990.5 | 2,647.9 / 2,697.0 |
-| Price, Oct 23, 2026 (US$) | 9.25 | 9.25 | 9.25 |
-| Finagle value vs. price | +56.4% | +577.8% | +816.1% |
+| Value per share at Year 0 (US$) | 14.78 | 62.95 | 84.95 |
+| Value per share at FY2026E / FY2030E (US$, nominal end-of-year) | 14.46 / 27.16 | 67.62 / 94.06 | 91.90 / 124.47 |
+| Equity value / enterprise value at Year 0 (US$M, derived) | 405.9 / 455.0 | 1,949.8 / 1,998.8 | 2,654.7 / 2,703.8 |
+| Price, 12 Dec 2026 (US$) | 7.01 | 7.01 | 7.01 |
+| Value vs. price (derived) | +110.9% | +798.1% | +1,111.8% |
 
-*Source: C56–C59. Values are on 32.05M shares with the Q3 2026 ATM issuance in the model, so no dilution allowance is applied [P4]. Analysts' average target is $23.50 (2 analysts) [E2], shown for context only.*
+*Source: valuation result [C75][C76][C83]. Enterprise value is equity value plus FY2025A debt of $49.1 (derived) [C77]. Values are on 32.05M shares with the Q3 2026 ATM issuance in the model [P4].*
 
-Figure 12b shows how the values moved from the previous update (Oct 26, 2026). Each step is a Finagle rerun that changes one input from the previous run.
+</div>
 
-**Figure 12b – Change in value per share from the previous update (US$)**
+### Caveats
 
-| | Bear | Base | Bull |
-|---|---|---|---|
-| Previous update, after ×0.90 dilution allowance | 13.10 | 58.68 | 79.52 |
-| Remove the ×0.90 allowance | +1.46 | +6.52 | +8.84 |
-| = Previous Finagle value | 14.56 | 65.20 | 88.36 |
-| Shares 30.50M → 32.05M | −0.70 | −3.15 | −4.26 |
-| Opening cash +$22M | +0.72 | +0.72 | +0.72 |
-| FY2026E debt $99.1M → $74.1M | −0.07 | −0.05 | −0.04 |
-| Interaction of the three | −0.03 | −0.03 | −0.03 |
-| **This update** | **14.47** | **62.70** | **84.74** |
+- **Approvals.** Every case assumes uniQure's AMT-130 and Bayer/BlueRock's bemdaneprocel are approved, and the values are not weighted for approval risk [P1].
+- **Terminal and fade weight.** About 85% of base value comes from cash flows after FY2031E, and 52.3% from after FY2040E (Figure 9) [C80]. The six explicit years contribute $7.16 of the $62.95 base value.
+- **Borrowing in free cash flow to equity.** Borrowing proceeds count as cash flow to equity, and each year's free cash flow is treated as paid out. At 2 times EBITDA, base debt rises to $938 by FY2040E ($1,253 bull, $287 bear), and new borrowing is part of each year's free cash flow to equity [C78]. The value depends on lenders funding 2 times EBITDA throughout [P3].
+- **Capital expenditure path.** Convergence keeps capital expenditure near the reported level for several years and lifts it to $88.2 in base FY2040E, with terminal depreciation of $61.3; the full inflation pass-through is what keeps terminal reinvestment from rising further [C78][C79].
+- **Bear funding.** The bear's cash is negative from FY2028E to FY2033E, reaching −$100 in FY2030E–FY2031E, with no funding modelled; the valuation treats the shortfall as negative dividends [C82].
+- **ATM timing.** The $22 of ATM proceeds is added to FY2025A opening cash, although it was received in Q3 2026. Discounting it by one year instead would lower value by about $0.07 a share (derived) [P4][C67].
+- **Oberland terms.** The revenue participation and the prepayment premiums are approximated through the 9.2% rate, not modelled separately [C63][D2].
+- **Opening debt.** The valuation starts from FY2025A debt of $49.1 (10-K); carrying value at September 30, 2026 was $50.8 [D1][A44].
+- **Parkinson's pool.** Value rests on the Parkinson's class assumptions: 100% platform share, 50% motor complications and 90% fitness [S63][S44]–[S47].
+- **Sensitivities.** No sensitivity reruns were made for this valuation.
+- **Model warnings.** The validation warnings and flags are listed verbatim in Appendix G.
 
-*Source: C66. May not sum due to rounding. Extra opening cash adds its face value per share; issuing 5% more shares at about $14.7 each (gross) dilutes a value of about $65 a share, so the ATM lowers value per share on these inputs.*
+This report draws no rating or price target.
 
-The spread mainly reflects core growth, CAL utilisation, approval timing and Parkinson's volume. On these inputs the $9.25 price is below the bear value, but every case assumes both approvals [P1].
-
-**Reader notes.**
-
-- **Terminal and fade weight.** About 85% of base value (84% bull) comes from cash flows after FY2031E, and about 53% from beyond FY2040E (Figure 8) [C60]. The six explicit years contribute $7.35 of the $62.70 base value.
-- **Borrowing in FCFE.** FCFE counts borrowing proceeds, and "none" distributions treat all FCFE as paid out. At 2× EBITDA, base debt rises to $939.0M by FY2040E ($1,253.9M bull, $287.6M bear), and new borrowing is part of each year's FCFE (base FY2040E: $57.7M of $262M) [C56]–[C58]. This is the standard FCFE calculation, not an error; the value depends on lenders funding 2× EBITDA throughout. David notes Medtronic runs at about 2× [P3].
-- **ATM timing.** The $22M of ATM proceeds is added to FY2025A opening cash, although it was received in Q3 2026. Discounting it by one year instead would lower value by about $0.07 a share (derived) [P4][C67].
-- **Bear funding.** The bear's cash reaches −$91.8M in FY2030E–FY2031E and stays negative from FY2028E to FY2033E with no funding modelled; Finagle treats the shortfall as negative dividends [C58].
-- **Oberland terms.** The revenue participation and the prepayment premiums (117.5%–125% early, then a 9.5%–10.5% IRR) are approximated through the 9.2% rate, not modelled separately [C63][D2].
-- **Opening debt.** Finagle starts from FY2025A debt of $49.077M (10-K); carrying value at September 30, 2026 was $50.8M (principal $52.5M including paid-in-kind interest) [D1][A44].
-- **Parkinson's pool.** Value rests on the PD class assumptions: 100% platform share, 50% motor complications and 90% fitness [S63][S44]–[S47] ★.
-- **Model warnings.** Finagle's validation warnings and flags are listed verbatim in Appendix G.
+---
 
 ---
 
 ### Appendix A – Bull and Bear Cases
 
 Figure 6 shows the three cases. Price is fixed at $20k throughout [P2]. The cases vary approval timing, ramp speed, utilisation, core growth and costs.
+<div class="fig" markdown="1">
 
 **Figure 6 – Scenarios**
 
@@ -500,11 +552,103 @@ Figure 6 shows the three cases. Price is fixed at $20k throughout [P2]. The case
 | EBITDA FY2029E | −16.4 | 71.2 | 103.0 |
 | EBITDA FY2030E | −5.5 | 120.6 | 161.5 |
 | EBITDA FY2031E | 25.8 | 170.8 | 225.0 |
-| Finagle value per share (US$) | 14.47 | 62.70 | 84.74 |
+| Value per share at Year 0 (US$) | 14.78 | 62.95 | 84.95 |
 
-*Source: E1, P2, S7, S14–S26, S30–S32, S37, S38, S43–S45, S59, S62–S64, C40, C46, C55–C58.*
+*Source: E1, P2, S7, S14–S26, S30–S32, S37, S38, S43–S45, S59, S62–S64, C40, C46, C55, C75.*
+
+</div>
 
 In the **bull** case, AMT-130 hits the capacity cap in FY2028E and clears the pool in FY2029E. It then settles at 3,500 a year (86% of US incidence); the treatable-pool model supports about 2,800–3,100 a year after the bull launch (Appendix E) [C71]. The Parkinson's class launches in FY2029E and follows the base's three-year ramp, but 8% of the pool is treated each year, so volume is 5,225 / 9,917 / 14,272 in FY2029E–31E [S21][S59][C46] ★. That needs about 95 centres at 3 cases a week by FY2031E, an aggressive build. Core grows 18% and CAL reaches 75% of capacity. The **bear** case is a slow launch in line with gene-therapy precedents [D22][D23]: no AMT-130 revenue in FY2027E, then 270, 1,000, 1,800 and 2,300 procedures in FY2028E–31E. The first Parkinson's class approval slips to 2030, a year after the base, and class volume follows a capacity ramp (330 / 2,500 in FY2030E–31E) toward the bear capacity of 4,500 [S22][S43]. The bear also applies the trial-style exclusion of patients who have had DBS, so the pool is about 138,000 and class demand about 8,500 in FY2031E and about 8,300–8,400 a year in FY2032E–33E (demand context); capacity, not demand, binds in every year to FY2031E [C55]. CAL reaches only $10M, and core costs grow faster. Bear EBITDA turns positive in FY2031E [S22][S37].
+
+The bull and bear valuation statements below show the key rows the result carries for each case. The bull reaches positive free cash flow to equity in FY2028E, and its cash low is $21.0 in FY2027E [C82]. The bear stays cash-flow negative through FY2030E, and its cash is negative from FY2028E to FY2033E, reaching −$100 in FY2030E–FY2031E, with no funding modelled [C82]. The bear's stock-based compensation falls slightly after FY2031E because 5% of its FY2040E EBITDA ($7.2) is below $8.0 [P3][C75].
+
+<div class="fig" markdown="1">
+
+**Bull case valuation statement, FY2025A–FY2031E (US$M unless noted)**
+
+| US$M | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
+|---|---|---|---|---|---|---|---|
+| Revenue | 37.0 | 50.0 | 77.7 | 167 | 284 | 389 | 502 |
+| EBITDA | −15.2 | −22.9 | −11.3 | 38.8 | 103 | 162 | 225 |
+| Stock-based compensation | 8.2 | 8.0 | 8.0 | 8.0 | 9.9 | 11.9 | 13.8 |
+| Cash tax | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 14.2 |
+| Capital expenditure | 0.5 | 1.0 | 1.8 | 3.2 | 5.3 | 8.6 | 13.3 |
+| Change in working capital | 4.0 | 2.4 | 5.2 | 16.8 | 21.9 | 19.6 | 21.1 |
+| Debt | 49.1 | 74.1 | 74.1 | 77.5 | 206 | 323 | 450 |
+| Cash | 67.9 | 54.1 | 21.0 | 28.4 | 216 | 435 | 695 |
+| Free cash flow to equity | −30.3 | −13.9 | −33.1 | 7.5 | 187 | 220 | 260 |
+| Equity value at year end | 2,655 | 2,945 | 3,286 | 3,621 | 3,811 | 3,989 | 4,146 |
+| Value per share at year end (derived) | 84.95 | 91.90 | 102.52 | 112.98 | 118.92 | 124.47 | 129.35 |
+
+*Source: valuation result [C75]. Value per share at year end = equity value at that year end ÷ 32.05M shares; Year 0 adds opening cash; nominal end-of-year dollars, not discounted back [C76]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Bull case valuation statement, FY2032E–FY2040E, valuation fade (US$M unless noted)**
+
+| US$M | FY2032E | FY2033E | FY2034E | FY2035E | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
+|---|---|---|---|---|---|---|---|---|---|
+| Revenue | 577 | 658 | 742 | 828 | 915 | 1,001 | 1,084 | 1,162 | 1,232 |
+| EBITDA | 266 | 310 | 357 | 404 | 452 | 499 | 545 | 588 | 626 |
+| Stock-based compensation | 15.8 | 17.7 | 19.7 | 21.6 | 23.6 | 25.5 | 27.5 | 29.4 | 31.3 |
+| Cash tax | 40.2 | 46.1 | 52.1 | 58.0 | 63.8 | 69.5 | 74.8 | 79.9 | 84.6 |
+| Capital expenditure | 20.0 | 28.7 | 39.7 | 52.7 | 67.3 | 82.7 | 97.7 | 111 | 121 |
+| Change in working capital | 14.1 | 15.0 | 15.7 | 16.1 | 16.3 | 16.1 | 15.5 | 14.5 | 13.1 |
+| Debt | 533 | 621 | 713 | 808 | 904 | 999 | 1,090 | 1,175 | 1,253 |
+| Cash | 913 | 1,155 | 1,419 | 1,704 | 2,007 | 2,324 | 2,653 | 2,991 | 3,336 |
+| Free cash flow to equity | 218 | 242 | 265 | 285 | 302 | 317 | 329 | 338 | 345 |
+| Equity value at year end | 4,360 | 4,573 | 4,785 | 4,999 | 5,218 | 5,445 | 5,684 | 5,939 | 6,213 |
+| Value per share at year end (derived) | 136.05 | 142.68 | 149.30 | 155.98 | 162.81 | 169.90 | 177.35 | 185.30 | 193.85 |
+
+*Source: valuation result [C75][C76]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Bear case valuation statement, FY2025A–FY2031E (US$M unless noted)**
+
+| US$M | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E |
+|---|---|---|---|---|---|---|---|
+| Revenue | 37.0 | 48.0 | 56.0 | 67.9 | 89.3 | 119 | 180 |
+| EBITDA | −15.2 | −24.7 | −25.2 | −24.5 | −16.4 | −5.5 | 25.8 |
+| Stock-based compensation | 8.2 | 8.0 | 8.0 | 8.0 | 8.0 | 8.0 | 8.0 |
+| Cash tax | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Capital expenditure | 0.5 | 0.8 | 1.2 | 1.8 | 2.5 | 3.5 | 4.8 |
+| Change in working capital | 4.0 | 2.1 | 1.5 | 2.2 | 4.0 | 5.6 | 11.4 |
+| Debt | 49.1 | 74.1 | 74.1 | 74.1 | 74.1 | 74.1 | 79.3 |
+| Cash | 67.9 | 52.8 | 10.1 | −33.2 | −70.9 | −100 | −100 |
+| Free cash flow to equity | −30.3 | −15.1 | −42.7 | −43.3 | −37.7 | −29.4 | 0.0 |
+| Equity value at year end | 406 | 463 | 554 | 655 | 762 | 870 | 961 |
+| Value per share at year end (derived) | 14.78 | 14.46 | 17.30 | 20.45 | 23.76 | 27.16 | 29.99 |
+
+*Source: valuation result [C75]. Value per share at year end = equity value at that year end ÷ 32.05M shares; Year 0 adds opening cash; nominal end-of-year dollars, not discounted back [C76]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Bear case valuation statement, FY2032E–FY2040E, valuation fade (US$M unless noted)**
+
+| US$M | FY2032E | FY2033E | FY2034E | FY2035E | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
+|---|---|---|---|---|---|---|---|---|---|
+| Revenue | 207 | 236 | 266 | 297 | 328 | 359 | 389 | 417 | 442 |
+| EBITDA | 37.9 | 50.9 | 64.4 | 78.4 | 92.4 | 106 | 120 | 132 | 144 |
+| Stock-based compensation | 7.9 | 7.8 | 7.7 | 7.6 | 7.5 | 7.5 | 7.4 | 7.3 | 7.2 |
+| Cash tax | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 20.1 |
+| Capital expenditure | 6.3 | 8.1 | 10.1 | 12.4 | 14.8 | 17.2 | 19.5 | 21.5 | 23.2 |
+| Change in working capital | 5.1 | 5.4 | 5.6 | 5.8 | 5.8 | 5.8 | 5.6 | 5.2 | 4.7 |
+| Debt | 75.8 | 102 | 129 | 157 | 185 | 213 | 239 | 265 | 287 |
+| Cash | −92.4 | −43.9 | 14.7 | 83.3 | 161 | 248 | 342 | 444 | 530 |
+| Free cash flow to equity | 7.9 | 48.5 | 58.7 | 68.5 | 77.9 | 86.7 | 94.5 | 101 | 86.8 |
+| Equity value at year end | 1,054 | 1,115 | 1,173 | 1,226 | 1,276 | 1,323 | 1,366 | 1,407 | 1,467 |
+| Value per share at year end (derived) | 32.87 | 34.79 | 36.58 | 38.26 | 39.82 | 41.27 | 42.62 | 43.91 | 45.78 |
+
+*Source: valuation result [C75][C76]. May not sum due to rounding.*
+
+</div>
 
 ### Appendix B – Numbered sources
 
@@ -597,6 +741,7 @@ In the **bull** case, AMT-130 hits the capacity cap in FY2028E and clears the po
 - **D87** Marder et al., "Rate of functional decline in Huntington's disease", Neurology, 2000: https://pubmed.ncbi.nlm.nih.gov/10668713/ (abstract snippet only)
 - **D88** HDSA, "Huntington's Disease Roadmap": https://hdsa.org/wp-content/uploads/2015/07/HD-Roadmap2.pdf (PDF; snippet only)
 - **D89** AMT-130 treatable-pool model (model output, not published): pool_model/amt130_pool_annual_terms.py (.json), amt130_pool_cases.py (.json), amt130_launch_cohort.py (.json), amt130_pool_chart.py; Parkinson's carry-forward illustration pool_model/pd_carry_forward_check.py (.json)
+- **D90** Collaborative valuation result for ClearPoint Neuro, version v13, 12 December 2026 (model output, not published; valuation-process commit a3e0c74): collab/valuation_result_v13.json, collab/case_{base,bull,bear}_v13.json, collab/notebook_{base,bull,bear}_v13.py, collab/valuation_request_v13.json
 
 **Actuals**
 
@@ -673,6 +818,10 @@ In the **bull** case, AMT-130 hits the capacity cap in FY2028E and clears the po
 - **P2** David (2026-10-23): all procedures $20k, both therapies, all cases; volumes = full use of ClearPoint capacity, ramping, from G7.
 - **P3** David (2026-10-26), valuation assumptions (the 2026 draw and the dilution allowance are superseded by P4): +$50M Oberland draw in 2026 (debt $49.077M → $99.077M); debt 2.0× EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta (med-tech beta is low); bull treated share 8%; distributions "none", no buybacks; dilution ≈10% for a ~$25M raise, applied as ×0.90.
 - **P4** David (2026-10-31): "Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1." Applied as: shares 32.05M; FY2025A (year-0) cash $45.923M + $22.0M = $67.923M; FY2026E debt $74.077M (the P3 $99.077M less $25M), held until the 2.0× EBITDA target applies; the ×0.90 dilution allowance is dropped because the issuance is now in the model.
+- **P5** Assumption (2026-12-12), valuation setup: "carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth." Applied in all three cases: cash 67.923, shares 32.05M, roict 25%, rd 9.2%, SBC paths, debt target and start years, explicit growth FY2026E–FY2031E and gsnext 15% carried from P3/P4; working-capital change not fixed at zero; price and risk-free rate fetched live; terminal growth left at the valuation default. Prompt input of collaborative valuation request v13.
+- **P6** Assumption (2026-12-12): "Use lam=1 and N=15." Applied as inflation pass-through lam = 1 (full pass-through, the Bradley-Jarrell terminal reinvestment rate) in all three cases, and a 15-year valuation horizon (year = 15). The capital-expenditure asset life N = 15 is the valuation's default, not a case input [C78]. Prompt input of request v13.
+- **P7** Assumption (2026-12-12): expected inflation pinned at 2.09%, the FRED 10-year breakeven inflation rate (T10YIE) of 2.09% on 11 December 2026, in all three cases, approved after an earlier collaborative run fell back to 2% when the FRED fetch timed out. Prompt input of request v13.
+- **P8** Assumption (2026-12-12): federal net operating loss carryforwards of 258.2 at year 0 in all three cases, the approximately $258.2M at 31 December 2025 in the FY2025 Form 10-K (D1), as in the 31 October 2026 valuation, approved after an earlier collaborative run left the loss carryforwards at the valuation default of 0. Prompt input of request v13.
 - **S1–S3** H2 2026E drivers: BDD = H2 2025A × 1.05; NNT = 2 × Q2 2026A × 1.03; CES = H1 run rate. All scaled to consensus.
 - **S4–S6** FY2027E growth 12% / 12% / 5%, scaled to consensus.
 - **S7** FY2028E core growth 15% (bear 8%, bull 18%): the low end of management's 15–20% (G12) and FY2027E consensus growth (15.4%, E1).
@@ -778,6 +927,17 @@ In the **bull** case, AMT-130 hits the capacity cap in FY2028E and clears the po
 - **C72** Duration arithmetic: 1.6 years × about 1 TFC point a year (A47) ≈ a 1.6-point band within the trial's TFC 9–13 window (A49); the full 4-point window implies a stay of about 4 years, m ≈ 0.27 and an unfiltered pool of 3,733 / 0.27 ≈ 13,800. Crossover: 2 of 6 controls lost in about a year (G15) gives m = −ln(1 − 2/6) ≈ 0.41 a year, a stay of about 2.4 years.
 - **C73** Launch-pool cohort and m = 0.40 sensitivity (D89, amt130_launch_cohort.json): with treatments drawn evenly from launch patients and later entrants, 2,232 of the 6,000 launch pool are treated before they leave. At m = 0.40 the unfiltered pool would be 9,218, so a filter of 0.65 is needed to hold it at 6,000: filter on stock and entrants, treated 330 / 2,500 / 2,886 / 2,074 / 1,858 (FY2027E–31E), then about 1,830–1,850; filter on the launch stock only, 3,000 through FY2031E, then 2,990 / 2,872 / 2,841 / 2,848 (FY2032E–35E).
 - **C74** Parkinson's carry-forward illustration (D89, pd_carry_forward_check.json): the Appendix C pool re-run with treated = min(forecast class volume, 6% of pool), so demand not served in the FY2029E–30E ramp stays in the pool: class demand 11,756 / 11,862 / 11,779 / 11,497 (FY2029E–32E) against 11,756 / 11,391 / 11,126 / 10,945 in the base (C40); FY2031E +653 procedures, about +$13M at $20k. Not applied to the forecast.
+- **C75** Collaborative valuation v13 result (D90), 12 December 2026: Year 0 value per share base $62.95 (62.953950927797024), bull $84.95 (84.94968208575645), bear $14.78 (14.783673257182041); FCFE and DDM equal in every case; ok true, not_a_valuation false, log empty; year 15; shares 32.05M; year-0 cash 67.923; price 7.01. Year-0 equity base 1,949.751, bull 2,654.652, bear 405.888. Operating forecast unchanged: revenue and EBITDA through FY2031E equal the 31 October 2026 forecast.
+- **C76** Forward values (D90, forward_value_convention): Year 0 = reported value per share = (equity[0] + cash[0]) ÷ shares. At index k > 0, value = equity[k] ÷ shares, the value at the end of year k in nominal dollars of year k, not discounted back to today, excluding cash on hand (cash is treated as paid out under "none" distributions). Index 1 = FY2026E, index 5 = FY2030E. Base FY2026E 67.6243, FY2030E 94.0579; bull 91.9014, 124.4698; bear 14.4567, 27.1578. Base series FY2025A–FY2040E: 62.95, 67.62, 75.88, 83.80, 90.03, 94.06, 97.34, 101.98, 107.03, 112.07, 117.16, 122.36, 127.75, 133.40, 139.41, 145.85. DDM equals FCFE at each index.
+- **C77** Value vs. price (derived, C75, C83): 62.95395 / 7.01 − 1 = 798.1%; 84.94968 / 7.01 − 1 = 1,111.8%; 14.78367 / 7.01 − 1 = 110.9%. Enterprise value at Year 0 = equity + FY2025A debt 49.077: base 1,998.8, bull 2,703.8, bear 455.0.
+- **C78** Valuation paths (D90): capex method 1 (convergence), no fallback, N = 15 (default). Base capex FY2025A–FY2040E: 0.5, 1.0, 1.7, 2.8, 4.6, 7.2, 11.0, 16.0, 22.5, 30.6, 40.0, 50.4, 61.3, 71.8, 81.0, 88.2; base D&A: 0.8, 1.3, 2.1, 3.3, 5.0, 7.3, 10.3, 14.2, 18.9, 24.5, 30.7, 37.5, 44.3, 50.9, 56.7, 61.3. Terminal capex / D&A: base 88.22 / 61.34, bull 121.03 / 84.15, bear 23.18 / 16.12. Working capital mode revenue: year-0 non-cash working capital 6.912, FY2025A change 4.006 (10-K); base change FY2026E–FY2040E: 2.2, 2.6, 11.0, 20.3, 16.7, 16.9, 11.5, 12.2, 12.8, 13.2, 13.3, 13.2, 12.7, 11.9, 10.7. Terminal reinvestment rate 0.12392 = (gt − lam × inflation) / (roict − lam × inflation) with lam 1. Base NOL: 258.2 at FY2025A, used up by FY2032E; base cash tax FY2032E 14.5. Debt FY2040E: base 938.1, bull 1,252.7, bear 287.2. Base cash low 14.998 (FY2027E–FY2028E).
+- **C79** Bridge from the 31 October 2026 valuation (D90, bridge_v12_to_v13; single-change reruns, each adding one change to the one before). Base Year 0 / FY2026E / FY2030E: prior 62.6952 / 67.3036 / 93.2330; version step with lam absent (= 0): no change; capex convergence −8.1130 / −8.9793 / −14.4882 → 54.5821 / 58.3243 / 78.7447; revenue-based working capital −0.0776 / −0.0162 / +1.6676 → 54.5045 / 58.3081 / 80.4124; lam = 1 at 2.00% inflation +7.8486 / +8.6673 / +12.7766 → 62.3531 / 66.9754 / 93.1890; inflation 2.00% → 2.09% +0.4294 / +0.4742 / +0.6981 → 62.7825 / 67.4495 / 93.8871; risk-free 4.953% → 4.929% +0.1715 / +0.1748 / +0.1709 → 62.9540 / 67.6243 / 94.0579; price 9.25 → 7.01: 0. Total base +0.2588 / +0.3207 / +0.8250. Year 0 bull: 84.7375; −10.7558; −0.1820; +10.3566; +0.5663; +0.2272 → 84.9497 (+0.2122). Year 0 bear: 14.4745; −0.4938; −0.3642; +1.0690; +0.0568; +0.0415 → 14.7837 (+0.3092). Base terminal capex / D&A by step: prior 88.53 / 22.19; convergence 168.43 / 116.92; working capital 142.42 / 98.86; lam 1 at 2% 91.59 / 63.58; inflation 2.09% 88.83 / 61.66; final 88.22 / 61.34. Prior forward values on the same convention: bull 91.6356 / 123.9328, bear 14.0698 / 26.3600 (FY2026E / FY2030E).
+- **C80** PV split (derived, D90), per share at Year 0, discounted at re 10.429%: explicit FY2026E–FY2031E = Σ fcfe[k]/(1+re)^k ÷ 32.05M for k = 1..6; fade FY2032E–FY2040E = k = 7..15; terminal = equity[15]/(1+re)^15 ÷ 32.05M; opening cash 67.923 ÷ 32.05M = 2.119. Base 7.158 / 20.741 / 32.936 / 2.119 = 62.954; bull 11.500 / 27.557 / 43.773 / 2.119 = 84.950; bear −3.873 / 6.200 / 10.337 / 2.119 = 14.784. Share from after FY2031E: base 85.3%, bull 84.0%, bear 111.9%. Terminal share: base 52.3%, bull 51.5%, bear 69.9%. The same method reproduces the 31 October 2026 split (C60: base 7.35 / 20.02 / 33.21 / 2.12).
+- **C81** Growth path = consecutive revenue in the valuation result (D90). Starting margin = FY2031E EBITDA ÷ revenue: base 170.8 / 410.4 = 41.6%, bull 44.8%, bear 14.3%. Fade growth FY2032E–FY2040E: 15.0%, 13.9%, 12.8%, 11.6%, 10.5%, 9.4%, 8.3%, 7.2%, 6.0% in all cases.
+- **C82** Sanity flags and validation (D90): flags base and bull "negative FCFE after year 1"; bear "negative cash", "negative FCFE after year 1". Minimum cash: base 15.0 (FY2027E–FY2028E), bull 21.0 (FY2027E), bear −100.3 (FY2030E–FY2031E; negative FY2028E–FY2033E). Validation warnings: base "average EBITDA growth is 80.2% and there are no acquisitions. If that growth includes acquired EBITDA, use an organic path and book the purchase price with acquisitions, or MnA stays zero." and, in all three cases, "forecast evidence mentions acquisitions but the case has none, so MnA stays zero".
+- **C83** Fetched inputs and defaults (D90): price 7.01 (Yahoo previous close, 12 December 2026); risk-free rate 4.929% (Yahoo ^TNX previous close, 12 December 2026); cost of equity 10.429% = 4.929% + 5.5%; terminal growth 4.929% (valuation default, not set in the request); tax 21%; non-operating assets 0; distributions "none"; working-capital mode revenue. Defaults filled: baseline.noa, distribution.mode, forecast.dwc.mode, rates.gt, rates.re, rates.t. The baseline build's own inflation fetch fell back to 2%, replaced by the pinned 2.09% (P7); its own NOL default of 0 was replaced by 258.2 (P8).
+- **C84** Run record and earlier runs (D90): collaborative valuation v13, run 12 December 2026 at 10:59 ET, valuation-process commit a3e0c74 (11 December 2026, "method=2 update to log-growth bridge"), forecast commit 49d48c3. Request v13 sha256 e3ac1f07…4595; result sha256 16ec7452…e398. v13 replaces an earlier collaborative run numbered v01 (same inputs except NOL 0 and inflation 2.00%: base 61.59, bull 83.37, bear 14.16 at Year 0). Prior valuation of 31 October 2026 (D80, valuation_v12/, commit 377f177): base 62.70, bull 84.74, bear 14.47; working-capital change zero; price 9.25 and 10-year yield 4.953% (23 October 2026).
+- **C85** Derived statement rows (D90): debt change = debt[k] − debt[k−1]; interest = 9.2% × debt[k−1] (FY2025A interest 2.388 as reported); pretax income = EBITDA − SBC − D&A − interest. Base interest FY2026E 4.5, FY2028E 6.8, FY2040E 81.0; base pretax FY2026E −37.4, FY2028E −6.1, FY2040E 303. The result does not carry free cash flow before borrowing, firm value, enterprise value, WACC or FCFF.
 
 **Not verified**
 
@@ -816,6 +976,7 @@ This appendix sets out the model behind Parkinson's demand in the forecast (Sect
 **Patients who have had DBS.** About 3,990 PD patients receive DBS each year [A10]. They stay in the pool. Every one-time-therapy trial we checked excludes prior DBS [A41], but no registry entry gives a biological or safety reason, and DBS has been combined with grafts in both orders in small case series [A42][A43]. We therefore treat the exclusion as a trial-entry rule, not a label rule [S44] ★. The bear applies it: removing the roughly 42,000 living DBS patients (3,990 a year ÷ the 0.095 leave rate) leaves about 138,000 [C55].
 
 Figure C1 shows the funnel from prevalence to the medically eligible pool.
+<div class="fig" markdown="1">
 
 **Figure C1 – Eligible-pool funnel, FY2026E**
 
@@ -830,6 +991,8 @@ Figure C1 shows the funnel from prevalence to the medically eligible pool.
 
 *Source: tags as shown. ★ = judgment call. May not sum due to rounding.*
 
+</div>
+
 **Checks on the eligible share.** Medically eligible patients make up 16% of PD (derived) [C42], which agrees with two published figures near 15%. Aspen Neuroscience's filing says roughly half of about 300,000 drug-refractory US patients may be eligible for cell-replacement surgery, about 15% of PD [A36]. A German conference abstract cites 10–15% [A12]. Neither states its criteria, so both confirm a share, not a level. Clinic studies give a lower bound: 4.5% under flexible criteria in Italian movement-disorder clinics [A37] and 6.6% eligible for referral to any device-aided therapy in a Dutch general hospital [A38]. Those studies use stricter clinical criteria, including age and severity, so a label-based pool should sit above them.
 
 **Flows.** Each year, the closing pool equals the opening pool plus entrants, less leavers and patients treated [C45].
@@ -840,6 +1003,7 @@ Figure C1 shows the funnel from prevalence to the medically eligible pool.
 - *Treated.* No one receives a one-time therapy before launch in FY2029E. From launch, 6% of the opening pool is treated each year [S45] ★, about 2.7 times the 2.2% of the pool that receives DBS each year [C49]. We judge that many more eligible patients would choose a one-time, potentially disease-modifying therapy than symptomatic hardware surgery; no published willingness study measures this. DBS continues alongside at 3,990 a year and is shown for context only: it is not deducted from one-time demand, and patients who have had DBS remain eligible [S44].
 
 Figure C2 shows that one-time treatment jumps at launch as the pre-launch backlog is drawn down, then eases and grows with entrants.
+<div class="fig" markdown="1">
 
 **Figure C2 – Pool model results**
 
@@ -852,6 +1016,8 @@ Figure C2 shows that one-time treatment jumps at launch as the pre-launch backlo
 | Memo: DBS (000s; not deducted) | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 |
 
 *Source: A10, A30–A35, A39, S44–S47, C40–C45.*
+
+</div>
 
 ![Figure C3 – Eligible pool and one-time therapy class demand, FY2026E–FY2040E](pd_pool_chart.png)
 
@@ -885,6 +1051,7 @@ Patients who are not treated in a capacity-limited year stay in the pool until t
 **Time step.** The identity can be applied to annual or quarterly flows. With quarterly flows, leavers each quarter are (m/4) × the pool at the start of the quarter. The annual figures are sums of quarterly flows, and the effective annual leave rate m_eff = L/S is below m whenever the pool falls during the year.
 
 Figure D1 shows how the three demand models use the structure.
+<div class="fig" markdown="1">
 
 **Figure D1 – One structure, three applications**
 
@@ -901,6 +1068,8 @@ Figure D1 shows how the three demand models use the structure.
 | Program-specific inputs | Prevalence, eligibility funnel, m, u, launch year | Launch pool, incidence, early-manifest share, m, P_t, capacity | Incidence and every funnel rate |
 
 *Source: tags as shown.*
+
+</div>
 
 **Parkinson's class: same identity, different treated rule.** The Parkinson's model in Appendix C keeps the same accounting, so its realised P and g satisfy the identity in every year. It differs in the rule for T. It sets u directly at 6% of the pool rather than deriving it from a target P_t, so P is an output: it settles at 0.06 / (0.095 + 0.06 + 0.029) ≈ 33% of entrants, the steady-state form of P = u/(m + g + u) [C45]. It also runs annually, and capacity is not inside the pool. The pool removes the full 6% of demand from launch, while ClearPoint volume ramps to one third and two thirds of that demand in FY2029E–30E [S64]. Under treated = min(capacity, demand), the unserved part would stay in the pool and raise later demand: on that rule class demand would be about 11,800 rather than 11,100 in FY2031E, about 650 procedures or $13M more (illustration only, not in the forecast) [C74]. An annual-terms table in the form of Figure E2 can be produced for the Parkinson's model on either rule; it is not shown because the forecast uses the Appendix C rule.
 
@@ -931,6 +1100,7 @@ Published evidence points to a longer stay.
 - *Trial crossover.* Of six high-dose control patients, four crossed over to treatment and two "failed to meet the study's inclusion criteria" about a year later [G15][A50]. Losing 2 of 6 in about a year implies m ≈ 0.41, a stay of about 2.4 years [C72]. Six patients is a very small sample.
 
 A longer stay with the same inflow gives a larger pool than 6,000: about 9,200 at m = 0.40 and about 13,800 at m = 0.27 [C72][C73]. Holding m at 0.62 is therefore consistent with uniQure's figure, which is likely to apply further screens (for example the trial's imaging criteria and age limits) that are not modelled separately. The sensitivity below shows what a longer stay with a filter would mean.
+<div class="fig" markdown="1">
 
 **Who gets treated.** Demand is capped at a treated share of entrants of P_t = 0.729: referral 90% × willingness 90% × coverage 90% [S67]. With m = 0.62 and g_t = 0.005 this gives a demand ceiling of u_d = 0.729 × 0.625 / 0.271 = 1.68 times the pool a year, high because the pool is small relative to inflow [C69]. Treated each quarter is the lower of capacity and demand, and capacity follows the forecast: launch July 1, 2027, 330 in the FY2027E half-year, 2,500 in FY2028E and 3,000 a year after [S68].
 
@@ -951,6 +1121,9 @@ A longer stay with the same inflow gives a larger pool than 6,000: about 9,200 a
 
 *Source: tags as shown.*
 
+</div>
+<div class="fig" markdown="1">
+
 **Annual terms.** Figure E2 sums the quarterly flows into years. Each row satisfies the Appendix D identity exactly: entrants − leavers − treated equals the change in the pool, and u = P(m_eff + g)/(1 − P) [C70].
 
 **Figure E2 – AMT-130 pool model, annual terms (base)**
@@ -969,11 +1142,14 @@ A longer stay with the same inflow gives a larger pool than 6,000: about 9,200 a
 
 *Source: C70. FY2027E covers July–December 2027 only. m_eff is below 0.62 because the pool falls within each year while leavers are charged on the quarter's opening pool.*
 
+</div>
+
 ![Figure E3 – AMT-130 treatable pool and patients treated, base, FY2027E–FY2035E](amt130_pool_chart.png)
 
 *Source: C70, C71.*
 
 **Reading the results.** Capacity binds from launch to the third quarter of FY2031E; demand binds from the fourth quarter [C70]. While capacity binds, the pool is drawn down from 6,000 to about 1,700, P rises from 0.18 toward 0.79 and g is strongly negative; the leavers in those years (about 9,600 over FY2027E–31E) are patients who leave the window without being treated because centres are full. Once the backlog is gone, the model settles at P ≈ 0.73 and g ≈ 0.5%, the targets built into u_d, with about 2,840–2,860 treated a year [C70][C71]. Of the 6,000 in the launch pool, about 2,230 are treated before they leave; the rest of the treated are later entrants [C73].
+<div class="fig" markdown="1">
 
 **Model vs. forecast volumes.** The forecast's AMT-130 volumes were set separately and are not changed here. Figure E4 compares them with the model.
 
@@ -989,6 +1165,8 @@ A longer stay with the same inflow gives a larger pool than 6,000: about 9,200 a
 | Bear pool model | 0 | 270 | 1,000 | 1,800 | 2,300 | 2,873–3,000 |
 
 *Source: C71, C22. Bull model capacity is 880 / 4,500, then 3,500; bear model capacity is the bear forecast volumes, then 3,000 [S68].*
+
+</div>
 
 - *Base.* The model matches the forecast except in FY2029E (3,000 vs. 3,170) and FY2031E (2,984 vs. 3,000). The forecast's FY2029E figure is the 6,000 less the 2,830 treated in FY2027E–28E [C22], which treats the 6,000 as a fixed stock with no new patients and no leavers. In the model, new patients roughly replace those who leave, but capacity of 3,000 caps FY2029E. At $20k a procedure [P2] the differences are $3.4M in FY2029E and $0.3M in FY2031E [C71]. From FY2032E the model's demand-limited level is about 2,840, about 5% below the forecast's 3,000 steady state [S30].
 - *Bull.* The bull forecast is above what the pool supports from FY2029E: the FY2027E–28E launch draws the pool down to about 2,100 by the end of FY2028E, after which entrants limit treatment to about 2,800–3,100 a year, against 4,120 and 3,500 in the forecast. The gap is 1,030 / 701 / 697 procedures in FY2029E–31E, about $14M–$21M a year [C71].
@@ -1009,6 +1187,7 @@ The forecast is therefore within the range the evidence supports only if the tre
 - The duration and crossover evidence was read from snippets or secondary research, and the crossover sample is six patients [A46]–[A48][A50].
 - The model holds capacity at 3,000 after FY2028E and does not model competition, label restrictions, re-treatment or patients outside the TFC window being treated.
 - Entrants are spread evenly through the year and treatments are drawn evenly from the pool.
+<div class="fig" markdown="1">
 
 **Figure E5 – What is verified and what is assumed**
 
@@ -1030,11 +1209,14 @@ The forecast is therefore within the range the evidence supports only if the tre
 
 *Source: tags as shown.*
 
+</div>
+
 ### Appendix F – Partner programs
 
 ClearPoint lists more than ten partner programs under FDA expedited review [D40]. **Two lines are in our forecast and valuation: the class of one-time Parkinson's cell/gene therapy procedures (Section 5), of which BRT-DA01 (bemdaneprocel) is the first to launch, and AMT-130 (Huntington's).** Because the valuation counts the whole Parkinson's class, the split of that class among the four Parkinson's therapies below (BRT-DA01, AB-1005, ANPD001, RNDP-001) is illustrative only and adds nothing to it. The non-Parkinson's programs other than AMT-130 are not in the forecast or valuation. We show them to size the optionality, on the same FY2031E horizon as the forecast. All volumes are US, at $20k per procedure [P2], and base cases are central estimates.
 
 Figure F1 shows that the quantified programs would reach about 8,700 procedures and $175M of revenue in FY2031E if all were approved. Of these, AMT-130 (3,000) is in the forecast, and the Parkinson's class is in the forecast at class demand (11,126 in FY2031E) rather than as the BRT-DA01 row alone (4,500); the other Parkinson's programs launch after FY2031E.
+<div class="fig long" markdown="1">
 
 **Figure F1 – Partners, incidence, steady-state patients and revenue**
 
@@ -1057,7 +1239,10 @@ Figure F1 shows that the quantified programs would reach about 8,700 procedures 
 
 *Source: slide 23 [D40]; tags as shown. Designations are not on the slide (its title says "10+ Programs Are Already Under FDA Expedited Review"); they come from partner releases. PD therapies share one patient pool (Figure F2a), so their rows are not independent. Values are FY2031E, the last explicit year, from Figure F3; steady-state funnel sizes for each program are in Figures F2a–F2f. Programs launching after FY2031E show zero.*
 
+</div>
+
 The four Parkinson's therapies share one patient pool, so we allocate one-time class demand (Appendix C) among them rather than size each separately. Each year, one-time class demand = 6% of the eligible pool (DBS not deducted). In this illustration BRT-DA01 keeps a single-product launch ramp to 5,000 (330 → 2,500 → 4,500 → 5,000) [S20], capped at class demand; the cap never binds, as class demand is 11,100–11,800 a year in FY2029E–31E. The remainder (class − bemdaneprocel) is split AB-1005 52% / ANPD001 24% / RNDP-001 24% [S52] ★. Each row is the smaller of its launch ramp (AB-1005 300 → 1,200 → 2,200; ANPD001 and RNDP-001 200 → 600 → 1,000) and its share of demand; their launches fall after FY2031E, so they are zero in every explicit year. Demand not taken up before a product launches is not carried forward ★. FY2031E: 4,500 / 0 / 0 / 0. In the forecast and valuation, class volume follows the three-year ramp to class demand and is not split (S62, S64).
+<div class="fig" markdown="1">
 
 **Figure F2a – Funnel: PD class (shared) – eligible-pool model**
 
@@ -1075,6 +1260,9 @@ The four Parkinson's therapies share one patient pool, so we allocate one-time c
 
 *Source: tags as shown. ★ = judgment call.*
 
+</div>
+<div class="fig" markdown="1">
+
 **Figure F2b – Funnel: NRTX-1001**
 
 | Step | Rate / input | Result | Source |
@@ -1088,6 +1276,9 @@ The four Parkinson's therapies share one patient pool, so we allocate one-time c
 | + prevalent backlog 143k–191k × same screens (11.9%) ÷ 10 yrs |  | 1,987 | A21, C52 |
 
 *Source: tags as shown. ★ = judgment call.*
+
+</div>
+<div class="fig" markdown="1">
 
 **Figure F2c – Funnel: AVB-101**
 
@@ -1104,6 +1295,9 @@ The four Parkinson's therapies share one patient pool, so we allocate one-time c
 
 *Source: tags as shown. ★ = judgment call.*
 
+</div>
+<div class="fig" markdown="1">
+
 **Figure F2d – Funnel: KEBILIDI**
 
 | Step | Rate / input | Result | Source |
@@ -1116,6 +1310,9 @@ The four Parkinson's therapies share one patient pool, so we allocate one-time c
 | × share (only approved therapy) | 100% | 13.9 | S55 |
 
 *Source: tags as shown. ★ = judgment call.*
+
+</div>
+<div class="fig" markdown="1">
 
 **Figure F2e – Funnel: RGX-121**
 
@@ -1130,6 +1327,9 @@ The four Parkinson's therapies share one patient pool, so we allocate one-time c
 
 *Source: tags as shown. ★ = judgment call.*
 
+</div>
+<div class="fig" markdown="1">
+
 **Figure F2f – Funnel: SRN-101**
 
 | Step | Rate / input | Result | Source |
@@ -1143,7 +1343,10 @@ The four Parkinson's therapies share one patient pool, so we allocate one-time c
 
 *Source: tags as shown. ★ = judgment call.*
 
+</div>
+
 Figure F3 shows the ramps, assuming every program is approved.
+<div class="fig" markdown="1">
 
 **Figure F3 – Ramp, procedures by year (100% approval)**
 
@@ -1162,7 +1365,10 @@ Figure F3 shows the ramps, assuming every program is approved.
 
 *Source: S20, S30, S52, S58, C40, C50, C54. In the forecast: AMT-130 and the four PD rows as one class (S62); the PD split is illustrative.*
 
+</div>
+
 Figure F4 shows total partner procedure revenue at different average probabilities of approval.
+<div class="fig" markdown="1">
 
 **Figure F4 – Total partner procedure revenue (US$M) by average probability of approval**
 
@@ -1175,6 +1381,8 @@ Figure F4 shows total partner procedure revenue at different average probabiliti
 
 *Source: Figure F3 × $20k [P2] × probability. KEBILIDI is already approved and held at 100% in every row. Approval probabilities are applied to each therapy independently, although the four Parkinson's therapies share one pool; if one fails, the others could take more of its demand, so the lower rows probably understate PD revenue.*
 
+</div>
+
 ![Figure F5 – Partner procedure revenue by probability of approval](partners/partners_v4_revenue_chart_to2031.png)
 
 *Figure F5 – Partner procedure revenue by probability of approval, FY2027E–FY2031E. Source: Figure F4.*
@@ -1183,9 +1391,11 @@ Figure F4 shows total partner procedure revenue at different average probabiliti
 
 ### Appendix G – Method
 
-We started from FY2025A reported lines and H1 2026A. Because 2026 guidance was revised, totals for FY2026E and the FY2027E core business are set to analyst consensus. Line forecasts come from simple drivers, scaled proportionally to those totals. The core business then grows at assumed rates through FY2030E. A separate procedure line multiplies volume by $20k: AMT-130 follows a centre-capacity ramp built from management's capacity comments, and Parkinson's volume follows the class-demand rule below. AMT-130 is capped by uniQure's treatable-patient estimate, then held at a steady state set as a share of HD incidence (S30); the treatable-pool model in Appendices D and E checks these volumes but does not set them (C71). The explicit years run to FY2031E (David, Oct 26, 2026), the first year base and bull Parkinson's volume equals class demand (S32). The underlying line model, forecast.json, still carries FY2032E; that year is not presented, and the valuation uses Finagle's fade from FY2032E. Parkinson's volume is the class of all one-time Parkinson's cell/gene therapy procedures, assumed to be 100% on ClearPoint's platform (S63): in the base and bull a three-year ramp from the FY2029E launch to class demand from the eligible-pool model in Appendix C, then class demand (S31, S44–S47, S62, S64, C40–C45); in the bear a capacity ramp toward 4,500, reaching 2,500 in FY2031E (S22, S43). A CAL preclinical uplift is added to the biologics and drug delivery line (S37, S38). Finagle runs a 15-year horizon to FY2040E so growth fades gradually to its default terminal rate (S29). EBITDA is gross profit (core and procedure margins) less core and procedure operating costs. The forecast was handed to Finagle with the filled inputs listed under S29, for an equity value per share. Shares, opening cash and FY2026E debt reflect the Q3 2026 ATM issuance and the optional $25M note sale (P4, A44); the operating forecast was not changed for the Q3 2026 results (G13). Values come from the Finagle runs in D80. Bull and bear cases change approval timing, ramp speed, capacity, utilisation, core totals and growth, and costs; the bull also raises the share of the Parkinson's pool treated (S59, C46), and the bear excludes patients who have had DBS from the pool (C55).
+We started from FY2025A reported lines and H1 2026A. Because 2026 guidance was revised, totals for FY2026E and the FY2027E core business are set to analyst consensus. Line forecasts come from simple drivers, scaled proportionally to those totals. The core business then grows at assumed rates through FY2030E. A separate procedure line multiplies volume by $20k: AMT-130 follows a centre-capacity ramp built from management's capacity comments, and Parkinson's volume follows the class-demand rule below. AMT-130 is capped by uniQure's treatable-patient estimate, then held at a steady state set as a share of HD incidence (S30); the treatable-pool model in Appendices D and E checks these volumes but does not set them (C71). The explicit years run to FY2031E (David, Oct 26, 2026), the first year base and bull Parkinson's volume equals class demand (S32). The underlying line model, forecast.json, still carries FY2032E; that year is not presented, and the valuation uses Finagle's fade from FY2032E. Parkinson's volume is the class of all one-time Parkinson's cell/gene therapy procedures, assumed to be 100% on ClearPoint's platform (S63): in the base and bull a three-year ramp from the FY2029E launch to class demand from the eligible-pool model in Appendix C, then class demand (S31, S44–S47, S62, S64, C40–C45); in the bear a capacity ramp toward 4,500, reaching 2,500 in FY2031E (S22, S43). A CAL preclinical uplift is added to the biologics and drug delivery line (S37, S38). Finagle runs a 15-year horizon to FY2040E so growth fades gradually to its default terminal rate (S29). EBITDA is gross profit (core and procedure margins) less core and procedure operating costs. The forecast was handed to Finagle with the filled inputs listed under S29, for an equity value per share. Shares, opening cash and FY2026E debt reflect the Q3 2026 ATM issuance and the optional $25M note sale (P4, A44); the operating forecast was not changed for the Q3 2026 results (G13). Values in the 31 October 2026 report came from the Finagle runs in D80; the valuation of 12 December 2026 is the collaborative run in D90, with the operating forecast unchanged. Bull and bear cases change approval timing, ramp speed, capacity, utilisation, core totals and growth, and costs; the bull also raises the share of the Parkinson's pool treated (S59, C46), and the bear excludes patients who have had DBS from the pool (C55).
 
-#### Finagle validation warnings and flags (verbatim)
+#### Validation warnings and flags (verbatim)
+
+From the collaborative valuation of 12 December 2026 (D90, C82):
 
 validate_case, all three cases: "forecast evidence mentions acquisitions but the case has none, so MnA stays zero"
 
