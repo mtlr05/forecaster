@@ -98,6 +98,7 @@ def main(argv=None):
         (out / case_name).write_text(json.dumps(ran, indent=2, default=str))
 
     write_notebooks(out, result)
+    attach_year_columns(result)
     _write_result(out, request, result)
     failed = any(not (item or {}).get("ok") for item in result["scenarios"].values())
     return 1 if failed else 0
@@ -149,6 +150,62 @@ def _fetched(case):
         "dwc": dwc.get("value"),
         "dwc_source": dwc.get("source"),
     }
+
+
+YEAR_COLUMNS = (
+    "revenue", "ebitda", "sbc", "da", "interest", "income_pretax", "nol",
+    "income_taxable", "tax_cash", "tax", "capex", "MnA", "dDebt", "dwc",
+    "fcf", "fcfe", "fcff", "buybacks", "dividend", "cash", "cashBS", "noa",
+    "equity", "debt", "EV", "wacc", "firm", "shares", "price",
+    "value_per_share", "value_per_share_DDM",
+)
+
+
+def attach_year_columns(result):
+    """Save the year-statement columns from each scenario notebook.
+
+    Replays the notebook with the spreadsheet call removed and keeps every
+    column the base-case year statement looks up. A replay error is recorded
+    on the scenario and does not discard the valuation.
+    """
+    import contextlib
+    import io
+
+    scenarios = (result or {}).get("scenarios") or {}
+    for scenario in scenarios.values():
+        if not isinstance(scenario, dict):
+            continue
+        code = scenario.get("notebook_code")
+        if not code:
+            continue
+        cols, error = _replay_year_columns(str(code), contextlib, io)
+        scenario["per_year_from_notebook_replay"] = {
+            "label": "replay of notebook_code with display_fin skipped",
+            "cols": cols,
+            "error": error,
+        }
+
+
+def _replay_year_columns(code, contextlib, io):
+    lines = [line for line in code.splitlines() if "display_fin" not in line]
+    namespace = {}
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            exec(compile("\n".join(lines), "<notebook>", "exec"), namespace)
+        tables = [value.fin for value in namespace.values() if hasattr(value, "fin")]
+        if not tables:
+            return None, "replay produced no fin table"
+        fin = tables[0]
+        missing = [key for key in YEAR_COLUMNS if key not in fin.columns]
+        cols = {
+            key: [float(value) for value in fin[key]]
+            for key in YEAR_COLUMNS
+            if key in fin.columns
+        }
+        error = ("missing columns: " + ", ".join(missing)) if missing else None
+        return cols, error
+    except Exception as exc:
+        return None, "%s: %s" % (type(exc).__name__, exc)
 
 
 def write_notebooks(out, result):
