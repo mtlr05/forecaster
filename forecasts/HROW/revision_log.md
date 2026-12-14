@@ -1,3 +1,19 @@
+# HROW forecast revision log — 11 December 2026 (America/Toronto)
+
+## Valuation update to v08 (new valuation version, flat depreciation through FY2030E)
+
+Trigger: 11 December 2026, “rerun the valuation in collaborative mode, make sure that the finagle bot pulls the new repo. Keep depreciation constant at the year-0 value until 2030.” The operating forecast is unchanged. All v07 prompt inputs are carried forward, including the 15-year horizon. Terminal growth was not set.
+
+v08 is `collab/valuation_request_v08.json`, sha256 `390b84869b329e90b09f4db9b14bbd5ed29ca81c3a69ade308440686c4e5f4df`, and `collab/valuation_result_v08.json`, sha256 `9b6080f1241d38c9cb1d3233091c1a43caa59f0666add57a3f0d88a1a58f84af`, run 11 December 2026 at 13:59 ET (America/Toronto) on valuation commit `a3e0c7413712df0d6df2e18d560a794e2e391dbc`, fast-forwarded from fd50e97. The request differs from v07 only in `version` v08, `parent_version` v07, and a new prompt input `baseline.da` = [18.906 × 6], FY2025A–FY2030E. Value per share is $176.21 base, $211.91 bull and $104.37 bear, against the pinned $28.30 price on 15 November 2026. That is −$3.33 / −$5.78 / +$0.54 a share against v07 ($179.54 / $217.69 / $103.83). Terminal growth remains the valuation default of 5.10%. not_a_valuation is false and sanity_flags are empty. Validation warnings are unchanged from v07.
+
+Three changes drive the move: the default capital-expenditure method is now convergence, which lowers near-term capital expenditure and raises late and terminal capital expenditure; working capital is now held at its year-0 share of revenue (42.521) instead of staying unchanged; and depreciation is held at 18.906 through FY2030E instead of growing with revenue. In the base, the present value of FY2026E–FY2040E free cash flow to equity rises $8.43 a share (capital expenditure +$15.47, working capital −$6.29, cash tax −$0.74, split by line), and the present value of terminal equity falls $11.76. The bear rises because its explicit-period gain exceeds its terminal decline.
+
+The note on the new prompt item still reads “DRAFT, not final.” The result records a relayed confirmation of 18.906 including intangible amortization, held through FY2030E inclusive.
+
+The Valuation section, the summary base value, the Appendix A schedules' source tags and year statements, Appendix B tags D29, C34, C35 and P16, and the run record were updated. v07 moved to the run history in Appendix B. Forecast sections were not changed. This render is 47 pages and 43 figures, and no table splits across a page.
+
+---
+
 # HROW forecast revision log — 5 December 2026 (America/Toronto)
 
 ## Valuation update to v07 (15-year horizon)
