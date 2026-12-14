@@ -1,0 +1,5424 @@
+{
+ "ticker": "CLPT",
+ "mode": "collaborative",
+ "version": "v13",
+ "parent_version": null,
+ "follows": "CLPT v12; replaces v01",
+ "currency": "USD",
+ "finagle_commit": "a3e0c7413712df0d6df2e18d560a794e2e391dbc",
+ "git_log_last8": [
+  "a3e0c74 2026-12-11 11:33:59 -0500 method=2 update to log-growth bridge",
+  "cae8b40 2026-12-08 16:57:39 -0500 pkl update",
+  "49e57ed 2026-12-08 16:54:59 -0500 update pkl",
+  "9a322ba 2026-12-08 16:51:26 -0500 new tests",
+  "0a79ddf 2026-12-08 15:19:20 -0500 Update README.md",
+  "406f842 2026-12-08 15:10:39 -0500 new capex method=1",
+  "32e2e69 2026-12-07 13:39:35 -0500 forecast_dwc method added",
+  "fd50e97 2026-11-22 17:26:23 -0500 Update test_agent_inflation.py"
+ ],
+ "git_status_short_tracked": [
+  " D .ipynb_checkpoints/Valuation_template-checkpoint.ipynb",
+  " D finagle.egg-info/PKG-INFO",
+  " D finagle.egg-info/SOURCES.txt",
+  " D finagle.egg-info/dependency_links.txt",
+  " D finagle.egg-info/requires.txt",
+  " D finagle.egg-info/top_level.txt",
+  " D \"tests/.ipynb_checkpoints/Valuation notebook-checkpoint.ipynb\""
+ ],
+ "ff_log": {
+  "git_fetch": {
+   "returncode": 0,
+   "stdout": "",
+   "stderr": ""
+  },
+  "git_merge_ff_only": {
+   "returncode": 0,
+   "stdout": "Already up to date.",
+   "stderr": ""
+  }
+ },
+ "run_at": "2026-12-12T10:59:57.577204-05:00",
+ "sec_user_agent": "David May davidmay44@hotmail.com",
+ "hash_check": {
+  "file_sha256": "e3ac1f079a2abdddcc761213fd14a6c02101c3dde540ebca7c2c952cdc814595",
+  "matches_brief": true,
+  "path": "/workspace/forecaster-work/output/CLPT/2026-12-12/collab/valuation_request_v13.json"
+ },
+ "request_diff_v13_vs_v01": {
+  "differences": [
+   {
+    "change": "list length",
+    "path": "prompt_inputs",
+    "v01": 26,
+    "v13": 28
+   },
+   {
+    "change": "only in v13",
+    "path": "prompt_inputs[26]",
+    "v13": {
+     "path": "baseline.nol",
+     "value": 258.2,
+     "applies_to": [
+      "base",
+      "bull",
+      "bear"
+     ],
+     "quote": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+     "date": "2026-12-12",
+     "note": "David, 12 December 2026, approved restoring baseline.nol = 258.2, the federal net operating loss carryforwards of approximately $258.2 million at 31 December 2025 in the FY2025 Form 10-K, in all three scenarios, as in CLPT v12 (run_finagle.py, source 10k). v01 left it at Finagle's default of 0."
+    }
+   },
+   {
+    "change": "only in v13",
+    "path": "prompt_inputs[27]",
+    "v13": {
+     "path": "rates.inflation",
+     "value": 0.0209,
+     "applies_to": [
+      "base",
+      "bull",
+      "bear"
+     ],
+     "quote": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+     "date": "2026-12-12",
+     "as_of": "2026-12-11",
+     "note": "David, 12 December 2026, approved pinning rates.inflation = 0.0209, the FRED 10-year breakeven (T10YIE) of 2.09 percent on 11 December 2026, in all three scenarios, because FRED timed out in Finagle's build_baseline for v01 and inflation fell back to 0.02. The Finagle bot fetched this FRED value outside the v01 run and recorded it in valuation_result_v01.json."
+    }
+   },
+   {
+    "change": "value",
+    "path": "version",
+    "v01": "v01",
+    "v13": "v13"
+   }
+  ],
+  "only_expected_differences": false,
+  "unexpected": [
+   {
+    "change": "list length",
+    "path": "prompt_inputs",
+    "v01": 26,
+    "v13": 28
+   }
+  ],
+  "new_prompt_inputs": [
+   {
+    "path": "baseline.nol",
+    "value": 258.2,
+    "applies_to": [
+     "base",
+     "bull",
+     "bear"
+    ],
+    "quote": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+    "date": "2026-12-12",
+    "note": "David, 12 December 2026, approved restoring baseline.nol = 258.2, the federal net operating loss carryforwards of approximately $258.2 million at 31 December 2025 in the FY2025 Form 10-K, in all three scenarios, as in CLPT v12 (run_finagle.py, source 10k). v01 left it at Finagle's default of 0."
+   },
+   {
+    "path": "rates.inflation",
+    "value": 0.0209,
+    "applies_to": [
+     "base",
+     "bull",
+     "bear"
+    ],
+    "quote": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+    "date": "2026-12-12",
+    "as_of": "2026-12-11",
+    "note": "David, 12 December 2026, approved pinning rates.inflation = 0.0209, the FRED 10-year breakeven (T10YIE) of 2.09 percent on 11 December 2026, in all three scenarios, because FRED timed out in Finagle's build_baseline for v01 and inflation fell back to 0.02. The Finagle bot fetched this FRED value outside the v01 run and recorded it in valuation_result_v01.json."
+   }
+  ],
+  "v01_prompt_inputs_unchanged": true,
+  "forecaster_block_unchanged": true,
+  "parent_version": {
+   "v01": null,
+   "v13": null
+  }
+ },
+ "relayed_provenance": {
+  "relayed_by": "Forecaster (id 77617ace-e7d2-45a4-85d4-a3e09ac4ca6f)",
+  "status": "relayed provenance, not a first-hand statement from David in this run",
+  "date": "2026-12-12",
+  "t269u": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+  "applied_as": "baseline.nol = 258.2 and rates.inflation = 0.0209 as prompt leaves (source prompt) for base, bull and bear; the request version is v13."
+ },
+ "fetched_by_build_baseline": {
+  "price": {
+   "value": 7.01,
+   "source": "yahoo",
+   "evidence": "info.previousClose",
+   "as_of": "2026-12-12",
+   "currency": "USD"
+  },
+  "risk_free": {
+   "value": 0.04929,
+   "source": "yahoo",
+   "evidence": "^TNX info.previousClose 4.929 on 2026-12-12, percent divided by 100",
+   "as_of": "2026-12-12"
+  },
+  "inflation": {
+   "value": 0.02,
+   "source": "assumption",
+   "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target."
+  },
+  "lam_default": {
+   "value": 0.25,
+   "source": "assumption",
+   "evidence": "Partial inflation pass-through; 0 is g/ROIC, 1 is Bradley-Jarrell."
+  },
+  "shares_before_prompt_override": {
+   "value": 29.663875,
+   "source": "10k",
+   "evidence": "dei:EntityCommonStockSharesOutstanding",
+   "period_end": "2026-03-06",
+   "note": "Share count is as of 2026-03-06, the 10-K cover date, not the fiscal period end."
+  },
+  "baseline_wc": {
+   "value": 6.912,
+   "source": "10k",
+   "evidence": "AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0)",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+  },
+  "baseline_dwc": {
+   "value": 4.006,
+   "source": "10k",
+   "evidence": "AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0) minus AssetsCurrent - (CashAndCashEquivalentsAtCarryingValue) - (LiabilitiesCurrent - 0)",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Year-0 working capital minus the prior-year balance at 2024-12-31."
+  },
+  "baseline_nol": {
+   "value": 0,
+   "source": "assumption",
+   "evidence": "No net operating loss was stated."
+  },
+  "baseline_cash_before_prompt": {
+   "value": 45.923,
+   "source": "10k",
+   "evidence": "CashAndCashEquivalentsAtCarryingValue",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Cash and cash equivalents. Short-term investments were not found."
+  },
+  "build_baseline_warnings": [
+   "The fred inflation series T10YIE could not be loaded: TimeoutError: The read operation timed out"
+  ],
+  "fred_inflation_status": "FAILED: The fred inflation series T10YIE could not be loaded: TimeoutError: The read operation timed out"
+ },
+ "fred_fetched_outside_finagle": {
+  "ok": true,
+  "observed": "2026-12-11",
+  "percent": 2.09,
+  "value": 0.0209
+ },
+ "forward_value_convention": "Year 0 (FY2025A, fin index 0) is the reported run_case value_per_share: (equity[0] + noa[0]) / shares + cash[0] / shares, where equity[0] is the PV at the year-0 date of FCFE for years 1..15 and the terminal. Forward value at index k (1 = FY2026E, fin date 2026-12-31; 5 = FY2030E, fin date 2030-12-30) is Finagles own fin[value_per_share][k] = (equity[k] + noa[k]) / shares[k] = years[k].equity / years[k].shares: the PV at the end of year k of FCFE for years k+1..15 and the terminal, valued at cost of equity re, in dollars of year k (nominal, NOT discounted back to today), ex any cash on hand at k. Finagle adds cash only at index 0 (value() adds fin[cash][0] / shares). cashBS is 0 after index 0 because distribution mode is none (fcf_to_bs is not called), so cashBS adds nothing at k; the forward value does not add the balance-sheet cash column. Because FCFE are treated as paid out when earned, cash accumulated from positive FCFE is not part of the value; plus_cash_column_fcfe shows (equity[k] + noa[k] + cash[k]) / shares[k] as an alternative that extends the year-0 formula to k (cash[k] = cash0 + cumulative FCFE, retained). discounted_to_year0_at_re divides by (1+re)^k. DDM at k is fin[DDM][k] (+ noa/shares); with no distribution policy the DDM and FCFE series coincide.",
+ "defaults_filled_union": [
+  "baseline.noa",
+  "distribution.mode",
+  "forecast.dwc.mode",
+  "rates.gt",
+  "rates.re",
+  "rates.t"
+ ],
+ "scenarios": {
+  "base": {
+   "ok": true,
+   "not_a_valuation": false,
+   "not_a_valuation_reason": [],
+   "value_per_share": 62.953950927797024,
+   "value_per_share_DDM": 62.95395092779702,
+   "forward": {
+    "index_0": {
+     "index": 0,
+     "fin_index_date": "2025-12-31",
+     "primary_fcfe_equity_over_shares": 62.953950927797024,
+     "fin_value_per_share_column": 62.953950927797024,
+     "ddm_per_share": 62.95395092779702,
+     "plus_cash_column_fcfe": 62.953950927797024,
+     "cash_column_per_share": 2.119282371294852,
+     "cashBS_per_share": 2.119282371294852,
+     "equity": 1949.7511272358945,
+     "shares": 32.05,
+     "cash_column": 67.923,
+     "cashBS": 67.923,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 62.953950927797024,
+      "plus_cash_column_fcfe": 62.953950927797024
+     }
+    },
+    "index_1": {
+     "index": 1,
+     "fin_index_date": "2026-12-31",
+     "primary_fcfe_equity_over_shares": 67.62432842053919,
+     "fin_value_per_share_column": 67.62432842053919,
+     "ddm_per_share": 67.62432842053919,
+     "plus_cash_column_fcfe": 69.29839851155462,
+     "cash_column_per_share": 1.6740700910154496,
+     "cashBS_per_share": 0.0,
+     "equity": 2167.3597258782806,
+     "shares": 32.05,
+     "cash_column": 53.653946417045155,
+     "cashBS": 0.0,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 61.23783464537321,
+      "plus_cash_column_fcfe": 62.75380426478065
+     }
+    },
+    "index_5": {
+     "index": 5,
+     "fin_index_date": "2030-12-30",
+     "primary_fcfe_equity_over_shares": 94.05794729746279,
+     "fin_value_per_share_column": 94.05794729746279,
+     "ddm_per_share": 94.0579472974628,
+     "plus_cash_column_fcfe": 102.39305608309954,
+     "cash_column_per_share": 8.335108785636741,
+     "cashBS_per_share": 0.0,
+     "equity": 3014.5572108836823,
+     "shares": 32.05,
+     "cash_column": 267.14023657965754,
+     "cashBS": 0.0,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 57.27693890666866,
+      "plus_cash_column_fcfe": 62.352634585902685
+     }
+    }
+   },
+   "year": 15,
+   "applied_prompt_paths": [
+    "baseline.cash",
+    "market.shares",
+    "rates.roict",
+    "rates.rd",
+    "forecast.sbc",
+    "debt.mode",
+    "debt.values",
+    "debt.leverage",
+    "debt.start_year",
+    "forecast.sales_growth",
+    "forecast.ebitda_growth",
+    "forecast.margin_path.me",
+    "forecast.margin_path.gsnext",
+    "year",
+    "rates.lam",
+    "baseline.nol",
+    "rates.inflation"
+   ],
+   "capex": {
+    "method_called": null,
+    "method_used": "method 1, capex convergence (forecast_capex default, method=None); no fallback",
+    "da_bridge_attribute_after_run": "growth",
+    "forecast_capex_args": {
+     "capex_f": [
+      0.522
+     ],
+     "method": null,
+     "lam": 1,
+     "inflation": 0.0209
+    },
+    "N": 15,
+    "N_source": "forecast_capex default; N is not a case field and compile does not pass it",
+    "fallback_log": [],
+    "lam": 1,
+    "inflation": 0.0209,
+    "reinvestment_b": 0.12391968572675688,
+    "terminal_capex": 88.21960849569813,
+    "terminal_da": 61.33998455069904,
+    "terminal_capex_over_da": 1.4382072173947549,
+    "terminal_dwc": 10.736433550056956
+   },
+   "dwc": {
+    "mode": "revenue",
+    "wc0": 6.912,
+    "year0_dwc": 4.006,
+    "dwc_path": [
+     4.006,
+     2.2489090560000005,
+     2.6454506735554557,
+     11.008521358111288,
+     20.29139553520319,
+     16.698681863273844,
+     16.927255254876613,
+     11.509832061153052,
+     12.248878377799665,
+     12.824651743848175,
+     13.193332504810517,
+     13.31379752302921,
+     13.150325494753714,
+     12.675345385649914,
+     11.872019167554091,
+     10.736433550056956
+    ],
+    "wc_level_path": [
+     6.912,
+     9.160909056000001,
+     11.806359729555457,
+     22.814881087666745,
+     43.106276622869935,
+     59.804958486143775,
+     76.73221374102039,
+     88.24204580217344,
+     100.4909241799731,
+     113.31557592382129,
+     126.5089084286318,
+     139.82270595166102,
+     152.97303144641472,
+     165.64837683206463,
+     177.52039599961873,
+     188.25682954967567
+    ]
+   },
+   "paths": {
+    "revenue": [
+     36.971,
+     48.999995473,
+     63.15001816571104,
+     122.03254755383783,
+     230.56744112038834,
+     319.88557873136887,
+     410.4263128210742,
+     471.9902597442353,
+     537.5072276993325,
+     606.1039000983213,
+     676.6725771867689,
+     747.8855992099044,
+     818.2242398155959,
+     886.022300326716,
+     949.5235185911318,
+     1006.9507009955236
+    ],
+    "ebitda": [
+     -15.17,
+     -23.55473206,
+     -19.5274617460415,
+     11.994841014814721,
+     71.2025157738366,
+     120.60118355986161,
+     170.79587856221025,
+     201.5778520237908,
+     234.33633600133945,
+     268.63467220083385,
+     303.9190107450576,
+     339.5255217566254,
+     374.69484205947117,
+     408.5938723150313,
+     440.3444814472392,
+     469.0580726494351
+    ],
+    "da": [
+     0.814,
+     1.339617214916494,
+     2.1394705664224363,
+     3.315898235140143,
+     4.987298384580844,
+     7.279453771733022,
+     10.311017256256156,
+     14.173382779497137,
+     18.90665937952806,
+     24.475150170632627,
+     30.747174421711524,
+     37.484725868477256,
+     44.34786818607313,
+     50.916722235228846,
+     56.73060427987946,
+     61.33998455069904
+    ],
+    "capex": [
+     0.522,
+     0.9503284669548423,
+     1.66771996375754,
+     2.8211012262712303,
+     4.6000268332837955,
+     7.230165085632927,
+     10.95423908156465,
+     15.997877625863973,
+     22.521052271195686,
+     30.56054817108451,
+     39.9741975736359,
+     50.401623112736445,
+     61.25696046796107,
+     71.7649716919584,
+     81.04304409439787,
+     88.21960849569813
+    ],
+    "dwc": [
+     4.006,
+     2.2489090560000005,
+     2.6454506735554557,
+     11.008521358111288,
+     20.29139553520319,
+     16.698681863273844,
+     16.927255254876613,
+     11.509832061153052,
+     12.248878377799665,
+     12.824651743848175,
+     13.193332504810517,
+     13.31379752302921,
+     13.150325494753714,
+     12.675345385649914,
+     11.872019167554091,
+     10.736433550056956
+    ],
+    "sbc": [
+     8.18,
+     8.0,
+     8.0,
+     8.0,
+     9.289596828568943,
+     10.579193657137886,
+     11.868790485706828,
+     13.158387314275771,
+     14.447984142844714,
+     15.737580971413657,
+     17.0271777999826,
+     18.316774628551542,
+     19.60637145712048,
+     20.895968285689428,
+     22.185565114258374,
+     23.475161942827313
+    ],
+    "debt": [
+     49.077,
+     74.077,
+     74.077,
+     90.72686556956779,
+     142.4050315476732,
+     241.20236711972322,
+     341.5917571244205,
+     403.1557040475816,
+     468.6726720026789,
+     537.2693444016677,
+     607.8380214901152,
+     679.0510435132508,
+     749.3896841189423,
+     817.1877446300626,
+     880.6889628944784,
+     938.1161452988702
+    ],
+    "cash": [
+     67.923,
+     53.653946417045155,
+     14.99823003369066,
+     14.998230033690657,
+     95.35102095617648,
+     267.14023657965754,
+     476.3846025494024,
+     652.893982659127,
+     832.0218598329625,
+     1028.0986861229387,
+     1239.5525518369952,
+     1464.499188486022,
+     1700.910057381388,
+     1946.7760144257134,
+     2200.2279349502937,
+     2459.5824976996264
+    ],
+    "cashBS": [
+     67.923,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fcfe": [
+     -30.320999999999998,
+     -14.269053582954845,
+     -38.655716383354495,
+     -2.6645352591003757e-15,
+     80.35279092248582,
+     171.78921562348103,
+     209.24436596974488,
+     176.50938010972462,
+     179.12787717383546,
+     196.07682628997622,
+     211.45386571405658,
+     224.9466366490268,
+     236.4108688953661,
+     245.86595704432543,
+     253.45192052458043,
+     259.35456274933284
+    ],
+    "equity": [
+     1949.7511272358945,
+     2167.3597258782806,
+     2432.049388073481,
+     2685.6878187556645,
+     2885.425410451207,
+     3014.5572108836823,
+     3119.7010164369963,
+     3268.545255331486,
+     3430.2939628361714,
+     3591.96249393038,
+     3755.1143967083226,
+     3921.788640492007,
+     4094.3811089135525,
+     4275.518157717822,
+     4467.960025861633,
+     4674.569014209409
+    ],
+    "tax_cash": [
+     0.055,
+     0.0,
+     0.0,
+     0.0,
+     -3.552713678800501e-15,
+     0.0,
+     3.552713678800501e-15,
+     14.539880180487785,
+     34.417187218383724,
+     38.91385159925363,
+     43.410334556066104,
+     47.83861388932625,
+     52.136260346742276,
+     56.24583947958576,
+     60.111878304898475,
+     63.6761037296195
+    ],
+    "nol": [
+     258.2,
+     295.60943327491646,
+     332.0914495873804,
+     338.22759080770584,
+     289.64884187941925,
+     200.00756865081448,
+     73.58211560558175,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rates": {
+    "risk_free": 0.04929,
+    "re": 0.10429,
+    "gt": 0.04929,
+    "roict": 0.25,
+    "inflation": 0.0209,
+    "lam": 1,
+    "t": 0.21,
+    "rd": 0.092
+   },
+   "steps": [
+    {
+     "method": "forecast_ebitda",
+     "args": {
+      "ebitda_ttm": -15.17,
+      "gf": [
+       0.552718,
+       -0.170975,
+       -1.614255,
+       4.936095,
+       0.693777,
+       0.416204
+      ],
+      "me": 0.41614261373312317,
+      "mc": 0.5,
+      "gsnext": 0.15
+     }
+    },
+    {
+     "method": "forecast_dwc",
+     "args": {
+      "dwc_f": [
+       4.006
+      ],
+      "wc0": 6.912
+     }
+    },
+    {
+     "method": "forecast_capex",
+     "args": {
+      "capex_f": [
+       0.522
+      ],
+      "method": null,
+      "lam": 1,
+      "inflation": 0.0209
+     }
+    },
+    {
+     "method": "load_financials",
+     "args": {}
+    },
+    {
+     "method": "fcf_from_ebitda",
+     "args": {}
+    },
+    {
+     "method": "fcf_to_debt",
+     "args": {
+      "leverage": 2.0,
+      "year_d": 3
+     }
+    },
+    {
+     "method": "value",
+     "args": {}
+    }
+   ],
+   "validation": {
+    "errors": [],
+    "warnings": [
+     "average EBITDA growth is 80.2% and there are no acquisitions. If that growth includes acquired EBITDA, use an organic path and book the purchase price with acquisitions, or MnA stays zero.",
+     "forecast evidence mentions acquisitions but the case has none, so MnA stays zero"
+    ],
+    "missing": []
+   },
+   "log": [],
+   "sanity_flags": [
+    "negative FCFE after year 1"
+   ],
+   "defaults_filled": [
+    "baseline.noa",
+    "distribution.mode",
+    "forecast.dwc.mode",
+    "rates.gt",
+    "rates.re",
+    "rates.t"
+   ],
+   "year0_cash": 67.923,
+   "shares_used": 32.05,
+   "price_used": 7.01,
+   "min_cash": 14.998230033690657
+  },
+  "bull": {
+   "ok": true,
+   "not_a_valuation": false,
+   "not_a_valuation_reason": [],
+   "value_per_share": 84.94968208575645,
+   "value_per_share_DDM": 84.94968208575646,
+   "forward": {
+    "index_0": {
+     "index": 0,
+     "fin_index_date": "2025-12-31",
+     "primary_fcfe_equity_over_shares": 84.94968208575645,
+     "fin_value_per_share_column": 84.94968208575645,
+     "ddm_per_share": 84.94968208575646,
+     "plus_cash_column_fcfe": 84.94968208575645,
+     "cash_column_per_share": 2.119282371294852,
+     "cashBS_per_share": 2.119282371294852,
+     "equity": 2654.714310848494,
+     "shares": 32.05,
+     "cash_column": 67.923,
+     "cashBS": 67.923,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 84.94968208575645,
+      "plus_cash_column_fcfe": 84.94968208575645
+     }
+    },
+    "index_1": {
+     "index": 1,
+     "fin_index_date": "2026-12-31",
+     "primary_fcfe_equity_over_shares": 91.90140531345249,
+     "fin_value_per_share_column": 91.90140531345249,
+     "ddm_per_share": 91.90140531345249,
+     "plus_cash_column_fcfe": 93.58806447197766,
+     "cash_column_per_share": 1.6866591585251691,
+     "cashBS_per_share": 0.0,
+     "equity": 2945.440040296152,
+     "shares": 32.05,
+     "cash_column": 54.05742603073166,
+     "cashBS": 0.0,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 83.22216565707603,
+      "plus_cash_column_fcfe": 84.7495354227401
+     }
+    },
+    "index_5": {
+     "index": 5,
+     "fin_index_date": "2030-12-30",
+     "primary_fcfe_equity_over_shares": 124.46980051241522,
+     "fin_value_per_share_column": 124.46980051241522,
+     "ddm_per_share": 124.46980051241519,
+     "plus_cash_column_fcfe": 138.04883755569494,
+     "cash_column_per_share": 13.57903704327973,
+     "cashBS_per_share": 0.0,
+     "equity": 3989.2571064229073,
+     "shares": 32.05,
+     "cash_column": 435.2081372371153,
+     "cashBS": 0.0,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 75.79635070206507,
+      "plus_cash_column_fcfe": 84.06535611294866
+     }
+    }
+   },
+   "year": 15,
+   "applied_prompt_paths": [
+    "baseline.cash",
+    "market.shares",
+    "rates.roict",
+    "rates.rd",
+    "forecast.sbc",
+    "debt.mode",
+    "debt.values",
+    "debt.leverage",
+    "debt.start_year",
+    "forecast.sales_growth",
+    "forecast.ebitda_growth",
+    "forecast.margin_path.me",
+    "forecast.margin_path.gsnext",
+    "year",
+    "rates.lam",
+    "baseline.nol",
+    "rates.inflation"
+   ],
+   "capex": {
+    "method_called": null,
+    "method_used": "method 1, capex convergence (forecast_capex default, method=None); no fallback",
+    "da_bridge_attribute_after_run": "growth",
+    "forecast_capex_args": {
+     "capex_f": [
+      0.522
+     ],
+     "method": null,
+     "lam": 1,
+     "inflation": 0.0209
+    },
+    "N": 15,
+    "N_source": "forecast_capex default; N is not a case field and compile does not pass it",
+    "fallback_log": [],
+    "lam": 1,
+    "inflation": 0.0209,
+    "reinvestment_b": 0.12391968572675688,
+    "terminal_capex": 121.03052943034814,
+    "terminal_da": 84.15374917224324,
+    "terminal_capex_over_da": 1.4382072173947553,
+    "terminal_dwc": 13.135695992181708
+   },
+   "dwc": {
+    "mode": "revenue",
+    "wc0": 6.912,
+    "year0_dwc": 4.006,
+    "dwc_path": [
+     4.006,
+     2.435864832,
+     5.1787171169279995,
+     16.765956242428892,
+     21.879242022785668,
+     19.583964229571915,
+     21.123757330299174,
+     14.081925266102038,
+     14.986125687438445,
+     15.690566679090466,
+     16.141636242515634,
+     16.289021484517622,
+     16.089018489422397,
+     15.507894945330074,
+     14.525050043039425,
+     13.135695992181708
+    ],
+    "wc_level_path": [
+     6.912,
+     9.347864831999999,
+     14.526581948927998,
+     31.29253819135689,
+     53.17178021414256,
+     72.75574444371448,
+     93.87950177401365,
+     107.96142704011568,
+     122.94755272755413,
+     138.6381194066446,
+     154.77975564916022,
+     171.06877713367786,
+     187.15779562310024,
+     202.6656905684303,
+     217.19074061146972,
+     230.32643660365142
+    ]
+   },
+   "paths": {
+    "revenue": [
+     36.971,
+     49.99998708099999,
+     77.699979923874,
+     167.37795565287266,
+     284.40594419807076,
+     389.15691953538317,
+     502.14396123944726,
+     577.4655554253643,
+     657.6235491739591,
+     741.5494665195398,
+     827.8880709064099,
+     915.0150114886005,
+     1001.0721733191034,
+     1084.0210136003243,
+     1161.7127996450597,
+     1231.973189767593
+    ],
+    "ebitda": [
+     -15.17,
+     -22.92598107,
+     -11.29544746534044,
+     38.755775911987186,
+     102.95630769700634,
+     161.53237235444882,
+     224.96694263990267,
+     266.39381944215705,
+     310.4807160038842,
+     356.63997054395355,
+     404.1262029567321,
+     452.0460202769369,
+     499.3774592837135,
+     544.9993214383851,
+     587.7298037629895,
+     626.3730183303828
+    ],
+    "da": [
+     0.814,
+     1.3936282643216407,
+     2.3093744293931486,
+     3.7039628830313625,
+     5.7499459920252765,
+     8.639443546759749,
+     12.56413641249714,
+     17.684972185110688,
+     24.093560579734536,
+     31.770383401380062,
+     40.54793975655338,
+     50.088727139228695,
+     59.88748355398936,
+     69.30379231467917,
+     77.625212389921,
+     84.15374917224324
+    ],
+    "capex": [
+     0.522,
+     0.9886440672683354,
+     1.8001602359645077,
+     3.1512590225620323,
+     5.303453656397151,
+     8.580946462444263,
+     13.347912305391494,
+     19.96150285614785,
+     28.699535244335966,
+     39.66963739069073,
+     52.71610759419256,
+     67.34884913727265,
+     82.72156842354028,
+     97.68077117436933,
+     110.89223515964865,
+     121.03052943034814
+    ],
+    "dwc": [
+     4.006,
+     2.435864832,
+     5.1787171169279995,
+     16.765956242428892,
+     21.879242022785668,
+     19.583964229571915,
+     21.123757330299174,
+     14.081925266102038,
+     14.986125687438445,
+     15.690566679090466,
+     16.141636242515634,
+     16.289021484517622,
+     16.089018489422397,
+     15.507894945330074,
+     14.525050043039425,
+     13.135695992181708
+    ],
+    "sbc": [
+     8.18,
+     8.0,
+     8.0,
+     8.0,
+     9.945717209159552,
+     11.891434418319106,
+     13.837151627478658,
+     15.782868836638212,
+     17.728586045797762,
+     19.674303254957316,
+     21.62002046411687,
+     23.565737673276423,
+     25.511454882435974,
+     27.457172091595528,
+     29.402889300755078,
+     31.34860650991463
+    ],
+    "debt": [
+     49.077,
+     74.077,
+     74.077,
+     77.51155182397437,
+     205.91261539401268,
+     323.06474470889765,
+     449.93388527980534,
+     532.7876388843141,
+     620.9614320077684,
+     713.2799410879071,
+     808.2524059134641,
+     904.0920405538737,
+     998.754918567427,
+     1089.9986428767702,
+     1175.459607525979,
+     1252.7460366607656
+    ],
+    "cash": [
+     67.923,
+     54.05742603073166,
+     20.968017212498715,
+     28.426045683469354,
+     215.52394129436595,
+     435.2081372371153,
+     694.7727245601111,
+     912.5783503974668,
+     1154.6773073836673,
+     1419.378793188297,
+     1704.347279576919,
+     2006.8233146898774,
+     2323.8967113063595,
+     2652.774356384569,
+     2990.9764914938546,
+     3336.4058635954643
+    ],
+    "cashBS": [
+     67.923,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fcfe": [
+     -30.320999999999998,
+     -13.865573969268338,
+     -33.08940881823295,
+     7.458028470970638,
+     187.09789561089661,
+     219.68419594274934,
+     259.56458732299586,
+     217.8056258373557,
+     242.09895698620042,
+     264.7014858046297,
+     284.96848638862195,
+     302.4760351129585,
+     317.07339661648206,
+     328.8776450782095,
+     338.2021351092857,
+     345.4293721016096
+    ],
+    "equity": [
+     2654.714310848494,
+     2945.440040296152,
+     3285.7093909168707,
+     3620.9179948246206,
+     3811.4456368939836,
+     3989.2571064229073,
+     4145.732142728756,
+     4360.284922056583,
+     4572.920079591664,
+     4785.128428887649,
+     4999.200986347719,
+     5218.091622100963,
+     5445.213000753391,
+     5684.216619523751,
+     5938.821435664598,
+     6212.751751088449
+    ],
+    "tax_cash": [
+     0.055,
+     0.0,
+     0.0,
+     -2.6645352591003757e-15,
+     0.0,
+     0.0,
+     14.240718111426585,
+     40.221732804679874,
+     46.124842386208954,
+     52.09403475000932,
+     58.030662512754624,
+     63.84679016528254,
+     69.46843115442967,
+     74.83410995002048,
+     79.88858365480661,
+     84.57295953872533
+    ],
+    "nol": [
+     258.2,
+     295.0346933343216,
+     323.4545992290552,
+     303.21787020009936,
+     223.0882884720835,
+     101.03075469896268,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rates": {
+    "risk_free": 0.04929,
+    "re": 0.10429,
+    "gt": 0.04929,
+    "roict": 0.25,
+    "inflation": 0.0209,
+    "lam": 1,
+    "t": 0.21,
+    "rd": 0.092
+   },
+   "steps": [
+    {
+     "method": "forecast_ebitda",
+     "args": {
+      "ebitda_ttm": -15.17,
+      "gf": [
+       0.511271,
+       -0.507308,
+       -4.431097,
+       1.656541,
+       0.568941,
+       0.392705
+      ],
+      "me": 0.4480128409482699,
+      "mc": 0.55,
+      "gsnext": 0.15
+     }
+    },
+    {
+     "method": "forecast_dwc",
+     "args": {
+      "dwc_f": [
+       4.006
+      ],
+      "wc0": 6.912
+     }
+    },
+    {
+     "method": "forecast_capex",
+     "args": {
+      "capex_f": [
+       0.522
+      ],
+      "method": null,
+      "lam": 1,
+      "inflation": 0.0209
+     }
+    },
+    {
+     "method": "load_financials",
+     "args": {}
+    },
+    {
+     "method": "fcf_from_ebitda",
+     "args": {}
+    },
+    {
+     "method": "fcf_to_debt",
+     "args": {
+      "leverage": 2.0,
+      "year_d": 3
+     }
+    },
+    {
+     "method": "value",
+     "args": {}
+    }
+   ],
+   "validation": {
+    "errors": [],
+    "warnings": [
+     "forecast evidence mentions acquisitions but the case has none, so MnA stays zero"
+    ],
+    "missing": []
+   },
+   "log": [],
+   "sanity_flags": [
+    "negative FCFE after year 1"
+   ],
+   "defaults_filled": [
+    "baseline.noa",
+    "distribution.mode",
+    "forecast.dwc.mode",
+    "rates.gt",
+    "rates.re",
+    "rates.t"
+   ],
+   "year0_cash": 67.923,
+   "shares_used": 32.05,
+   "price_used": 7.01,
+   "min_cash": 20.968017212498715
+  },
+  "bear": {
+   "ok": true,
+   "not_a_valuation": false,
+   "not_a_valuation_reason": [],
+   "value_per_share": 14.783673257182041,
+   "value_per_share_DDM": 14.783673257182045,
+   "forward": {
+    "index_0": {
+     "index": 0,
+     "fin_index_date": "2025-12-31",
+     "primary_fcfe_equity_over_shares": 14.783673257182041,
+     "fin_value_per_share_column": 14.783673257182041,
+     "ddm_per_share": 14.783673257182045,
+     "plus_cash_column_fcfe": 14.783673257182041,
+     "cash_column_per_share": 2.119282371294852,
+     "cashBS_per_share": 2.119282371294852,
+     "equity": 405.89372789268435,
+     "shares": 32.05,
+     "cash_column": 67.923,
+     "cashBS": 67.923,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 14.783673257182041,
+      "plus_cash_column_fcfe": 14.783673257182041
+     }
+    },
+    "index_1": {
+     "index": 1,
+     "fin_index_date": "2026-12-31",
+     "primary_fcfe_equity_over_shares": 14.456728049581024,
+     "fin_value_per_share_column": 14.456728049581024,
+     "ddm_per_share": 14.456728049581029,
+     "plus_cash_column_fcfe": 16.104442582671215,
+     "cash_column_per_share": 1.6477145330901912,
+     "cashBS_per_share": 0.0,
+     "equity": 463.33813398907176,
+     "shares": 32.05,
+     "cash_column": 52.80925078554063,
+     "cashBS": 0.0,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 13.091423493449206,
+      "plus_cash_column_fcfe": 14.583526594165678
+     }
+    },
+    "index_5": {
+     "index": 5,
+     "fin_index_date": "2030-12-30",
+     "primary_fcfe_equity_over_shares": 27.15784350514104,
+     "fin_value_per_share_column": 27.15784350514104,
+     "ddm_per_share": 27.157843505141045,
+     "plus_cash_column_fcfe": 24.02717969816344,
+     "cash_column_per_share": -3.1306638069776045,
+     "cashBS_per_share": 0.0,
+     "equity": 870.4088843397703,
+     "shares": 32.05,
+     "cash_column": -100.33777501363221,
+     "cashBS": 0.0,
+     "discounted_to_year0_at_re": {
+      "primary_fcfe_equity_over_shares": 16.537870408349768,
+      "plus_cash_column_fcfe": 14.63144097030895
+     }
+    }
+   },
+   "year": 15,
+   "applied_prompt_paths": [
+    "baseline.cash",
+    "market.shares",
+    "rates.roict",
+    "rates.rd",
+    "forecast.sbc",
+    "debt.mode",
+    "debt.values",
+    "debt.leverage",
+    "debt.start_year",
+    "forecast.sales_growth",
+    "forecast.ebitda_growth",
+    "forecast.margin_path.me",
+    "forecast.margin_path.gsnext",
+    "year",
+    "rates.lam",
+    "baseline.nol",
+    "rates.inflation"
+   ],
+   "capex": {
+    "method_called": null,
+    "method_used": "method 1, capex convergence (forecast_capex default, method=None); no fallback",
+    "da_bridge_attribute_after_run": "growth",
+    "forecast_capex_args": {
+     "capex_f": [
+      0.522
+     ],
+     "method": null,
+     "lam": 1,
+     "inflation": 0.0209
+    },
+    "N": 15,
+    "N_source": "forecast_capex default; N is not a case field and compile does not pass it",
+    "fallback_log": [],
+    "lam": 1,
+    "inflation": 0.0209,
+    "reinvestment_b": 0.12391968572675688,
+    "terminal_capex": 23.181622687113702,
+    "terminal_da": 16.11841632188867,
+    "terminal_capex_over_da": 1.4382072173947547,
+    "terminal_dwc": 4.713563593169402
+   },
+   "dwc": {
+    "mode": "revenue",
+    "wc0": 6.912,
+    "year0_dwc": 4.006,
+    "dwc_path": [
+     4.006,
+     2.061953280000001,
+     1.4956618713177592,
+     2.2210555670460033,
+     4.00806915163939,
+     5.576093313611062,
+     11.412533056457926,
+     5.053104936010818,
+     5.377564803952071,
+     5.630343751772073,
+     5.7922038521743024,
+     5.845091016378203,
+     5.773322696163819,
+     5.564794515989926,
+     5.212114159202841,
+     4.713563593169402
+    ],
+    "wc_level_path": [
+     6.912,
+     8.97395328,
+     10.46961515131776,
+     12.690670718363762,
+     16.698739870003152,
+     22.274833183614213,
+     33.68736624007214,
+     38.740471176082956,
+     44.118035980035025,
+     49.7483797318071,
+     55.5405835839814,
+     61.38567460035961,
+     67.15899729652342,
+     72.72379181251335,
+     77.9359059717162,
+     82.64946956488559
+    ]
+   },
+   "paths": {
+    "revenue": [
+     36.971,
+     48.000003865,
+     56.000020509167946,
+     67.88003286004437,
+     89.31844787816645,
+     119.14393194898743,
+     180.18744462698308,
+     207.21556132103052,
+     235.97915338800274,
+     266.0948129433797,
+     297.0762320143774,
+     328.3405346715705,
+     359.22096195743165,
+     388.98601086522444,
+     416.86463826393515,
+     442.07661158613803
+    ],
+    "ebitda": [
+     -15.17,
+     -24.732591539999998,
+     -25.193879104812538,
+     -24.507874970667597,
+     -16.372510382029457,
+     -5.510479446769272,
+     25.755473970090478,
+     37.918126482411836,
+     50.86174291254935,
+     64.41378971246897,
+     78.35542829441793,
+     92.42436449015482,
+     106.32055676879234,
+     119.71482877729909,
+     132.26021110671888,
+     143.60559910171014
+    ],
+    "da": [
+     0.814,
+     1.1335170530405616,
+     1.5489515617652643,
+     2.077082472446814,
+     2.7332274288847325,
+     3.529424736458376,
+     4.472374940328956,
+     5.561329292848825,
+     6.78617635856196,
+     8.126018340097584,
+     9.548531383933788,
+     11.010359184364976,
+     12.458694005458655,
+     13.834060708966799,
+     15.07415443747207,
+     16.11841632188867
+    ],
+    "capex": [
+     0.522,
+     0.8041203944593653,
+     1.2074096662002396,
+     1.7671410563776038,
+     2.5209880269463234,
+     3.5055272417555843,
+     4.751370610793662,
+     6.2772216660111,
+     8.083492140246145,
+     10.146437230838425,
+     12.413982333606102,
+     14.80442929990575,
+     17.208983371481917,
+     19.498524877096774,
+     21.534326634964028,
+     23.181622687113702
+    ],
+    "dwc": [
+     4.006,
+     2.061953280000001,
+     1.4956618713177592,
+     2.2210555670460033,
+     4.00806915163939,
+     5.576093313611062,
+     11.412533056457926,
+     5.053104936010818,
+     5.377564803952071,
+     5.630343751772073,
+     5.7922038521743024,
+     5.845091016378203,
+     5.773322696163819,
+     5.564794515989926,
+     5.212114159202841,
+     4.713563593169402
+    ],
+    "sbc": [
+     8.18,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     7.9098971906569036,
+     7.819794381313807,
+     7.729691571970711,
+     7.639588762627614,
+     7.549485953284517,
+     7.45938314394142,
+     7.369280334598324,
+     7.2791775252552275,
+     7.189074715912131
+    ],
+    "debt": [
+     49.077,
+     74.077,
+     74.077,
+     74.077,
+     74.077,
+     74.077,
+     79.30051369716111,
+     75.83625296482367,
+     101.7234858250987,
+     128.82757942493794,
+     156.71085658883587,
+     184.84872898030963,
+     212.6411135375847,
+     239.42965755459818,
+     264.52042221343777,
+     287.2111982034203
+    ],
+    "cash": [
+     67.923,
+     52.80925078554063,
+     10.09721614321009,
+     -33.213939450881114,
+     -70.93059101149629,
+     -100.33777501363221,
+     -100.33777501363221,
+     -92.41978031637545,
+     -43.92859114182685,
+     14.724258919991065,
+     83.2650521228046,
+     161.21088392869183,
+     247.8760529769836,
+     342.38384359815336,
+     443.6816725492667,
+     530.4543057846147
+    ],
+    "cashBS": [
+     67.923,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fcfe": [
+     -30.320999999999998,
+     -15.113749214459373,
+     -42.712034642330536,
+     -43.311155594091204,
+     -37.71665156061517,
+     -29.407184002135917,
+     2.6645352591003757e-15,
+     7.917994697256758,
+     48.4911891745486,
+     58.652850061817915,
+     68.54079320281355,
+     77.94583180588721,
+     86.66516904829176,
+     94.50779062116976,
+     101.29782895111335,
+     86.77263323534802
+    ],
+    "equity": [
+     405.89372789268435,
+     463.33813398907176,
+     554.3717026251226,
+     655.4982830859879,
+     761.5768505896408,
+     870.4088843397703,
+     961.183826887565,
+     1053.5076934964125,
+     1114.8868216766045,
+     1172.5055182474398,
+     1226.2453255426517,
+     1276.1846187376077,
+     1322.612743577461,
+     1366.0402359839848,
+     1407.206743243641,
+     1467.1917012611725
+    ],
+    "tax_cash": [
+     0.055,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -4.884981308350689e-15,
+     -4.440892098500626e-15,
+     -4.440892098500626e-15,
+     -5.329070518200751e-15,
+     5.329070518200751e-15,
+     1.7763568394002505e-15,
+     5.329070518200751e-15,
+     3.552713678800501e-15,
+     3.552713678800501e-15,
+     20.103602016513115
+    ],
+    "nol": [
+     258.2,
+     296.58119259304056,
+     338.13910725961836,
+     379.53914870273275,
+     413.4599705136469,
+     437.31495869687456,
+     430.846943667113,
+     413.6956909283457,
+     384.41685402843586,
+     345.21733492394424,
+     295.902164083182,
+     236.4550435368496,
+     167.05864698364581,
+     88.11014169536965,
+     0.2307910464010945,
+     0.0
+    ]
+   },
+   "rates": {
+    "risk_free": 0.04929,
+    "re": 0.10429,
+    "gt": 0.04929,
+    "roict": 0.25,
+    "inflation": 0.0209,
+    "lam": 1,
+    "t": 0.21,
+    "rd": 0.092
+   },
+   "steps": [
+    {
+     "method": "forecast_ebitda",
+     "args": {
+      "ebitda_ttm": -15.17,
+      "gf": [
+       0.630362,
+       0.018651,
+       -0.027229,
+       -0.331949,
+       -0.663431,
+       -5.673908
+      ],
+      "me": 0.14293711764106784,
+      "mc": 0.45,
+      "gsnext": 0.15
+     }
+    },
+    {
+     "method": "forecast_dwc",
+     "args": {
+      "dwc_f": [
+       4.006
+      ],
+      "wc0": 6.912
+     }
+    },
+    {
+     "method": "forecast_capex",
+     "args": {
+      "capex_f": [
+       0.522
+      ],
+      "method": null,
+      "lam": 1,
+      "inflation": 0.0209
+     }
+    },
+    {
+     "method": "load_financials",
+     "args": {}
+    },
+    {
+     "method": "fcf_from_ebitda",
+     "args": {}
+    },
+    {
+     "method": "fcf_to_debt",
+     "args": {
+      "leverage": 2.0,
+      "year_d": 6
+     }
+    },
+    {
+     "method": "value",
+     "args": {}
+    }
+   ],
+   "validation": {
+    "errors": [],
+    "warnings": [
+     "forecast evidence mentions acquisitions but the case has none, so MnA stays zero"
+    ],
+    "missing": []
+   },
+   "log": [],
+   "sanity_flags": [
+    "negative cash",
+    "negative FCFE after year 1"
+   ],
+   "defaults_filled": [
+    "baseline.noa",
+    "distribution.mode",
+    "forecast.dwc.mode",
+    "rates.gt",
+    "rates.re",
+    "rates.t"
+   ],
+   "year0_cash": 67.923,
+   "shares_used": 32.05,
+   "price_used": 7.01,
+   "min_cash": -100.33777501363221
+  }
+ },
+ "case_comparisons": {
+  "base": {
+   "case_v13_vs_v12_leaf_differences": [
+    {
+     "path": "baseline.dwc",
+     "a": null,
+     "b": 4.006,
+     "a_source": null,
+     "b_source": "10k"
+    },
+    {
+     "path": "baseline.wc",
+     "a": null,
+     "b": 6.912,
+     "a_source": null,
+     "b_source": "10k"
+    },
+    {
+     "path": "forecast.dwc.mode",
+     "a": "zero",
+     "b": "revenue",
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "market.price",
+     "a": 9.25,
+     "b": 7.01,
+     "a_source": "yahoo",
+     "b_source": "yahoo"
+    },
+    {
+     "path": "path",
+     "a": null,
+     "b": "ebitda",
+     "a_source": null,
+     "b_source": null
+    },
+    {
+     "path": "rates.gt",
+     "a": 0.049530000000000005,
+     "b": 0.04929,
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "rates.inflation",
+     "a": null,
+     "b": 0.0209,
+     "a_source": null,
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.lam",
+     "a": null,
+     "b": 1,
+     "a_source": null,
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.re",
+     "a": 0.10453000000000001,
+     "b": 0.10429,
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "rates.risk_free",
+     "a": 0.049530000000000005,
+     "b": 0.04929,
+     "a_source": "yahoo",
+     "b_source": "yahoo"
+    }
+   ],
+   "case_v13_vs_v01_leaf_differences": [
+    {
+     "path": "baseline.nol",
+     "a": 0,
+     "b": 258.2,
+     "a_source": "assumption",
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.inflation",
+     "a": 0.02,
+     "b": 0.0209,
+     "a_source": "assumption",
+     "b_source": "prompt"
+    }
+   ],
+   "nol": {
+    "v12": 258.2,
+    "v01": 0,
+    "v13": 258.2,
+    "v13_source": "prompt"
+   },
+   "inflation": {
+    "v01": 0.02,
+    "v13": 0.0209,
+    "v13_source": "prompt"
+   }
+  },
+  "bull": {
+   "case_v13_vs_v12_leaf_differences": [
+    {
+     "path": "baseline.dwc",
+     "a": null,
+     "b": 4.006,
+     "a_source": null,
+     "b_source": "10k"
+    },
+    {
+     "path": "baseline.wc",
+     "a": null,
+     "b": 6.912,
+     "a_source": null,
+     "b_source": "10k"
+    },
+    {
+     "path": "forecast.dwc.mode",
+     "a": "zero",
+     "b": "revenue",
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "market.price",
+     "a": 9.25,
+     "b": 7.01,
+     "a_source": "yahoo",
+     "b_source": "yahoo"
+    },
+    {
+     "path": "path",
+     "a": null,
+     "b": "ebitda",
+     "a_source": null,
+     "b_source": null
+    },
+    {
+     "path": "rates.gt",
+     "a": 0.049530000000000005,
+     "b": 0.04929,
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "rates.inflation",
+     "a": null,
+     "b": 0.0209,
+     "a_source": null,
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.lam",
+     "a": null,
+     "b": 1,
+     "a_source": null,
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.re",
+     "a": 0.10453000000000001,
+     "b": 0.10429,
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "rates.risk_free",
+     "a": 0.049530000000000005,
+     "b": 0.04929,
+     "a_source": "yahoo",
+     "b_source": "yahoo"
+    }
+   ],
+   "case_v13_vs_v01_leaf_differences": [
+    {
+     "path": "baseline.nol",
+     "a": 0,
+     "b": 258.2,
+     "a_source": "assumption",
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.inflation",
+     "a": 0.02,
+     "b": 0.0209,
+     "a_source": "assumption",
+     "b_source": "prompt"
+    }
+   ],
+   "nol": {
+    "v12": 258.2,
+    "v01": 0,
+    "v13": 258.2,
+    "v13_source": "prompt"
+   },
+   "inflation": {
+    "v01": 0.02,
+    "v13": 0.0209,
+    "v13_source": "prompt"
+   }
+  },
+  "bear": {
+   "case_v13_vs_v12_leaf_differences": [
+    {
+     "path": "baseline.dwc",
+     "a": null,
+     "b": 4.006,
+     "a_source": null,
+     "b_source": "10k"
+    },
+    {
+     "path": "baseline.wc",
+     "a": null,
+     "b": 6.912,
+     "a_source": null,
+     "b_source": "10k"
+    },
+    {
+     "path": "forecast.dwc.mode",
+     "a": "zero",
+     "b": "revenue",
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "market.price",
+     "a": 9.25,
+     "b": 7.01,
+     "a_source": "yahoo",
+     "b_source": "yahoo"
+    },
+    {
+     "path": "path",
+     "a": null,
+     "b": "ebitda",
+     "a_source": null,
+     "b_source": null
+    },
+    {
+     "path": "rates.gt",
+     "a": 0.049530000000000005,
+     "b": 0.04929,
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "rates.inflation",
+     "a": null,
+     "b": 0.0209,
+     "a_source": null,
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.lam",
+     "a": null,
+     "b": 1,
+     "a_source": null,
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.re",
+     "a": 0.10453000000000001,
+     "b": 0.10429,
+     "a_source": "assumption",
+     "b_source": "assumption"
+    },
+    {
+     "path": "rates.risk_free",
+     "a": 0.049530000000000005,
+     "b": 0.04929,
+     "a_source": "yahoo",
+     "b_source": "yahoo"
+    }
+   ],
+   "case_v13_vs_v01_leaf_differences": [
+    {
+     "path": "baseline.nol",
+     "a": 0,
+     "b": 258.2,
+     "a_source": "assumption",
+     "b_source": "prompt"
+    },
+    {
+     "path": "rates.inflation",
+     "a": 0.02,
+     "b": 0.0209,
+     "a_source": "assumption",
+     "b_source": "prompt"
+    }
+   ],
+   "nol": {
+    "v12": 258.2,
+    "v01": 0,
+    "v13": 258.2,
+    "v13_source": "prompt"
+   },
+   "inflation": {
+    "v01": 0.02,
+    "v13": 0.0209,
+    "v13_source": "prompt"
+   }
+  }
+ },
+ "v12_reference": {
+  "values": {
+   "base": 62.695170084392636,
+   "bull": 84.73745200497108,
+   "bear": 14.474478650967086
+  },
+  "sanity_flags": {
+   "base_v12": [
+    "negative FCFE after year 1"
+   ],
+   "bull_v12": [
+    "negative FCFE after year 1"
+   ],
+   "bear_v12": [
+    "negative cash",
+    "negative FCFE after year 1"
+   ]
+  },
+  "finagle_for_v12": "377f177 reproduces v12 exactly (see bridge step 0)"
+ },
+ "bridge_v12_to_v13": {
+  "base": {
+   "steps": [
+    {
+     "name": "v12 reproduced (v12 case, Finagle 377f177)",
+     "finagle": "fin_377f177",
+     "note": "",
+     "vps": 62.695170084392636,
+     "ddm": 62.69517008439265,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.695170084392636,
+       "plus_cash": 62.695170084392636,
+       "ddm": 62.69517008439265
+      },
+      "1": {
+       "primary": 67.303585362774,
+       "plus_cash": 69.02716762704274,
+       "ddm": 67.30358536277403
+      },
+      "5": {
+       "primary": 93.23297257458941,
+       "plus_cash": 101.99553619774133,
+       "ddm": 93.23297257458947
+      }
+     },
+     "terminal_capex": 88.52684311832026,
+     "terminal_da": 22.189894814734068,
+     "capex": [
+      0.522,
+      1.612372370186828,
+      2.895005971328324,
+      8.23243279766955,
+      18.070614997651724,
+      26.166887843223698,
+      34.37398336083687,
+      39.95446818813073,
+      45.89441684530541,
+      52.115129653157126,
+      58.51669918919542,
+      64.97929032558905,
+      71.36572457089014,
+      77.52539126189502,
+      83.29940784946037,
+      88.52684311832026
+     ],
+     "da": [
+      0.814,
+      1.078845482,
+      1.3903901649100319,
+      2.686821933645939,
+      5.076462553677102,
+      7.043002923570752,
+      9.03646151406114,
+      10.39193074117031,
+      11.83471176550526,
+      13.345688865646535,
+      14.900595075383011,
+      16.47032309792436,
+      18.02155302836387,
+      19.517702360778635,
+      20.920179393416323,
+      22.189894814734068
+     ],
+     "delta_vps_vs_previous": null,
+     "delta_fwd_vs_previous": null
+    },
+    {
+     "name": "Finagle fd50e97 (Bradley-Jarrell lam added; lam absent = 0)",
+     "finagle": "fin_fd50e97",
+     "note": "",
+     "vps": 62.695170084392636,
+     "ddm": 62.69517008439265,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.695170084392636,
+       "plus_cash": 62.695170084392636,
+       "ddm": 62.69517008439265
+      },
+      "1": {
+       "primary": 67.303585362774,
+       "plus_cash": 69.02716762704274,
+       "ddm": 67.30358536277403
+      },
+      "5": {
+       "primary": 93.23297257458941,
+       "plus_cash": 101.99553619774133,
+       "ddm": 93.23297257458947
+      }
+     },
+     "terminal_capex": 88.52684311832026,
+     "terminal_da": 22.189894814734068,
+     "capex": [
+      0.522,
+      1.612372370186828,
+      2.895005971328324,
+      8.23243279766955,
+      18.070614997651724,
+      26.166887843223698,
+      34.37398336083687,
+      39.95446818813073,
+      45.89441684530541,
+      52.115129653157126,
+      58.51669918919542,
+      64.97929032558905,
+      71.36572457089014,
+      77.52539126189502,
+      83.29940784946037,
+      88.52684311832026
+     ],
+     "da": [
+      0.814,
+      1.078845482,
+      1.3903901649100319,
+      2.686821933645939,
+      5.076462553677102,
+      7.043002923570752,
+      9.03646151406114,
+      10.39193074117031,
+      11.83471176550526,
+      13.345688865646535,
+      14.900595075383011,
+      16.47032309792436,
+      18.02155302836387,
+      19.517702360778635,
+      20.920179393416323,
+      22.189894814734068
+     ],
+     "delta_vps_vs_previous": 0.0,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "1": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "5": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      }
+     }
+    },
+    {
+     "name": "capex convergence method, N=15, with D&A growth bridge (Finagle a3e0c74; v12 inputs, lam 0, dwc zero)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 54.58212311786766,
+     "ddm": 54.58212311786766,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 54.58212311786766,
+       "plus_cash": 54.58212311786766,
+       "ddm": 54.58212311786766
+      },
+      "1": {
+       "primary": 58.32431508429189,
+       "plus_cash": 60.06606386110692,
+       "ddm": 58.32431508429189
+      },
+      "5": {
+       "primary": 78.74474368823918,
+       "plus_cash": 88.58339036925139,
+       "ddm": 78.74474368823918
+      }
+     },
+     "terminal_capex": 168.43246008951226,
+     "terminal_da": 116.92257888695254,
+     "capex": [
+      0.522,
+      1.0301356430782926,
+      1.9491101739690844,
+      3.5358711103737734,
+      6.149991649364043,
+      10.25582707408356,
+      16.3977747345796,
+      25.137217651178823,
+      36.94601124650972,
+      52.063813283892465,
+      70.34325368303479,
+      91.1227870039176,
+      113.1747643957081,
+      134.76908101907907,
+      153.86824414684253,
+      168.43246008951226
+     ],
+     "da": [
+      0.814,
+      1.4518212626143192,
+      2.4994760183579197,
+      4.153668851992656,
+      6.662877664175734,
+      10.316654414295362,
+      15.419241138113733,
+      22.245091259332487,
+      30.977934499492548,
+      41.64067841732728,
+      54.029408100281,
+      67.66899041284276,
+      81.808090968294,
+      95.46625661019802,
+      107.53518897486398,
+      116.92257888695254
+     ],
+     "delta_vps_vs_previous": -8.113046966524976,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": -8.113046966524976,
+       "plus_cash": -8.113046966524976,
+       "ddm": -8.11304696652499
+      },
+      "1": {
+       "primary": -8.979270278482112,
+       "plus_cash": -8.961103765935825,
+       "ddm": -8.97927027848214
+      },
+      "5": {
+       "primary": -14.488228886350228,
+       "plus_cash": -13.41214582848994,
+       "ddm": -14.488228886350285
+      }
+     }
+    },
+    {
+     "name": "revenue-based working capital (forecast.dwc.mode revenue, wc0 6.912, year-0 dwc 4.006)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 54.50451163689205,
+     "ddm": 54.504511636892055,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 54.50451163689205,
+       "plus_cash": 54.50451163689205,
+       "ddm": 54.504511636892055
+      },
+      "1": {
+       "primary": 58.308092656098516,
+       "plus_cash": 59.980339652024924,
+       "ddm": 58.30809265609852
+      },
+      "5": {
+       "primary": 80.41237630230559,
+       "plus_cash": 88.62079827524495,
+       "ddm": 80.41237630230557
+      }
+     },
+     "terminal_capex": 142.4192527596299,
+     "terminal_da": 98.86470996718245,
+     "capex": [
+      0.522,
+      1.0087586645587057,
+      1.8716699104549435,
+      3.3342368308963013,
+      5.702809126796369,
+      9.364970914519473,
+      14.765536628106664,
+      22.352043971581917,
+      32.487063434968896,
+      45.33450470077455,
+      60.7396799907513,
+      78.13422867005951,
+      96.50178895905157,
+      114.43387517129449,
+      130.2863901397525,
+      142.4192527596299
+     ],
+     "da": [
+      0.814,
+      1.4216936263620252,
+      2.400169122270689,
+      3.916804441493535,
+      6.1784018126135605,
+      9.4205145842573,
+      13.884406481222749,
+      19.780361728185746,
+      27.23926316306742,
+      36.25857217104385,
+      46.65307312749817,
+      58.02351469519703,
+      69.75607302492061,
+      81.06142454481522,
+      91.05434108392433,
+      98.86470996718245
+     ],
+     "delta_vps_vs_previous": -0.07761148097561232,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": -0.07761148097561232,
+       "plus_cash": -0.07761148097561232,
+       "ddm": -0.07761148097560522
+      },
+      "1": {
+       "primary": -0.016222428193373162,
+       "plus_cash": -0.08572420908199518,
+       "ddm": -0.016222428193366056
+      },
+      "5": {
+       "primary": 1.667632614066406,
+       "plus_cash": 0.03740790599356103,
+       "ddm": 1.6676326140663917
+      }
+     }
+    },
+    {
+     "name": "lam = 1 with inflation 0.02 (the v01 fallback inflation)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 62.35306753044444,
+     "ddm": 62.35306753044445,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.35306753044444,
+       "plus_cash": 62.35306753044445,
+       "ddm": 62.35306753044445
+      },
+      "1": {
+       "primary": 66.9753683028233,
+       "plus_cash": 68.64930509313035,
+       "ddm": 66.97536830282331
+      },
+      "5": {
+       "primary": 93.18898173633202,
+       "plus_cash": 101.5154713162345,
+       "ddm": 93.18898173633202
+      }
+     },
+     "terminal_capex": 91.58928429751963,
+     "terminal_da": 63.57952209915544,
+     "capex": [
+      0.522,
+      0.9546007546591087,
+      1.6822709656818404,
+      2.8568867933406916,
+      4.675338062333619,
+      7.373198271498271,
+      11.20525416312711,
+      16.410069368682365,
+      23.15911864970878,
+      31.496082860453175,
+      41.27755518725556,
+      52.13078862223444,
+      63.44501856868424,
+      74.4086916969008,
+      84.09549167185064,
+      91.58928429751963
+     ],
+     "da": [
+      0.814,
+      1.3453661973876936,
+      2.157290024575221,
+      3.3560504092905137,
+      5.065243552194836,
+      7.416928731896029,
+      10.536583088360082,
+      14.522032459753833,
+      19.418108650752647,
+      25.190591604310754,
+      31.70455953947402,
+      38.7130151686455,
+      45.861070515724045,
+      52.70882016743743,
+      58.77252086035539,
+      63.57952209915544
+     ],
+     "delta_vps_vs_previous": 7.848555893552394,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 7.848555893552394,
+       "plus_cash": 7.848555893552401,
+       "ddm": 7.848555893552394
+      },
+      "1": {
+       "primary": 8.667275646724782,
+       "plus_cash": 8.668965441105428,
+       "ddm": 8.66727564672479
+      },
+      "5": {
+       "primary": 12.776605434026436,
+       "plus_cash": 12.894673040989545,
+       "ddm": 12.77660543402645
+      }
+     }
+    },
+    {
+     "name": "inflation 0.02 -> 0.0209 (FRED T10YIE 2.09% on 2026-12-11, pinned in the v13 request)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 62.782474502062186,
+     "ddm": 62.78247450206219,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.782474502062186,
+       "plus_cash": 62.782474502062186,
+       "ddm": 62.78247450206219
+      },
+      "1": {
+       "primary": 67.44954733782495,
+       "plus_cash": 69.12359797549131,
+       "ddm": 67.44954733782495
+      },
+      "5": {
+       "primary": 93.88707332480722,
+       "plus_cash": 102.22088578225888,
+       "ddm": 93.8870733248072
+      }
+     },
+     "terminal_capex": 88.82578480639968,
+     "terminal_da": 61.66115382808224,
+     "capex": [
+      0.522,
+      0.9509519467935192,
+      1.6698614030213843,
+      2.8264158977690874,
+      4.611322472096778,
+      7.251848224773983,
+      10.992733626068503,
+      16.061884126266587,
+      22.621482264586046,
+      30.709971571661377,
+      40.185701705817394,
+      50.68710461598784,
+      61.6250376195801,
+      72.21887133674086,
+      81.57892575085053,
+      88.82578480639968
+     ],
+     "da": [
+      0.814,
+      1.3402237514602555,
+      2.1413764016911148,
+      3.3202555497276873,
+      4.995889304146036,
+      7.2948589576916065,
+      10.336744667553047,
+      14.213907169191762,
+      18.96731940014176,
+      24.56185918322749,
+      30.865926205847586,
+      37.64091627450529,
+      44.54550190959651,
+      51.15761902506509,
+      57.01374735005143,
+      61.66115382808224
+     ],
+     "delta_vps_vs_previous": 0.42940697161774466,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.42940697161774466,
+       "plus_cash": 0.42940697161773755,
+       "ddm": 0.42940697161774466
+      },
+      "1": {
+       "primary": 0.47417903500165437,
+       "plus_cash": 0.474292882360956,
+       "ddm": 0.47417903500164016
+      },
+      "5": {
+       "primary": 0.6980915884751937,
+       "plus_cash": 0.7054144660243793,
+       "ddm": 0.6980915884751795
+      }
+     }
+    },
+    {
+     "name": "live risk-free 4.929% (was 4.953%); re and gt follow",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 62.953950927797024,
+     "ddm": 62.95395092779702,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.953950927797024,
+       "plus_cash": 62.953950927797024,
+       "ddm": 62.95395092779702
+      },
+      "1": {
+       "primary": 67.62432842053919,
+       "plus_cash": 69.29839851155462,
+       "ddm": 67.62432842053919
+      },
+      "5": {
+       "primary": 94.05794729746279,
+       "plus_cash": 102.39305608309954,
+       "ddm": 94.0579472974628
+      }
+     },
+     "terminal_capex": 88.21960849569813,
+     "terminal_da": 61.33998455069904,
+     "capex": [
+      0.522,
+      0.9503284669548423,
+      1.66771996375754,
+      2.8211012262712303,
+      4.6000268332837955,
+      7.230165085632927,
+      10.95423908156465,
+      15.997877625863973,
+      22.521052271195686,
+      30.56054817108451,
+      39.9741975736359,
+      50.401623112736445,
+      61.25696046796107,
+      71.7649716919584,
+      81.04304409439787,
+      88.21960849569813
+     ],
+     "da": [
+      0.814,
+      1.339617214916494,
+      2.1394705664224363,
+      3.315898235140143,
+      4.987298384580844,
+      7.279453771733022,
+      10.311017256256156,
+      14.173382779497137,
+      18.90665937952806,
+      24.475150170632627,
+      30.747174421711524,
+      37.484725868477256,
+      44.34786818607313,
+      50.916722235228846,
+      56.73060427987946,
+      61.33998455069904
+     ],
+     "delta_vps_vs_previous": 0.1714764257348378,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.1714764257348378,
+       "plus_cash": 0.1714764257348378,
+       "ddm": 0.17147642573482358
+      },
+      "1": {
+       "primary": 0.1747810827142331,
+       "plus_cash": 0.1748005360633158,
+       "ddm": 0.1747810827142331
+      },
+      "5": {
+       "primary": 0.17087397265557058,
+       "plus_cash": 0.1721703008406621,
+       "ddm": 0.170873972655599
+      }
+     }
+    },
+    {
+     "name": "live price 7.01 (was 9.25)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 62.953950927797024,
+     "ddm": 62.95395092779702,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.953950927797024,
+       "plus_cash": 62.953950927797024,
+       "ddm": 62.95395092779702
+      },
+      "1": {
+       "primary": 67.62432842053919,
+       "plus_cash": 69.29839851155462,
+       "ddm": 67.62432842053919
+      },
+      "5": {
+       "primary": 94.05794729746279,
+       "plus_cash": 102.39305608309954,
+       "ddm": 94.0579472974628
+      }
+     },
+     "terminal_capex": 88.21960849569813,
+     "terminal_da": 61.33998455069904,
+     "capex": [
+      0.522,
+      0.9503284669548423,
+      1.66771996375754,
+      2.8211012262712303,
+      4.6000268332837955,
+      7.230165085632927,
+      10.95423908156465,
+      15.997877625863973,
+      22.521052271195686,
+      30.56054817108451,
+      39.9741975736359,
+      50.401623112736445,
+      61.25696046796107,
+      71.7649716919584,
+      81.04304409439787,
+      88.21960849569813
+     ],
+     "da": [
+      0.814,
+      1.339617214916494,
+      2.1394705664224363,
+      3.315898235140143,
+      4.987298384580844,
+      7.279453771733022,
+      10.311017256256156,
+      14.173382779497137,
+      18.90665937952806,
+      24.475150170632627,
+      30.747174421711524,
+      37.484725868477256,
+      44.34786818607313,
+      50.916722235228846,
+      56.73060427987946,
+      61.33998455069904
+     ],
+     "delta_vps_vs_previous": 0.0,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "1": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "5": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      }
+     }
+    }
+   ],
+   "leave_one_out_from_v13": {
+    "v13 with lam absent (0)": {
+     "vps": 54.615348902335406,
+     "ddm": 54.615348902335406,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 54.615348902335406,
+       "plus_cash": 54.615348902335406,
+       "ddm": 54.615348902335406
+      },
+      "1": {
+       "primary": 58.41791282903019,
+       "plus_cash": 60.09016368085763,
+       "ddm": 58.41791282903019
+      },
+      "5": {
+       "primary": 80.49943524437634,
+       "plus_cash": 88.70821429637003,
+       "ddm": 80.49943524437633
+      }
+     },
+     "terminal_capex": 142.05213857543492,
+     "terminal_da": 98.77028626845284,
+     "capex": [
+      0.522,
+      1.0086350829308288,
+      1.8711981010543641,
+      3.3329407811697664,
+      5.699772972679603,
+      9.358573362275191,
+      14.753119893173062,
+      22.329563088899803,
+      32.44880521402442,
+      45.2730054857681,
+      60.64598771354854,
+      77.99862591563095,
+      96.31500717096276,
+      114.18869294552267,
+      129.9793538067062,
+      142.05213857543492
+     ],
+     "da": [
+      0.814,
+      1.421808319593429,
+      2.40050688853743,
+      3.91751006705808,
+      6.1796310259411875,
+      9.422371599152868,
+      13.886831633803949,
+      19.78296448812945,
+      27.241112007846816,
+      36.25797553554576,
+      46.647409463830485,
+      58.009185617407304,
+      69.72865140105309,
+      81.0160420053857,
+      90.98630694046717,
+      98.77028626845284
+     ]
+    },
+    "v13 with dwc zero": {
+     "vps": 62.54791794964463,
+     "ddm": 62.54791794964461,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.54791794964463,
+       "plus_cash": 62.54791794964463,
+       "ddm": 62.54791794964461
+      },
+      "1": {
+       "primary": 67.10684740132284,
+       "plus_cash": 68.85002035411074,
+       "ddm": 67.10684740132281
+      },
+      "5": {
+       "primary": 91.61767948739256,
+       "plus_cash": 101.56321588215783,
+       "ddm": 91.61767948739254
+      }
+     },
+     "terminal_capex": 117.02227154384147,
+     "terminal_da": 81.36676699190944,
+     "capex": [
+      0.522,
+      0.9844908031481444,
+      1.785568224586514,
+      3.1143316471337927,
+      5.223683965581744,
+      8.425827315251473,
+      13.069887190249453,
+      19.49641447320712,
+      27.96799180196902,
+      38.582595807415565,
+      51.1852970267741,
+      65.30142180723644,
+      80.11681422193928,
+      94.52535799785392,
+      107.24983062462121,
+      117.02227154384147
+     ],
+     "da": [
+      0.814,
+      1.387773673717477,
+      2.2906547525129977,
+      3.6605587620198294,
+      5.663460572578667,
+      8.483266938379895,
+      12.302436650555046,
+      17.272925297899896,
+      23.479422194031766,
+      30.89979999942539,
+      39.3704777340497,
+      48.566013237131266,
+      58.00173383498165,
+      67.06504975743765,
+      75.07550793825703,
+      81.36676699190944
+     ]
+    },
+    "v13 with v12 market data (rf 4.953%, price 9.25)": {
+     "vps": 62.782474502062186,
+     "ddm": 62.78247450206219,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.782474502062186,
+       "plus_cash": 62.782474502062186,
+       "ddm": 62.78247450206219
+      },
+      "1": {
+       "primary": 67.44954733782495,
+       "plus_cash": 69.12359797549131,
+       "ddm": 67.44954733782495
+      },
+      "5": {
+       "primary": 93.88707332480722,
+       "plus_cash": 102.22088578225888,
+       "ddm": 93.8870733248072
+      }
+     },
+     "terminal_capex": 88.82578480639968,
+     "terminal_da": 61.66115382808224,
+     "capex": [
+      0.522,
+      0.9509519467935192,
+      1.6698614030213843,
+      2.8264158977690874,
+      4.611322472096778,
+      7.251848224773983,
+      10.992733626068503,
+      16.061884126266587,
+      22.621482264586046,
+      30.709971571661377,
+      40.185701705817394,
+      50.68710461598784,
+      61.6250376195801,
+      72.21887133674086,
+      81.57892575085053,
+      88.82578480639968
+     ],
+     "da": [
+      0.814,
+      1.3402237514602555,
+      2.1413764016911148,
+      3.3202555497276873,
+      4.995889304146036,
+      7.2948589576916065,
+      10.336744667553047,
+      14.213907169191762,
+      18.96731940014176,
+      24.56185918322749,
+      30.865926205847586,
+      37.64091627450529,
+      44.54550190959651,
+      51.15761902506509,
+      57.01374735005143,
+      61.66115382808224
+     ]
+    },
+    "v13 with inflation 0.02 (v01 fallback)": {
+     "vps": 62.521089518745285,
+     "ddm": 62.521089518745285,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 62.521089518745285,
+       "plus_cash": 62.521089518745285,
+       "ddm": 62.521089518745285
+      },
+      "1": {
+       "primary": 67.1464390173497,
+       "plus_cash": 68.8203939861529,
+       "ddm": 67.14643901734969
+      },
+      "5": {
+       "primary": 93.3550218073218,
+       "plus_cash": 101.68273935562767,
+       "ddm": 93.35502180732182
+      }
+     },
+     "terminal_capex": 90.99724730706987,
+     "terminal_da": 63.27130486238773,
+     "capex": [
+      0.522,
+      0.9540181338576889,
+      1.6802608832931019,
+      2.851876830151507,
+      4.664646884192574,
+      7.352596645303073,
+      11.168546865248583,
+      16.348825582452424,
+      23.06271385945271,
+      31.352214468527052,
+      41.073337368919525,
+      51.85441319412384,
+      63.08780480425478,
+      73.96718119092178,
+      83.57313264588998,
+      90.99724730706987
+     ],
+     "da": [
+      0.814,
+      1.3448183021955051,
+      2.1555589558434955,
+      3.3520716165281144,
+      5.05735873144165,
+      7.402719958364221,
+      10.512741103915637,
+      14.484306505802486,
+      19.361389958935682,
+      25.10917516934874,
+      31.59260585125247,
+      38.56519579349222,
+      45.67333459307258,
+      52.47917375884689,
+      58.50168104546312,
+      63.27130486238773
+     ]
+    }
+   }
+  },
+  "bull": {
+   "steps": [
+    {
+     "name": "v12 reproduced (v12 case, Finagle 377f177)",
+     "finagle": "fin_377f177",
+     "note": "",
+     "vps": 84.73745200497108,
+     "ddm": 84.73745200497105,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.73745200497108,
+       "plus_cash": 84.73745200497108,
+       "ddm": 84.73745200497105
+      },
+      "1": {
+       "primary": 91.63559814809031,
+       "plus_cash": 93.37352927677922,
+       "ddm": 91.6355981480903
+      },
+      "5": {
+       "primary": 123.93282832040646,
+       "plus_cash": 137.73981774600088,
+       "ddm": 123.93282832040644
+      }
+     },
+     "terminal_capex": 116.12338396396333,
+     "terminal_da": 27.14865332383021,
+     "capex": [
+      0.522,
+      1.7812422555199974,
+      4.458426694225517,
+      13.12573872127717,
+      24.43640986850138,
+      34.56051649564164,
+      45.480633029292974,
+      52.76041107822142,
+      60.50911198585046,
+      68.62407151872085,
+      76.97495980699512,
+      85.40545116212199,
+      93.73659536709833,
+      101.77191985119654,
+      109.30416131572359,
+      116.12338396396333
+     ],
+     "da": [
+      0.814,
+      1.1008625539999999,
+      1.7107404089159999,
+      3.685203427049264,
+      6.261838699987275,
+      8.568167820773088,
+      11.055832529520707,
+      12.71420740894881,
+      14.479405584915902,
+      16.328039560627396,
+      18.230419449836095,
+      20.15093337081149,
+      22.04881544545242,
+      23.87930810373388,
+      25.595195586374523,
+      27.14865332383021
+     ],
+     "delta_vps_vs_previous": null,
+     "delta_fwd_vs_previous": null
+    },
+    {
+     "name": "Finagle fd50e97 (Bradley-Jarrell lam added; lam absent = 0)",
+     "finagle": "fin_fd50e97",
+     "note": "",
+     "vps": 84.73745200497108,
+     "ddm": 84.73745200497105,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.73745200497108,
+       "plus_cash": 84.73745200497108,
+       "ddm": 84.73745200497105
+      },
+      "1": {
+       "primary": 91.63559814809031,
+       "plus_cash": 93.37352927677922,
+       "ddm": 91.6355981480903
+      },
+      "5": {
+       "primary": 123.93282832040646,
+       "plus_cash": 137.73981774600088,
+       "ddm": 123.93282832040644
+      }
+     },
+     "terminal_capex": 116.12338396396333,
+     "terminal_da": 27.14865332383021,
+     "capex": [
+      0.522,
+      1.7812422555199974,
+      4.458426694225517,
+      13.12573872127717,
+      24.43640986850138,
+      34.56051649564164,
+      45.480633029292974,
+      52.76041107822142,
+      60.50911198585046,
+      68.62407151872085,
+      76.97495980699512,
+      85.40545116212199,
+      93.73659536709833,
+      101.77191985119654,
+      109.30416131572359,
+      116.12338396396333
+     ],
+     "da": [
+      0.814,
+      1.1008625539999999,
+      1.7107404089159999,
+      3.685203427049264,
+      6.261838699987275,
+      8.568167820773088,
+      11.055832529520707,
+      12.71420740894881,
+      14.479405584915902,
+      16.328039560627396,
+      18.230419449836095,
+      20.15093337081149,
+      22.04881544545242,
+      23.87930810373388,
+      25.595195586374523,
+      27.14865332383021
+     ],
+     "delta_vps_vs_previous": 0.0,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "1": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "5": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      }
+     }
+    },
+    {
+     "name": "capex convergence method, N=15, with D&A growth bridge (Finagle a3e0c74; v12 inputs, lam 0, dwc zero)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 73.9816589738083,
+     "ddm": 73.98165897380831,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 73.9816589738083,
+       "plus_cash": 73.9816589738083,
+       "ddm": 73.98165897380831
+      },
+      "1": {
+       "primary": 79.73324989254729,
+       "plus_cash": 81.493433200069,
+       "ddm": 79.7332498925473
+      },
+      "5": {
+       "primary": 104.46269126138642,
+       "plus_cash": 119.9012378138709,
+       "ddm": 104.46269126138645
+      }
+     },
+     "terminal_capex": 224.92381214249002,
+     "terminal_da": 156.13779051144974,
+     "capex": [
+      0.522,
+      1.0680599239287742,
+      2.090220256987684,
+      3.9125491026807087,
+      7.00485041735523,
+      11.995248417386051,
+      19.646760150142704,
+      30.778252348478873,
+      46.117768498438245,
+      66.09428819287486,
+      90.60056179967526,
+      118.7870692989686,
+      148.9631202116522,
+      178.67330447073914,
+      204.9801915063845,
+      224.92381214249002
+     ],
+     "da": [
+      0.814,
+      1.505269832885663,
+      2.680431037301389,
+      4.59616112476983,
+      7.589028416244192,
+      12.066392270645164,
+      18.47434406443568,
+      27.237104829800824,
+      38.668131243595184,
+      52.862263177966945,
+      69.58868791663492,
+      88.21285342398517,
+      107.67761306387054,
+      126.56665315971745,
+      143.2562238684337,
+      156.13779051144974
+     ],
+     "delta_vps_vs_previous": -10.755793031162781,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": -10.755793031162781,
+       "plus_cash": -10.755793031162781,
+       "ddm": -10.755793031162739
+      },
+      "1": {
+       "primary": -11.902348255543018,
+       "plus_cash": -11.880096076710217,
+       "ddm": -11.90234825554299
+      },
+      "5": {
+       "primary": -19.470137059020033,
+       "plus_cash": -17.838579932129974,
+       "ddm": -19.47013705901999
+      }
+     }
+    },
+    {
+     "name": "revenue-based working capital (forecast.dwc.mode revenue, wc0 6.912, year-0 dwc 4.006)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 73.79962329372091,
+     "ddm": 73.7996232937209,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 73.79962329372091,
+       "plus_cash": 73.7996232937209,
+       "ddm": 73.7996232937209
+      },
+      "1": {
+       "primary": 79.60755853536553,
+       "plus_cash": 81.29236933034208,
+       "ddm": 79.60755853536553
+      },
+      "5": {
+       "primary": 106.43998172807281,
+       "plus_cash": 119.87764701910403,
+       "ddm": 106.43998172807282
+      }
+     },
+     "terminal_capex": 193.0974536339781,
+     "terminal_da": 134.04454369062728,
+     "capex": [
+      0.522,
+      1.0478841190011463,
+      2.014556664470339,
+      3.709105530451611,
+      6.540069534175864,
+      11.043812256102065,
+      17.859904724743995,
+      27.660672451772268,
+      41.02700397880978,
+      58.277423980746796,
+      79.27830624033614,
+      103.28371553646622,
+      128.8643585223606,
+      153.9774960595631,
+      176.19969940205849,
+      193.0974536339781
+     ],
+     "da": [
+      0.814,
+      1.4768350701618354,
+      2.583402486793753,
+      4.357171296597959,
+      7.085486567436663,
+      11.109313138720767,
+      16.7941188430788,
+      24.478213600355385,
+      34.399703759253754,
+      46.610329092496485,
+      60.892263821899846,
+      76.69985726116394,
+      93.14927422961742,
+      109.07290485224156,
+      123.14216021359255,
+      134.04454369062728
+     ],
+     "delta_vps_vs_previous": -0.18203568008738102,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": -0.18203568008738102,
+       "plus_cash": -0.18203568008739524,
+       "ddm": -0.18203568008740945
+      },
+      "1": {
+       "primary": -0.12569135718176483,
+       "plus_cash": -0.20106386972692292,
+       "ddm": -0.12569135718177904
+      },
+      "5": {
+       "primary": 1.9772904666863838,
+       "plus_cash": -0.02359079476687498,
+       "ddm": 1.9772904666863695
+      }
+     }
+    },
+    {
+     "name": "lam = 1 with inflation 0.02 (the v01 fallback inflation)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 84.15618441275014,
+     "ddm": 84.15618441275014,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.15618441275014,
+       "plus_cash": 84.15618441275014,
+       "ddm": 84.15618441275014
+      },
+      "1": {
+       "primary": 91.04497703910775,
+       "plus_cash": 92.73150178314346,
+       "ddm": 91.04497703910774
+      },
+      "5": {
+       "primary": 123.32349827903272,
+       "plus_cash": 136.8929571846714,
+       "ddm": 123.32349827903272
+      }
+     },
+     "terminal_capex": 125.5153086558996,
+     "terminal_da": 87.13031662685678,
+     "capex": [
+      0.522,
+      0.9929520516553108,
+      1.8153840865809878,
+      3.1900041128666703,
+      5.387613518870891,
+      8.745488986058541,
+      13.64439339619881,
+      20.46005703597458,
+      29.487769272374322,
+      40.846934749542754,
+      54.382540962726864,
+      69.58922371380987,
+      85.58683377075926,
+      101.17061751001802,
+      114.94347256786655,
+      125.5153086558996
+     ],
+     "da": [
+      0.814,
+      1.3994165826957292,
+      2.327989997239503,
+      3.747370961138366,
+      5.836920084567613,
+      8.797358506676511,
+      12.83016722480118,
+      18.106054625940608,
+      24.724460211981768,
+      32.66941022864884,
+      41.770267159451244,
+      51.67788066144763,
+      61.866225392133856,
+      71.66614226045098,
+      80.3315077295386,
+      87.13031662685678
+     ],
+     "delta_vps_vs_previous": 10.356561119029223,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 10.356561119029223,
+       "plus_cash": 10.356561119029237,
+       "ddm": 10.356561119029237
+      },
+      "1": {
+       "primary": 11.437418503742222,
+       "plus_cash": 11.439132452801374,
+       "ddm": 11.437418503742208
+      },
+      "5": {
+       "primary": 16.88351655095991,
+       "plus_cash": 17.015310165567357,
+       "ddm": 16.883516550959897
+      }
+     }
+    },
+    {
+     "name": "inflation 0.02 -> 0.0209 (FRED T10YIE 2.09% on 2026-12-11, pinned in the v13 request)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 84.72246248839912,
+     "ddm": 84.72246248839915,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.72246248839912,
+       "plus_cash": 84.7224624883991,
+       "ddm": 84.72246248839915
+      },
+      "1": {
+       "primary": 91.67033331637555,
+       "plus_cash": 93.35697290604004,
+       "ddm": 91.67033331637556
+      },
+      "5": {
+       "primary": 124.24563371417138,
+       "plus_cash": 137.82323105125906,
+       "ddm": 124.24563371417138
+      }
+     },
+     "terminal_capex": 121.84103481890259,
+     "terminal_da": 84.57970629717187,
+     "capex": [
+      0.522,
+      0.9892712492532368,
+      1.8023962298131546,
+      3.157004138182325,
+      5.316061912387216,
+      8.605872498456081,
+      13.39336741510241,
+      20.038935914971166,
+      28.823686670407245,
+      39.85789860409266,
+      52.9869920204776,
+      67.71956072211978,
+      83.20491795510107,
+      98.28197140417613,
+      111.60630243011154,
+      121.84103481890259
+     ],
+     "da": [
+      0.814,
+      1.394229045280905,
+      2.3113347886450293,
+      3.708605134363526,
+      5.75940134505432,
+      8.65691395327992,
+      12.59412116385032,
+      17.733384989310625,
+      24.16765024381688,
+      31.878378349150655,
+      40.69837071769076,
+      50.28944412191907,
+      60.14446359508822,
+      69.61991453291091,
+      77.99923167482358,
+      84.57970629717187
+     ],
+     "delta_vps_vs_previous": 0.5662780756489809,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.5662780756489809,
+       "plus_cash": 0.5662780756489667,
+       "ddm": 0.5662780756490093
+      },
+      "1": {
+       "primary": 0.6253562772677981,
+       "plus_cash": 0.6254711228965846,
+       "ddm": 0.6253562772678265
+      },
+      "5": {
+       "primary": 0.9221354351386566,
+       "plus_cash": 0.9302738665876689,
+       "ddm": 0.9221354351386566
+      }
+     }
+    },
+    {
+     "name": "live risk-free 4.929% (was 4.953%); re and gt follow",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 84.94968208575645,
+     "ddm": 84.94968208575646,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.94968208575645,
+       "plus_cash": 84.94968208575645,
+       "ddm": 84.94968208575646
+      },
+      "1": {
+       "primary": 91.90140531345249,
+       "plus_cash": 93.58806447197766,
+       "ddm": 91.90140531345249
+      },
+      "5": {
+       "primary": 124.46980051241522,
+       "plus_cash": 138.04883755569494,
+       "ddm": 124.46980051241519
+      }
+     },
+     "terminal_capex": 121.03052943034814,
+     "terminal_da": 84.15374917224324,
+     "capex": [
+      0.522,
+      0.9886440672683354,
+      1.8001602359645077,
+      3.1512590225620323,
+      5.303453656397151,
+      8.580946462444263,
+      13.347912305391494,
+      19.96150285614785,
+      28.699535244335966,
+      39.66963739069073,
+      52.71610759419256,
+      67.34884913727265,
+      82.72156842354028,
+      97.68077117436933,
+      110.89223515964865,
+      121.03052943034814
+     ],
+     "da": [
+      0.814,
+      1.3936282643216407,
+      2.3093744293931486,
+      3.7039628830313625,
+      5.7499459920252765,
+      8.639443546759749,
+      12.56413641249714,
+      17.684972185110688,
+      24.093560579734536,
+      31.770383401380062,
+      40.54793975655338,
+      50.088727139228695,
+      59.88748355398936,
+      69.30379231467917,
+      77.625212389921,
+      84.15374917224324
+     ],
+     "delta_vps_vs_previous": 0.22721959735733321,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.22721959735733321,
+       "plus_cash": 0.22721959735734742,
+       "ddm": 0.227219597357319
+      },
+      "1": {
+       "primary": 0.23107199707693837,
+       "plus_cash": 0.23109156593761782,
+       "ddm": 0.23107199707692416
+      },
+      "5": {
+       "primary": 0.2241667982438429,
+       "plus_cash": 0.2256065044358877,
+       "ddm": 0.22416679824381447
+      }
+     }
+    },
+    {
+     "name": "live price 7.01 (was 9.25)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 84.94968208575645,
+     "ddm": 84.94968208575646,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.94968208575645,
+       "plus_cash": 84.94968208575645,
+       "ddm": 84.94968208575646
+      },
+      "1": {
+       "primary": 91.90140531345249,
+       "plus_cash": 93.58806447197766,
+       "ddm": 91.90140531345249
+      },
+      "5": {
+       "primary": 124.46980051241522,
+       "plus_cash": 138.04883755569494,
+       "ddm": 124.46980051241519
+      }
+     },
+     "terminal_capex": 121.03052943034814,
+     "terminal_da": 84.15374917224324,
+     "capex": [
+      0.522,
+      0.9886440672683354,
+      1.8001602359645077,
+      3.1512590225620323,
+      5.303453656397151,
+      8.580946462444263,
+      13.347912305391494,
+      19.96150285614785,
+      28.699535244335966,
+      39.66963739069073,
+      52.71610759419256,
+      67.34884913727265,
+      82.72156842354028,
+      97.68077117436933,
+      110.89223515964865,
+      121.03052943034814
+     ],
+     "da": [
+      0.814,
+      1.3936282643216407,
+      2.3093744293931486,
+      3.7039628830313625,
+      5.7499459920252765,
+      8.639443546759749,
+      12.56413641249714,
+      17.684972185110688,
+      24.093560579734536,
+      31.770383401380062,
+      40.54793975655338,
+      50.088727139228695,
+      59.88748355398936,
+      69.30379231467917,
+      77.625212389921,
+      84.15374917224324
+     ],
+     "delta_vps_vs_previous": 0.0,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "1": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "5": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      }
+     }
+    }
+   ],
+   "leave_one_out_from_v13": {
+    "v13 with lam absent (0)": {
+     "vps": 73.94706836347608,
+     "ddm": 73.94706836347612,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 73.94706836347608,
+       "plus_cash": 73.94706836347606,
+       "ddm": 73.94706836347612
+      },
+      "1": {
+       "primary": 79.75317344756957,
+       "plus_cash": 81.43798816460064,
+       "ddm": 79.75317344756961
+      },
+      "5": {
+       "primary": 106.55374329528097,
+       "plus_cash": 119.99181055744684,
+       "ddm": 106.55374329528101
+      }
+     },
+     "terminal_capex": 192.6036370708692,
+     "terminal_da": 133.91925359668386,
+     "capex": [
+      0.522,
+      1.0477584171538887,
+      2.014058770029348,
+      3.7076902504350615,
+      6.536647658990136,
+      11.036389832726671,
+      17.845113479250667,
+      27.633247119280874,
+      40.97932994223547,
+      58.19934677948199,
+      79.15743131397602,
+      103.10639453126248,
+      128.61743182330946,
+      153.6506464427914,
+      175.78802031703333,
+      192.6036370708692
+     ],
+     "da": [
+      0.814,
+      1.4769579797925831,
+      2.583778782508613,
+      4.35798738569685,
+      7.086961335611063,
+      11.11162589548608,
+      16.7972664878263,
+      24.481784272984335,
+      34.40257690845488,
+      46.610346918066995,
+      60.88595882136421,
+      76.68235059903814,
+      93.1144619216729,
+      109.01400922683875,
+      123.05264108950716,
+      133.91925359668386
+     ]
+    },
+    "v13 with dwc zero": {
+     "vps": 84.54832712322786,
+     "ddm": 84.54832712322784,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.54832712322786,
+       "plus_cash": 84.54832712322785,
+       "ddm": 84.54832712322784
+      },
+      "1": {
+       "primary": 91.38319225505998,
+       "plus_cash": 93.14485220040693,
+       "ddm": 91.38319225505997
+      },
+      "5": {
+       "primary": 121.55682005554081,
+       "plus_cash": 137.11657314464745,
+       "ddm": 121.55682005554077
+      }
+     },
+     "terminal_capex": 156.26970115359228,
+     "terminal_da": 108.6559010854274,
+     "capex": [
+      0.522,
+      1.0207336816299641,
+      1.9148347234461134,
+      3.4460934406163193,
+      5.949763595036602,
+      9.85483317886968,
+      15.659422799041259,
+      23.87146811097839,
+      34.91076892655104,
+      48.97975470342133,
+      65.92508572736025,
+      85.1258980714055,
+      105.45073625223476,
+      125.31828186288605,
+      142.87497050939956,
+      156.26970115359228
+     ],
+     "da": [
+      0.814,
+      1.438862939819278,
+      2.456487071814057,
+      4.050508734481353,
+      6.450668102946971,
+      9.922014463580219,
+      14.73991735086932,
+      21.14902132383227,
+      29.3079563434036,
+      39.22661481645948,
+      50.70796245231705,
+      63.30988481020231,
+      76.34259544895983,
+      88.91240389527937,
+      100.01331396223424,
+      108.6559010854274
+     ]
+    },
+    "v13 with v12 market data (rf 4.953%, price 9.25)": {
+     "vps": 84.72246248839912,
+     "ddm": 84.72246248839915,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.72246248839912,
+       "plus_cash": 84.7224624883991,
+       "ddm": 84.72246248839915
+      },
+      "1": {
+       "primary": 91.67033331637555,
+       "plus_cash": 93.35697290604004,
+       "ddm": 91.67033331637556
+      },
+      "5": {
+       "primary": 124.24563371417138,
+       "plus_cash": 137.82323105125906,
+       "ddm": 124.24563371417138
+      }
+     },
+     "terminal_capex": 121.84103481890259,
+     "terminal_da": 84.57970629717187,
+     "capex": [
+      0.522,
+      0.9892712492532368,
+      1.8023962298131546,
+      3.157004138182325,
+      5.316061912387216,
+      8.605872498456081,
+      13.39336741510241,
+      20.038935914971166,
+      28.823686670407245,
+      39.85789860409266,
+      52.9869920204776,
+      67.71956072211978,
+      83.20491795510107,
+      98.28197140417613,
+      111.60630243011154,
+      121.84103481890259
+     ],
+     "da": [
+      0.814,
+      1.394229045280905,
+      2.3113347886450293,
+      3.708605134363526,
+      5.75940134505432,
+      8.65691395327992,
+      12.59412116385032,
+      17.733384989310625,
+      24.16765024381688,
+      31.878378349150655,
+      40.69837071769076,
+      50.28944412191907,
+      60.14446359508822,
+      69.61991453291091,
+      77.99923167482358,
+      84.57970629717187
+     ]
+    },
+    "v13 with inflation 0.02 (v01 fallback)": {
+     "vps": 84.37886479772061,
+     "ddm": 84.37886479772062,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 84.37886479772061,
+       "plus_cash": 84.3788647977206,
+       "ddm": 84.37886479772062
+      },
+      "1": {
+       "primary": 91.27117360345233,
+       "plus_cash": 92.95771664897255,
+       "ddm": 91.27117360345233
+      },
+      "5": {
+       "primary": 123.5413017455684,
+       "plus_cash": 137.11212543116918,
+       "ddm": 123.5413017455684
+      }
+     },
+     "terminal_capex": 124.72354258314496,
+     "terminal_da": 86.7215385061659,
+     "capex": [
+      0.522,
+      0.9923654890766664,
+      1.8132837152681378,
+      3.1845848801219963,
+      5.375673153890174,
+      8.721794319890526,
+      13.6010295822082,
+      20.385937508097754,
+      29.36855311518427,
+      40.66561757506698,
+      54.12091773823947,
+      69.23024867176017,
+      85.1176431336039,
+      100.58570096736388,
+      114.24727833233156,
+      124.72354258314496
+     ],
+     "da": [
+      0.814,
+      1.398874114458468,
+      2.3262101681918317,
+      3.743133810766442,
+      5.828245575100767,
+      8.781251576726461,
+      12.802390899155728,
+      18.061001739008702,
+      24.65520809294259,
+      32.56803809144376,
+      41.628485337207835,
+      51.48796274800263,
+      61.62215671756336,
+      71.36481874436447,
+      79.97376220931929,
+      86.7215385061659
+     ]
+    }
+   }
+  },
+  "bear": {
+   "steps": [
+    {
+     "name": "v12 reproduced (v12 case, Finagle 377f177)",
+     "finagle": "fin_377f177",
+     "note": "",
+     "vps": 14.474478650967086,
+     "ddm": 14.474478650967079,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.474478650967086,
+       "plus_cash": 14.474478650967088,
+       "ddm": 14.474478650967079
+      },
+      "1": {
+       "primary": 14.069787902990951,
+       "plus_cash": 15.765967318081225,
+       "ddm": 14.069787902990944
+      },
+      "5": {
+       "primary": 26.359967265052518,
+       "plus_cash": 23.495814082974594,
+       "ddm": 26.359967265052514
+      }
+     },
+     "terminal_capex": 29.59590085837946,
+     "terminal_da": 9.74192033577427,
+     "capex": [
+      0.522,
+      1.3127742063567203,
+      1.8863715039973863,
+      2.738162604378177,
+      4.275286521371335,
+      6.413759205214978,
+      10.790549338035227,
+      12.728452143190532,
+      14.791183880927244,
+      16.951414967201377,
+      19.17445112717982,
+      21.418677906640866,
+      23.636458121431,
+      25.77549007452181,
+      27.78059953872624,
+      29.59590085837946
+     ],
+     "da": [
+      0.814,
+      1.05682841,
+      1.2329668306094699,
+      1.4945321129554547,
+      1.96654720112595,
+      2.6232225421675306,
+      3.9672332348696075,
+      4.562318220100048,
+      5.195735274051338,
+      5.859092115607052,
+      6.54173493799643,
+      7.230884907931228,
+      7.911913751509884,
+      8.568760831160233,
+      9.184483421951306,
+      9.74192033577427
+     ],
+     "delta_vps_vs_previous": null,
+     "delta_fwd_vs_previous": null
+    },
+    {
+     "name": "Finagle fd50e97 (Bradley-Jarrell lam added; lam absent = 0)",
+     "finagle": "fin_fd50e97",
+     "note": "",
+     "vps": 14.474478650967086,
+     "ddm": 14.474478650967079,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.474478650967086,
+       "plus_cash": 14.474478650967088,
+       "ddm": 14.474478650967079
+      },
+      "1": {
+       "primary": 14.069787902990951,
+       "plus_cash": 15.765967318081225,
+       "ddm": 14.069787902990944
+      },
+      "5": {
+       "primary": 26.359967265052518,
+       "plus_cash": 23.495814082974594,
+       "ddm": 26.359967265052514
+      }
+     },
+     "terminal_capex": 29.59590085837946,
+     "terminal_da": 9.74192033577427,
+     "capex": [
+      0.522,
+      1.3127742063567203,
+      1.8863715039973863,
+      2.738162604378177,
+      4.275286521371335,
+      6.413759205214978,
+      10.790549338035227,
+      12.728452143190532,
+      14.791183880927244,
+      16.951414967201377,
+      19.17445112717982,
+      21.418677906640866,
+      23.636458121431,
+      25.77549007452181,
+      27.78059953872624,
+      29.59590085837946
+     ],
+     "da": [
+      0.814,
+      1.05682841,
+      1.2329668306094699,
+      1.4945321129554547,
+      1.96654720112595,
+      2.6232225421675306,
+      3.9672332348696075,
+      4.562318220100048,
+      5.195735274051338,
+      5.859092115607052,
+      6.54173493799643,
+      7.230884907931228,
+      7.911913751509884,
+      8.568760831160233,
+      9.184483421951306,
+      9.74192033577427
+     ],
+     "delta_vps_vs_previous": 0.0,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "1": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "5": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      }
+     }
+    },
+    {
+     "name": "capex convergence method, N=15, with D&A growth bridge (Finagle a3e0c74; v12 inputs, lam 0, dwc zero)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 13.98068961296962,
+     "ddm": 13.980689612969616,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 13.98068961296962,
+       "plus_cash": 13.98068961296962,
+       "ddm": 13.980689612969616
+      },
+      "1": {
+       "primary": 13.51114489498276,
+       "plus_cash": 15.220562511941882,
+       "ddm": 13.511144894982756
+      },
+      "5": {
+       "primary": 25.44102327880263,
+       "plus_cash": 22.668087971165754,
+       "ddm": 25.441023278802632
+      }
+     },
+     "terminal_capex": 51.58105162884154,
+     "terminal_da": 35.806575377098156,
+     "capex": [
+      0.522,
+      0.8884898364601133,
+      1.464317609666747,
+      2.336786127951392,
+      3.610800602273558,
+      5.402426989131131,
+      7.8266365404584555,
+      10.978987376539662,
+      14.912493418950733,
+      19.61277761652291,
+      24.976340287253542,
+      30.797776374604144,
+      36.77145201005235,
+      42.5111699427432,
+      47.587862152530924,
+      51.58105162884154
+     ],
+     "da": [
+      0.814,
+      1.2521928008770724,
+      1.8777936709283631,
+      2.7450762345277306,
+      3.911927699148762,
+      5.434468799319967,
+      7.35958372834637,
+      9.715815788177775,
+      12.503602656159831,
+      15.686314814225367,
+      19.183884901203697,
+      22.870837281791715,
+      26.580150682325623,
+      30.113600448007226,
+      33.258127938332,
+      35.806575377098156
+     ],
+     "delta_vps_vs_previous": -0.4937890379974661,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": -0.4937890379974661,
+       "plus_cash": -0.4937890379974679,
+       "ddm": -0.49378903799746254
+      },
+      "1": {
+       "primary": -0.5586430080081914,
+       "plus_cash": -0.5454048061393433,
+       "ddm": -0.5586430080081879
+      },
+      "5": {
+       "primary": -0.9189439862498894,
+       "plus_cash": -0.8277261118088397,
+       "ddm": -0.9189439862498823
+      }
+     }
+    },
+    {
+     "name": "revenue-based working capital (forecast.dwc.mode revenue, wc0 6.912, year-0 dwc 4.006)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 13.616449955939537,
+     "ddm": 13.61644995593954,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 13.616449955939537,
+       "plus_cash": 13.616449955939537,
+       "ddm": 13.61644995593954
+      },
+      "1": {
+       "primary": 13.172312966432035,
+       "plus_cash": 14.818248883562445,
+       "ddm": 13.172312966432038
+      },
+      "5": {
+       "primary": 25.350558770334374,
+       "plus_cash": 22.141303005471862,
+       "ddm": 25.350558770334374
+      }
+     },
+     "terminal_capex": 40.160601212040845,
+     "terminal_da": 27.87871803847549,
+     "capex": [
+      0.522,
+      0.8611250359703738,
+      1.378378652535772,
+      2.1408067751646627,
+      3.226212817365401,
+      4.717535354914193,
+      6.693356001456494,
+      9.214659570508871,
+      12.308957588898062,
+      15.954010189672857,
+      20.06434859087415,
+      24.484253846503464,
+      28.990472392102706,
+      33.306601457014295,
+      37.12888934934109,
+      40.160601212040845
+     ],
+     "da": [
+      0.814,
+      1.2136262300908378,
+      1.7675883242731012,
+      2.514854796049486,
+      3.4952667493335934,
+      4.745515070828059,
+      6.293931455958891,
+      8.154480178121018,
+      10.320629185158335,
+      12.760029776391029,
+      15.411071019936209,
+      18.182331700778885,
+      20.95568932995187,
+      23.593368281993296,
+      25.948577984667565,
+      27.87871803847549
+     ],
+     "delta_vps_vs_previous": -0.3642396570300832,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": -0.3642396570300832,
+       "plus_cash": -0.3642396570300832,
+       "ddm": -0.3642396570300761
+      },
+      "1": {
+       "primary": -0.3388319285507251,
+       "plus_cash": -0.40231362837943685,
+       "ddm": -0.338831928550718
+      },
+      "5": {
+       "primary": -0.09046450846825493,
+       "plus_cash": -0.5267849656938921,
+       "ddm": -0.09046450846825849
+      }
+     }
+    },
+    {
+     "name": "lam = 1 with inflation 0.02 (the v01 fallback inflation)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 14.685431540701487,
+     "ddm": 14.685431540701483,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.685431540701487,
+       "plus_cash": 14.685431540701487,
+       "ddm": 14.685431540701483
+      },
+      "1": {
+       "primary": 14.35139236210203,
+       "plus_cash": 15.998971113379561,
+       "ddm": 14.351392362102027
+      },
+      "5": {
+       "primary": 27.02780852848215,
+       "plus_cash": 23.891615069964573,
+       "ddm": 27.027808528482144
+      }
+     },
+     "terminal_capex": 24.243270790651607,
+     "terminal_da": 16.8292129675675,
+     "capex": [
+      0.522,
+      0.8084722015551886,
+      1.2200932704144352,
+      1.7941317133133272,
+      2.5706856030871768,
+      3.589028929225122,
+      4.882455613698832,
+      6.47191790787017,
+      8.359129380608913,
+      10.520162439339478,
+      12.900816426747339,
+      15.415062730910122,
+      17.947615157788125,
+      20.361114773584326,
+      22.507626858679814,
+      24.243270790651607
+     ],
+     "da": [
+      0.814,
+      1.1394199786573391,
+      1.5646082557512404,
+      2.1076076534854287,
+      2.785071047730425,
+      3.6103154702452662,
+      4.5910961500770675,
+      5.727300709302197,
+      7.008836778009415,
+      8.41403411321218,
+      9.908888756956198,
+      11.447430071541605,
+      12.973388028081851,
+      14.423185148598847,
+      15.730093763297983,
+      16.8292129675675
+     ],
+     "delta_vps_vs_previous": 1.06898158476195,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 1.06898158476195,
+       "plus_cash": 1.06898158476195,
+       "ddm": 1.0689815847619428
+      },
+      "1": {
+       "primary": 1.179079395669996,
+       "plus_cash": 1.1807222298171158,
+       "ddm": 1.179079395669989
+      },
+      "5": {
+       "primary": 1.6772497581477772,
+       "plus_cash": 1.7503120644927108,
+       "ddm": 1.67724975814777
+      }
+     }
+    },
+    {
+     "name": "inflation 0.02 -> 0.0209 (FRED T10YIE 2.09% on 2026-12-11, pinned in the v13 request)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 14.742187841373532,
+     "ddm": 14.742187841373529,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.742187841373532,
+       "plus_cash": 14.742187841373532,
+       "ddm": 14.742187841373529
+      },
+      "1": {
+       "primary": 14.41396704564247,
+       "plus_cash": 16.061660150160854,
+       "ddm": 14.413967045642465
+      },
+      "5": {
+       "primary": 27.11601011241052,
+       "plus_cash": 23.984456125645316,
+       "ddm": 27.11601011241051
+      }
+     },
+     "terminal_capex": 23.377884959214654,
+     "terminal_da": 16.22847874395012,
+     "capex": [
+      0.522,
+      0.8048071801857485,
+      1.2094226084276276,
+      1.7714513292539373,
+      2.528979258306728,
+      3.5190562717575986,
+      4.772787040231935,
+      6.30932360881172,
+      8.129399207127785,
+      10.209371319556553,
+      12.496962009220757,
+      14.909902405111984,
+      17.33844132378049,
+      19.652156165313144,
+      21.71077173747484,
+      23.377884959214654
+     ],
+     "da": [
+      0.814,
+      1.134254682234638,
+      1.5509245430026082,
+      2.080964486390811,
+      2.7398865517285804,
+      3.539927804742744,
+      4.487972024582585,
+      5.583413463267519,
+      6.816216085638249,
+      8.165463133532407,
+      9.598695326951301,
+      11.072291312430638,
+      12.533048269531484,
+      13.920980756378915,
+      15.173188948275934,
+      16.22847874395012
+     ],
+     "delta_vps_vs_previous": 0.05675630067204551,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.05675630067204551,
+       "plus_cash": 0.05675630067204551,
+       "ddm": 0.05675630067204551
+      },
+      "1": {
+       "primary": 0.06257468354043993,
+       "plus_cash": 0.06268903678129334,
+       "ddm": 0.06257468354043816
+      },
+      "5": {
+       "primary": 0.0882015839283703,
+       "plus_cash": 0.09284105568074352,
+       "ddm": 0.08820158392836674
+      }
+     }
+    },
+    {
+     "name": "live risk-free 4.929% (was 4.953%); re and gt follow",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 14.783673257182041,
+     "ddm": 14.783673257182045,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.783673257182041,
+       "plus_cash": 14.783673257182041,
+       "ddm": 14.783673257182045
+      },
+      "1": {
+       "primary": 14.456728049581024,
+       "plus_cash": 16.104442582671215,
+       "ddm": 14.456728049581029
+      },
+      "5": {
+       "primary": 27.15784350514104,
+       "plus_cash": 24.02717969816344,
+       "ddm": 27.157843505141045
+      }
+     },
+     "terminal_capex": 23.181622687113702,
+     "terminal_da": 16.11841632188867,
+     "capex": [
+      0.522,
+      0.8041203944593653,
+      1.2074096662002396,
+      1.7671410563776038,
+      2.5209880269463234,
+      3.5055272417555843,
+      4.751370610793662,
+      6.2772216660111,
+      8.083492140246145,
+      10.146437230838425,
+      12.413982333606102,
+      14.80442929990575,
+      17.208983371481917,
+      19.498524877096774,
+      21.534326634964028,
+      23.181622687113702
+     ],
+     "da": [
+      0.814,
+      1.1335170530405616,
+      1.5489515617652643,
+      2.077082472446814,
+      2.7332274288847325,
+      3.529424736458376,
+      4.472374940328956,
+      5.561329292848825,
+      6.78617635856196,
+      8.126018340097584,
+      9.548531383933788,
+      11.010359184364976,
+      12.458694005458655,
+      13.834060708966799,
+      15.07415443747207,
+      16.11841632188867
+     ],
+     "delta_vps_vs_previous": 0.041485415808509174,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.041485415808509174,
+       "plus_cash": 0.041485415808509174,
+       "ddm": 0.04148541580851628
+      },
+      "1": {
+       "primary": 0.04276100393855309,
+       "plus_cash": 0.042782432510360735,
+       "ddm": 0.042761003938563746
+      },
+      "5": {
+       "primary": 0.04183339273052056,
+       "plus_cash": 0.04272357251812409,
+       "ddm": 0.04183339273053477
+      }
+     }
+    },
+    {
+     "name": "live price 7.01 (was 9.25)",
+     "finagle": "fin_a3e0c74",
+     "note": "",
+     "vps": 14.783673257182041,
+     "ddm": 14.783673257182045,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.783673257182041,
+       "plus_cash": 14.783673257182041,
+       "ddm": 14.783673257182045
+      },
+      "1": {
+       "primary": 14.456728049581024,
+       "plus_cash": 16.104442582671215,
+       "ddm": 14.456728049581029
+      },
+      "5": {
+       "primary": 27.15784350514104,
+       "plus_cash": 24.02717969816344,
+       "ddm": 27.157843505141045
+      }
+     },
+     "terminal_capex": 23.181622687113702,
+     "terminal_da": 16.11841632188867,
+     "capex": [
+      0.522,
+      0.8041203944593653,
+      1.2074096662002396,
+      1.7671410563776038,
+      2.5209880269463234,
+      3.5055272417555843,
+      4.751370610793662,
+      6.2772216660111,
+      8.083492140246145,
+      10.146437230838425,
+      12.413982333606102,
+      14.80442929990575,
+      17.208983371481917,
+      19.498524877096774,
+      21.534326634964028,
+      23.181622687113702
+     ],
+     "da": [
+      0.814,
+      1.1335170530405616,
+      1.5489515617652643,
+      2.077082472446814,
+      2.7332274288847325,
+      3.529424736458376,
+      4.472374940328956,
+      5.561329292848825,
+      6.78617635856196,
+      8.126018340097584,
+      9.548531383933788,
+      11.010359184364976,
+      12.458694005458655,
+      13.834060708966799,
+      15.07415443747207,
+      16.11841632188867
+     ],
+     "delta_vps_vs_previous": 0.0,
+     "delta_fwd_vs_previous": {
+      "0": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "1": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      },
+      "5": {
+       "primary": 0.0,
+       "plus_cash": 0.0,
+       "ddm": 0.0
+      }
+     }
+    }
+   ],
+   "leave_one_out_from_v13": {
+    "v13 with lam absent (0)": {
+     "vps": 13.654273385766466,
+     "ddm": 13.65427338576647,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 13.654273385766466,
+       "plus_cash": 13.654273385766468,
+       "ddm": 13.65427338576647
+      },
+      "1": {
+       "primary": 13.211316573572113,
+       "plus_cash": 14.857257598665711,
+       "ddm": 13.211316573572116
+      },
+      "5": {
+       "primary": 25.389041302014558,
+       "plus_cash": 22.1800674321177,
+       "ddm": 25.389041302014554
+      }
+     },
+     "terminal_capex": 40.03541772160752,
+     "terminal_da": 27.83703018409949,
+     "capex": [
+      0.522,
+      0.860961325750165,
+      1.377851066748996,
+      2.1395695233343734,
+      3.2237104139678245,
+      4.712931572499799,
+      6.685466842295178,
+      9.201906943374068,
+      12.289364564648324,
+      15.925259265145295,
+      20.023919376519217,
+      24.42964507688439,
+      28.919495988831894,
+      33.21771655899687,
+      37.02152660348411,
+      40.03541772160752
+     ],
+     "da": [
+      0.814,
+      1.2136420758266664,
+      1.7676059927839336,
+      2.5148317048379414,
+      3.495111294483675,
+      4.745060051191072,
+      6.292902999811806,
+      8.152465749512798,
+      10.317050332138507,
+      12.754126982233961,
+      15.401908707285294,
+      18.168830529979502,
+      20.936690072815097,
+      23.567726809436316,
+      25.915284884078897,
+      27.83703018409949
+     ]
+    },
+    "v13 with dwc zero": {
+     "vps": 15.606366204758334,
+     "ddm": 15.606366204758338,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 15.606366204758334,
+       "plus_cash": 15.606366204758336,
+       "ddm": 15.606366204758338
+      },
+      "1": {
+       "primary": 15.302287251612595,
+       "plus_cash": 17.012934177750246,
+       "ddm": 15.302287251612595
+      },
+      "5": {
+       "primary": 28.020400036195728,
+       "plus_cash": 25.30830999164196,
+       "ddm": 28.020400036195728
+      }
+     },
+     "terminal_capex": 35.82671412246599,
+     "terminal_da": 24.910676075846986,
+     "capex": [
+      0.522,
+      0.8490904772883464,
+      1.3413586324054698,
+      2.0579902740566753,
+      3.0665439861526576,
+      4.437747113766329,
+      6.2371095620005805,
+      8.51356913122625,
+      11.286191941190944,
+      14.530838236924382,
+      18.169433020833825,
+      22.064777564813646,
+      26.023469864586566,
+      29.80837655081751,
+      33.16033546917259,
+      35.82671412246599
+     ],
+     "da": [
+      0.814,
+      1.1969085005334066,
+      1.7207908854087317,
+      2.418944153485693,
+      3.3247131859593035,
+      4.4679996352359534,
+      5.870872804956383,
+      7.542630149983036,
+      9.474876402511146,
+      11.637371357441667,
+      13.975483190277574,
+      16.41002982217377,
+      18.84006980565986,
+      21.148825023380553,
+      23.21242853487192,
+      24.910676075846986
+     ]
+    },
+    "v13 with v12 market data (rf 4.953%, price 9.25)": {
+     "vps": 14.742187841373532,
+     "ddm": 14.742187841373529,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.742187841373532,
+       "plus_cash": 14.742187841373532,
+       "ddm": 14.742187841373529
+      },
+      "1": {
+       "primary": 14.41396704564247,
+       "plus_cash": 16.061660150160854,
+       "ddm": 14.413967045642465
+      },
+      "5": {
+       "primary": 27.11601011241052,
+       "plus_cash": 23.984456125645316,
+       "ddm": 27.11601011241051
+      }
+     },
+     "terminal_capex": 23.377884959214654,
+     "terminal_da": 16.22847874395012,
+     "capex": [
+      0.522,
+      0.8048071801857485,
+      1.2094226084276276,
+      1.7714513292539373,
+      2.528979258306728,
+      3.5190562717575986,
+      4.772787040231935,
+      6.30932360881172,
+      8.129399207127785,
+      10.209371319556553,
+      12.496962009220757,
+      14.909902405111984,
+      17.33844132378049,
+      19.652156165313144,
+      21.71077173747484,
+      23.377884959214654
+     ],
+     "da": [
+      0.814,
+      1.134254682234638,
+      1.5509245430026082,
+      2.080964486390811,
+      2.7398865517285804,
+      3.539927804742744,
+      4.487972024582585,
+      5.583413463267519,
+      6.816216085638249,
+      8.165463133532407,
+      9.598695326951301,
+      11.072291312430638,
+      12.533048269531484,
+      13.920980756378915,
+      15.173188948275934,
+      16.22847874395012
+     ]
+    },
+    "v13 with inflation 0.02 (v01 fallback)": {
+     "vps": 14.726722735211109,
+     "ddm": 14.726722735211098,
+     "ok": true,
+     "log": [],
+     "sanity": [
+      "negative cash",
+      "negative FCFE after year 1"
+     ],
+     "fwd": {
+      "0": {
+       "primary": 14.726722735211109,
+       "plus_cash": 14.726722735211109,
+       "ddm": 14.726722735211098
+      },
+      "1": {
+       "primary": 14.393953919808917,
+       "plus_cash": 16.041552690763936,
+       "ddm": 14.393953919808906
+      },
+      "5": {
+       "primary": 27.069474699201702,
+       "plus_cash": 23.934124952554406,
+       "ddm": 27.06947469920169
+      }
+     },
+     "terminal_capex": 24.051241022669803,
+     "terminal_da": 16.72307073123823,
+     "capex": [
+      0.522,
+      0.8078305708917135,
+      1.2182033299802169,
+      1.7900658082161196,
+      2.5631140367739382,
+      3.576157006290915,
+      4.861999872520113,
+      6.441144251642246,
+      8.314972641375713,
+      10.459437776055662,
+      12.820518021137246,
+      15.312726412377751,
+      17.821702503568655,
+      20.211361650057118,
+      22.335293996157574,
+      24.051241022669803
+     ],
+     "da": [
+      0.814,
+      1.1387470512906164,
+      1.562798446411947,
+      2.104028029541493,
+      2.778899984366788,
+      3.600535990455188,
+      4.576508163843132,
+      5.706557154112052,
+      6.980506664941855,
+      8.37669235630944,
+      9.86122868499017,
+      11.388390222733197,
+      12.902280939862294,
+      14.339813182801416,
+      15.634836269166897,
+      16.72307073123823
+     ]
+    }
+   }
+  }
+ },
+ "comparison_vs_v01": {
+  "base": {
+   "year0": {
+    "v01": 61.5915918885261,
+    "v13": 62.953950927797024,
+    "v13_minus_v01": 1.3623590392709275
+   },
+   "fy2026e": {
+    "v01": 66.12000407927495,
+    "v13": 67.62432842053919,
+    "v13_minus_v01": 1.5043243412642369
+   },
+   "fy2030e": {
+    "v01": 92.20826745106942,
+    "v13": 94.05794729746279,
+    "v13_minus_v01": 1.8496798463933715
+   }
+  },
+  "bull": {
+   "year0": {
+    "v01": 83.37226439714024,
+    "v13": 84.94968208575645,
+    "v13_minus_v01": 1.5774176886162081
+   },
+   "fy2026e": {
+    "v01": 90.15959484709543,
+    "v13": 91.90140531345249,
+    "v13_minus_v01": 1.7418104663570517
+   },
+   "fy2030e": {
+    "v01": 122.94017022278123,
+    "v13": 124.46980051241522,
+    "v13_minus_v01": 1.5296302896339853
+   }
+  },
+  "bear": {
+   "year0": {
+    "v01": 14.162712268346635,
+    "v13": 14.783673257182041,
+    "v13_minus_v01": 0.6209609888354066
+   },
+   "fy2026e": {
+    "v01": 13.771122801355148,
+    "v13": 14.456728049581024,
+    "v13_minus_v01": 0.6856052482258761
+   },
+   "fy2030e": {
+    "v01": 26.14327878545011,
+    "v13": 27.15784350514104,
+    "v13_minus_v01": 1.0145647196909309
+   }
+  }
+ },
+ "prompt_inputs": [
+  {
+   "path": "baseline.cash",
+   "value": 67.923,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1.",
+   "date": "2026-10-31",
+   "note": "FY2025A 10-K cash 45.923 + 22.0 of Q3 2026 ATM net proceeds = 67.923, as in CLPT v12. Stated as the opening figure. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "market.shares",
+   "value": 32.05,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1.",
+   "date": "2026-10-31",
+   "note": "32.05M shares (32,054,268 at 21 Oct 2026, after 1,530,000 ATM shares), as in CLPT v12. Price is not pinned; Finagle fetches it live. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "rates.roict",
+   "value": 0.25,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "Terminal ROIC 25%, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "rates.rd",
+   "value": 0.092,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "Cost of debt 9.2%, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.sbc",
+   "value": [
+    8.18,
+    8.0,
+    8.0,
+    8.0,
+    9.289596828568943,
+    10.579193657137886,
+    11.868790485706828,
+    13.158387314275771,
+    14.447984142844714,
+    15.737580971413657,
+    17.0271777999826,
+    18.316774628551542,
+    19.60637145712048,
+    20.895968285689428,
+    22.185565114258374,
+    23.475161942827313
+   ],
+   "applies_to": [
+    "base"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "base SBC dollar path from CLPT v12 case_base_v12.json, 16 values, index 0 = FY2025A 8.18 (2025 10-K) through FY2040E. Full list with source prompt, so it is kept. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.sbc",
+   "value": [
+    8.18,
+    8.0,
+    8.0,
+    8.0,
+    9.945717209159552,
+    11.891434418319106,
+    13.837151627478658,
+    15.782868836638212,
+    17.728586045797762,
+    19.674303254957316,
+    21.62002046411687,
+    23.565737673276423,
+    25.511454882435974,
+    27.457172091595528,
+    29.402889300755078,
+    31.34860650991463
+   ],
+   "applies_to": [
+    "bull"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bull SBC dollar path from CLPT v12 case_bull_v12.json, 16 values, index 0 = FY2025A 8.18 (2025 10-K) through FY2040E. Full list with source prompt, so it is kept. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.sbc",
+   "value": [
+    8.18,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    7.9098971906569036,
+    7.819794381313807,
+    7.729691571970711,
+    7.639588762627614,
+    7.549485953284517,
+    7.45938314394142,
+    7.369280334598324,
+    7.2791775252552275,
+    7.189074715912131
+   ],
+   "applies_to": [
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bear SBC dollar path from CLPT v12 case_bear_v12.json, 16 values, index 0 = FY2025A 8.18 (2025 10-K) through FY2040E. Full list with source prompt, so it is kept. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "debt.mode",
+   "value": "target",
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "Target Debt/EBITDA policy, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "debt.values",
+   "value": [
+    49.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077,
+    74.077
+   ],
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Let's update for post-Q3, they issued shares using their ATM facility, to account for this increase the sharecount to 32.05, increase the year-0 cash balance by $22M. Then, reduce debt in 2026 by $25M, to $74.1.",
+   "date": "2026-10-31",
+   "note": "Baseline 49.077 (2025 10-K LongTermDebt) + 50 draw in 2026 - 25 repaid after the Q3 2026 ATM = FY2026E debt 74.077, held until the 2.0x target applies, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "debt.leverage",
+   "value": 2.0,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "2.0x Debt/EBITDA target, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "debt.start_year",
+   "value": 3,
+   "applies_to": [
+    "base",
+    "bull"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "First forecast year with positive EBITDA in the CLPT v12 base and bull runs (year 3 = FY2028E). Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "debt.start_year",
+   "value": 6,
+   "applies_to": [
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "First forecast year with positive EBITDA in the CLPT v12 bear run (year 6 = FY2031E). Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.sales_growth",
+   "value": [
+    0.325363,
+    0.288776,
+    0.932423,
+    0.889393,
+    0.387384,
+    0.283041
+   ],
+   "applies_to": [
+    "base"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "base: explicit revenue growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.ebitda_growth",
+   "value": [
+    0.552718,
+    -0.170975,
+    -1.614255,
+    4.936095,
+    0.693777,
+    0.416204
+   ],
+   "applies_to": [
+    "base"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "base: explicit EBITDA growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.margin_path.me",
+   "value": 0.416142705161857,
+   "applies_to": [
+    "base"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "base: FY2031E EBITDA / FY2031E revenue = 170.795912 / 410.426303, the end of the six-year explicit window, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.margin_path.gsnext",
+   "value": 0.15,
+   "applies_to": [
+    "base"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "base: sales growth 15% in FY2032E, the first year after the explicit window, fading to terminal growth by FY2040E, as in CLPT v12. Replaces the forecast.json gsnext. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.sales_growth",
+   "value": [
+    0.352411,
+    0.554,
+    1.154157,
+    0.699184,
+    0.368315,
+    0.290338
+   ],
+   "applies_to": [
+    "bull"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bull: explicit revenue growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.ebitda_growth",
+   "value": [
+    0.511271,
+    -0.507308,
+    -4.431097,
+    1.656541,
+    0.568941,
+    0.392705
+   ],
+   "applies_to": [
+    "bull"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bull: explicit EBITDA growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.margin_path.me",
+   "value": 0.44801246837039105,
+   "applies_to": [
+    "bull"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bull: FY2031E EBITDA / FY2031E revenue = 224.966867 / 502.14421, the end of the six-year explicit window, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.margin_path.gsnext",
+   "value": 0.15,
+   "applies_to": [
+    "bull"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bull: sales growth 15% in FY2032E, the first year after the explicit window, fading to terminal growth by FY2040E, as in CLPT v12. Replaces the forecast.json gsnext. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.sales_growth",
+   "value": [
+    0.298315,
+    0.166667,
+    0.212143,
+    0.315828,
+    0.333923,
+    0.512351
+   ],
+   "applies_to": [
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bear: explicit revenue growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.ebitda_growth",
+   "value": [
+    0.630362,
+    0.018651,
+    -0.027229,
+    -0.331949,
+    -0.663431,
+    -5.673908
+   ],
+   "applies_to": [
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bear: explicit EBITDA growth FY2026E-FY2031E, the first six rates of forecast.json (C11), as in CLPT v12. Replaces the seven-rate forecast.json list that runs to FY2032E. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.margin_path.me",
+   "value": 0.1429374116773615,
+   "applies_to": [
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bear: FY2031E EBITDA / FY2031E revenue = 25.755518 / 180.187382, the end of the six-year explicit window, as in CLPT v12. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "forecast.margin_path.gsnext",
+   "value": 0.15,
+   "applies_to": [
+    "bear"
+   ],
+   "quote": "David (2026-10-26), valuation assumptions: +$50M Oberland draw in 2026 (debt $49.077M to $99.077M); debt 2.0x EBITDA from the first positive-EBITDA year; SBC $8M a year until the first positive-EBITDA year, then linear in dollars to 5% of FY2040E EBITDA; explicit EBITDA growth to FY2031E, gsnext 15% (about half the prior year's sales growth) fading to terminal by FY2040E (year 15); roict 25% (scale lowers capex per dollar of revenue); cost of debt 9.2%; cost of equity = 10-year yield + ERP, no beta; distributions \"none\", no buybacks.",
+   "date": "2026-10-26",
+   "note": "bear: sales growth 15% in FY2032E, the first year after the explicit window, fading to terminal growth by FY2040E, as in CLPT v12. Replaces the forecast.json gsnext. Carried over from CLPT v12 on David's 12 December 2026 confirmation: \"David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.\""
+  },
+  {
+   "path": "year",
+   "value": 15,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "David, 12 December 2026, confirming the setup: carry over the v12 inputs (cash 67.923, shares 32.05, roict 0.25, rd 0.092, SBC paths, debt target, 6-year explicit window to FY2031E with gsnext 15%) and leave out dwc zero so the new revenue-based working capital applies; use live fetched price, risk-free rate and inflation; rates.lam = 1; year = 15; do not set terminal growth.",
+   "date": "2026-12-12",
+   "note": "Valuation horizon 15 years (FY2025A to FY2040E), as in CLPT v12. David's \"N=15\" in the 12 December 2026 instruction \"Update the CLPT valuation too. I am curious how the base case changes with the updates to forecasting Capex and working capital. Use lam=1 and N=15.\" is read with this confirmation as year = 15; Finagle's capex asset life N defaults to 15 and is not a case field."
+  },
+  {
+   "path": "rates.lam",
+   "value": 1,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Update the CLPT valuation too. I am curious how the base case changes with the updates to forecasting Capex and working capital. Use lam=1 and N=15.",
+   "date": "2026-12-12",
+   "note": "Inflation pass-through 1, the Bradley-Jarrell reinvestment rate."
+  },
+  {
+   "path": "baseline.nol",
+   "value": 258.2,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+   "date": "2026-12-12",
+   "note": "David, 12 December 2026, approved restoring baseline.nol = 258.2, the federal net operating loss carryforwards of approximately $258.2 million at 31 December 2025 in the FY2025 Form 10-K, in all three scenarios, as in CLPT v12 (run_finagle.py, source 10k). v01 left it at Finagle's default of 0."
+  },
+  {
+   "path": "rates.inflation",
+   "value": 0.0209,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Yes to all of those suggested modifications. Why did you revert the version numbering?",
+   "date": "2026-12-12",
+   "as_of": "2026-12-11",
+   "note": "David, 12 December 2026, approved pinning rates.inflation = 0.0209, the FRED 10-year breakeven (T10YIE) of 2.09 percent on 11 December 2026, in all three scenarios, because FRED timed out in Finagle's build_baseline for v01 and inflation fell back to 0.02. The Finagle bot fetched this FRED value outside the v01 run and recorded it in valuation_result_v01.json."
+  }
+ ],
+ "forecaster_block": {
+  "base": {
+   "forecast.sales_growth": {
+    "value": [
+     0.325363,
+     0.288776,
+     0.932423,
+     0.889393,
+     0.387384,
+     0.283041,
+     0.044383
+    ],
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "Revenue growth FY26-FY32."
+   },
+   "forecast.ebitda_growth": {
+    "value": [
+     0.552718,
+     -0.170975,
+     -1.614255,
+     4.936095,
+     0.693777,
+     0.416204,
+     0.039171
+    ],
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "EBITDA growth FY26-FY32: ratio of consecutive EBITDA levels - 1 (sign changes make some rates large)."
+   },
+   "forecast.margin_path.me": {
+    "value": 0.414066,
+    "tag": "C",
+    "cite_id": "C12",
+    "evidence": "FY32E EBITDA / FY32E revenue."
+   },
+   "forecast.margin_path.mc": {
+    "value": 0.5,
+    "tag": "S",
+    "cite_id": "S17",
+    "evidence": "Incremental EBITDA per incremental revenue dollar after FY32: procedure GM 70% less 10% specialists, blended with core."
+   },
+   "forecast.margin_path.gsnext": {
+    "value": 0.051095,
+    "tag": "C",
+    "cite_id": "C29",
+    "evidence": "v5: FY33 growth = (FY32 core x core growth S26 + one more year of the FY32 CAL increment, capped at $60M G9, + procedures stepping to steady state S30/S31 if not yet there, bear only) / FY32 revenue; Finagle then fades it linearly to its default gt over FY34-FY45 (year=20)."
+   },
+   "forecast.ebitda_basis": {
+    "value": "total",
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "EBITDA basis total; no deal after year 0 (forecast.json finagle.ebitda_basis)."
+   },
+   "forecast.acquisition_disclosure.status": {
+    "value": "none",
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "No acquisition after year 0 is forecast (forecast.json finagle.acquisition_disclosure.status)."
+   }
+  },
+  "bull": {
+   "forecast.sales_growth": {
+    "value": [
+     0.352411,
+     0.554,
+     1.154157,
+     0.699184,
+     0.368315,
+     0.290338,
+     0.040121
+    ],
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "Revenue growth FY26-FY32."
+   },
+   "forecast.ebitda_growth": {
+    "value": [
+     0.511271,
+     -0.507308,
+     -4.431097,
+     1.656541,
+     0.568941,
+     0.392705,
+     0.034016
+    ],
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "EBITDA growth FY26-FY32: ratio of consecutive EBITDA levels - 1 (sign changes make some rates large)."
+   },
+   "forecast.margin_path.me": {
+    "value": 0.445383,
+    "tag": "C",
+    "cite_id": "C12",
+    "evidence": "FY32E EBITDA / FY32E revenue."
+   },
+   "forecast.margin_path.mc": {
+    "value": 0.55,
+    "tag": "S",
+    "cite_id": "S17",
+    "evidence": "Incremental EBITDA per incremental revenue dollar after FY32: procedure GM 70% less 10% specialists, blended with core."
+   },
+   "forecast.margin_path.gsnext": {
+    "value": 0.050649,
+    "tag": "C",
+    "cite_id": "C29",
+    "evidence": "v5: FY33 growth = (FY32 core x core growth S26 + one more year of the FY32 CAL increment, capped at $60M G9, + procedures stepping to steady state S30/S31 if not yet there, bear only) / FY32 revenue; Finagle then fades it linearly to its default gt over FY34-FY45 (year=20)."
+   },
+   "forecast.ebitda_basis": {
+    "value": "total",
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "EBITDA basis total; no deal after year 0 (forecast.json finagle.ebitda_basis)."
+   },
+   "forecast.acquisition_disclosure.status": {
+    "value": "none",
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "No acquisition after year 0 is forecast (forecast.json finagle.acquisition_disclosure.status)."
+   }
+  },
+  "bear": {
+   "forecast.sales_growth": {
+    "value": [
+     0.298315,
+     0.166667,
+     0.212143,
+     0.315828,
+     0.333923,
+     0.512351,
+     0.311315
+    ],
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "Revenue growth FY26-FY32."
+   },
+   "forecast.ebitda_growth": {
+    "value": [
+     0.630362,
+     0.018651,
+     -0.027229,
+     -0.331949,
+     -0.663431,
+     -5.673908,
+     1.085099
+    ],
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "EBITDA growth FY26-FY32: ratio of consecutive EBITDA levels - 1 (sign changes make some rates large)."
+   },
+   "forecast.margin_path.me": {
+    "value": 0.227282,
+    "tag": "C",
+    "cite_id": "C12",
+    "evidence": "FY32E EBITDA / FY32E revenue."
+   },
+   "forecast.margin_path.mc": {
+    "value": 0.45,
+    "tag": "S",
+    "cite_id": "S17",
+    "evidence": "Incremental EBITDA per incremental revenue dollar after FY32: procedure GM 70% less 10% specialists, blended with core."
+   },
+   "forecast.margin_path.gsnext": {
+    "value": 0.061717,
+    "tag": "C",
+    "cite_id": "C29",
+    "evidence": "v5: FY33 growth = (FY32 core x core growth S26 + one more year of the FY32 CAL increment, capped at $60M G9, + procedures stepping to steady state S30/S31 if not yet there, bear only) / FY32 revenue; Finagle then fades it linearly to its default gt over FY34-FY45 (year=20)."
+   },
+   "forecast.ebitda_basis": {
+    "value": "total",
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "EBITDA basis total; no deal after year 0 (forecast.json finagle.ebitda_basis)."
+   },
+   "forecast.acquisition_disclosure.status": {
+    "value": "none",
+    "tag": "C",
+    "cite_id": "C11",
+    "evidence": "No acquisition after year 0 is forecast (forecast.json finagle.acquisition_disclosure.status)."
+   }
+  }
+ },
+ "forecast_commit": "49d48c3790dde68b324b800ce5e0b9db8e9d2bc5 (forecaster main; forecasts/CLPT is the v12 case, last changed d3f9740)",
+ "post_finagle": null
+}
