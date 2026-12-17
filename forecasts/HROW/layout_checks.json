@@ -1,6 +1,9 @@
 {
-  "pages": 49,
-  "figures": 44,
+  "pages": 47,
+  "figures": 41,
   "tables_single_page": true,
+  "year_statement_page": 22,
+  "year_statement_landscape": true,
+  "year_statement_alone": true,
   "superscript_clusters": 361
 }

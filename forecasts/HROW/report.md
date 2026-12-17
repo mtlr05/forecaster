@@ -781,139 +781,46 @@ Figure 13 is the three cases. The spread is the operating cases: the bear freeze
 
 Figure 14 is the base-case statement from FY2025A through FY2040E. The value per share for the case is $176.21, and the statement includes that value in each year [C34]. The dividend-discount value matches the intrinsic value per share at the cents in the table, and FY2025A is the case value of $176.21 [D30]. The dividend row is free cash flow to equity per share. Buybacks are zero, so the FY2028E step to $19.56 per share is that year's borrowing paid out [D30]. Cash on the balance sheet is the opening $72.9 in FY2025A and zero after that. The cash row is cumulative free cash flow to equity, not that balance [D30]. Pretax income, free cash flow to equity, and the dividend per share change sign in FY2026E, to -$20.2, -$14.9, and -$0.40, and are positive again in FY2027E [C34][D30]. Debt stays at $364 through FY2027E and then follows the 2.5x target, so the FY2028E increase is the step up to 2.5 times that year's EBITDA, and later borrowing is paid out [P13][C34]. Cash stays positive. The low is $58.0 in FY2026E [C34]. Depreciation stays at 18.9 through FY2030E and then rises to $399 in FY2040E [P16][C34]. Capital expenditure follows the valuation's convergence method with a pass-through of 1. It stays low early, at $1.9 in FY2026E, and rises to $69.7 in FY2032E and $581 in FY2040E, far above reported capital expenditure. Nine-month 2026 capital expenditure was $1.06 [A6][C34][S47]. The FY2025A implied multiple is 31.7x because the denominator is FY2026E EBITDA of $42.5 [C36].
 
-<div class="fig" markdown="1">
+<div class="fig year-statement" markdown="1">
 
-**Figure 14 – Base-case year statement, FY2025A–FY2030E (US$ millions unless noted)**
+**Figure 14 – Base-case year statement, FY2025A–FY2040E (US$ millions unless noted)**
 
 *HROW. Price $28.30. Shares 37.23. Cost of equity 10.60%. Cost of debt 9.67%. Tax 21.0%. Terminal growth 5.10%.*
 
-| | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E |
-|---|---:|---:|---:|---:|---:|---:|
-| Revenue | 272 | 347 | 665 | 899 | 1,125 | 1,353 |
-| EBITDA | 61.9 | 42.5 | 217 | 371 | 535 | 692 |
-| Stock-based compensation | 12.5 | 8.6 | 43.8 | 74.9 | 108 | 140 |
-| Interest | 24.2 | 35.2 | 35.2 | 35.2 | 89.7 | 129 |
-| Depreciation and amortization | 18.9 | 18.9 | 18.9 | 18.9 | 18.9 | 18.9 |
-| Pretax income | 6.3 | -20.2 | 119 | 242 | 319 | 404 |
-| Net operating loss | 0.0 | 20.2 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Cash taxes | 3.8 | 0.0 | 20.8 | 50.8 | 66.9 | 84.9 |
-| Capital expenditure | 0.9 | 1.9 | 3.9 | 7.7 | 14.3 | 25.4 |
-| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Change in working capital | -8.5 | 11.7 | 49.6 | 36.6 | 35.4 | 35.6 |
-| Change in debt | 0.0 | 0.0 | 0.0 | 563 | 411 | 393 |
-| Free cash flow, owners' earnings | 29.1 | -14.9 | 63.8 | 166 | 221 | 277 |
-| Free cash flow to equity | 29.1 | -14.9 | 63.8 | 728 | 632 | 671 |
+| | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Revenue | 272 | 347 | 665 | 899 | 1,125 | 1,353 | 1,582 | 1,760 | 1,946 | 2,140 | 2,337 | 2,537 | 2,736 | 2,933 | 3,123 | 3,303 |
+| EBITDA | 61.9 | 42.5 | 217 | 371 | 535 | 692 | 850 | 971 | 1,093 | 1,220 | 1,349 | 1,480 | 1,611 | 1,740 | 1,864 | 1,983 |
+| Stock-based compensation | 12.5 | 8.6 | 43.8 | 74.9 | 108 | 140 | 172 | 196 | 221 | 246 | 272 | 299 | 325 | 351 | 376 | 400 |
+| Interest | 24.2 | 35.2 | 35.2 | 35.2 | 89.7 | 129 | 167 | 206 | 235 | 264 | 295 | 326 | 358 | 390 | 421 | 451 |
+| Depreciation and amortization | 18.9 | 18.9 | 18.9 | 18.9 | 18.9 | 18.9 | 31.6 | 50.4 | 76.8 | 112 | 155 | 206 | 260 | 314 | 362 | 399 |
+| Pretax income | 6.3 | -20.2 | 119 | 242 | 319 | 404 | 479 | 519 | 561 | 598 | 627 | 650 | 668 | 685 | 705 | 733 |
+| Net operating loss | 0.0 | 20.2 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Cash taxes | 3.8 | 0.0 | 20.8 | 50.8 | 66.9 | 84.9 | 101 | 109 | 118 | 125 | 132 | 136 | 140 | 144 | 148 | 154 |
+| Capital expenditure | 0.9 | 1.9 | 3.9 | 7.7 | 14.3 | 25.4 | 43.1 | 69.7 | 107 | 158 | 221 | 295 | 375 | 455 | 527 | 581 |
+| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Change in working capital | -8.5 | 11.7 | 49.6 | 36.6 | 35.4 | 35.6 | 35.7 | 27.7 | 29.2 | 30.2 | 30.9 | 31.2 | 31.1 | 30.6 | 29.7 | 28.2 |
+| Change in debt | 0.0 | 0.0 | 0.0 | 563 | 411 | 393 | 394 | 302 | 306 | 317 | 324 | 328 | 327 | 322 | 312 | 297 |
+| Free cash flow, owners' earnings | 29.1 | -14.9 | 63.8 | 166 | 221 | 277 | 331 | 363 | 383 | 396 | 399 | 393 | 381 | 369 | 363 | 369 |
+| Free cash flow to equity | 29.1 | -14.9 | 63.8 | 728 | 632 | 671 | 725 | 664 | 690 | 713 | 723 | 720 | 708 | 691 | 675 | 666 |
+| Free cash flow per share (derived) | 0.78 | -0.40 | 1.71 | 4.45 | 5.93 | 7.45 | 8.90 | 9.74 | 10.30 | 10.63 | 10.71 | 10.55 | 10.24 | 9.92 | 9.75 | 9.92 |
+| Buybacks | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Dividends (US$ per share) | 0.78 | -0.40 | 1.71 | 19.56 | 16.97 | 18.01 | 19.48 | 17.84 | 18.52 | 19.14 | 19.41 | 19.35 | 19.02 | 18.56 | 18.12 | 17.88 |
+| Free cash flow to the firm | 48.2 | 12.9 | 91.6 | 194 | 292 | 380 | 464 | 525 | 569 | 605 | 632 | 650 | 664 | 677 | 695 | 725 |
+| Firm, intrinsic value | 6,852 | 7,554 | 8,253 | 8,924 | 9,551 | 10,144 | 10,705 | 11,252 | 11,804 | 12,370 | 12,960 | 13,584 | 14,250 | 14,965 | 15,728 | 16,532 |
+| Debt, market value | 364 | 364 | 364 | 927 | 1,338 | 1,731 | 2,125 | 2,427 | 2,733 | 3,050 | 3,374 | 3,701 | 4,028 | 4,350 | 4,661 | 4,958 |
+| Enterprise value | 6,852 | 7,554 | 8,253 | 8,924 | 9,551 | 10,144 | 10,705 | 11,252 | 11,804 | 12,370 | 12,960 | 13,584 | 14,250 | 14,965 | 15,728 | 16,532 |
+| WACC | 10.4% | 10.5% | 10.5% | 10.3% | 10.2% | 10.1% | 10.0% | 10.0% | 9.9% | 9.9% | 9.8% | 9.8% | 9.8% | 9.7% | 9.7% | 9.7% |
+| Equity, intrinsic value (derived) | 6,487 | 7,190 | 7,889 | 7,997 | 8,213 | 8,413 | 8,580 | 8,825 | 9,071 | 9,321 | 9,586 | 9,883 | 10,222 | 10,615 | 11,066 | 11,574 |
+| Cash | 72.9 | 58.0 | 122 | 850 | 1,482 | 2,152 | 2,878 | 3,542 | 4,232 | 4,944 | 5,667 | 6,387 | 7,095 | 7,786 | 8,461 | 9,126 |
+| Cash on the balance sheet | 72.9 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Intrinsic value per share | 176.21 | 193.13 | 211.89 | 214.79 | 220.60 | 225.98 | 230.46 | 237.05 | 243.66 | 250.36 | 257.50 | 265.45 | 274.58 | 285.13 | 297.24 | 310.88 |
+| Intrinsic value per share, dividend-discount model | 176.21 | 193.13 | 211.89 | 214.79 | 220.60 | 225.98 | 230.46 | 237.05 | 243.66 | 250.36 | 257.50 | 265.45 | 274.58 | 285.13 | 297.24 | 310.88 |
+| Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
+| Price | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 |
+| Implied multiple (derived) | 31.7x | 6.5x | 3.8x | 3.7x | 3.5x | 3.3x | 3.3x | 3.2x | 3.1x | 3.0x | 3.0x | 3.0x | 2.9x | 2.9x | 2.9x | n/a |
 
-*Source: valuation result [D30][C34]. FY2025A is year 0. Revenue and EBITDA through FY2032E are the forecast [C18]. May not sum due to rounding.*
-
-</div>
-
-<div class="fig" markdown="1">
-
-**Figure 14 (continued) – Base-case year statement, FY2025A–FY2030E (US$ millions unless noted)**
-
-| | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E |
-|---|---:|---:|---:|---:|---:|---:|
-| Free cash flow per share (derived) | 0.78 | -0.40 | 1.71 | 4.45 | 5.93 | 7.45 |
-| Buybacks | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Dividends (US$ per share) | 0.78 | -0.40 | 1.71 | 19.56 | 16.97 | 18.01 |
-| Free cash flow to the firm | 48.2 | 12.9 | 91.6 | 194 | 292 | 380 |
-| Firm, intrinsic value | 6,852 | 7,554 | 8,253 | 8,924 | 9,551 | 10,144 |
-| Debt, market value | 364 | 364 | 364 | 927 | 1,338 | 1,731 |
-| Enterprise value | 6,852 | 7,554 | 8,253 | 8,924 | 9,551 | 10,144 |
-| WACC | 10.4% | 10.5% | 10.5% | 10.3% | 10.2% | 10.1% |
-| Equity, intrinsic value (derived) | 6,487 | 7,190 | 7,889 | 7,997 | 8,213 | 8,413 |
-| Cash | 72.9 | 58.0 | 122 | 850 | 1,482 | 2,152 |
-| Cash on the balance sheet | 72.9 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Intrinsic value per share | 176.21 | 193.13 | 211.89 | 214.79 | 220.60 | 225.98 |
-| Intrinsic value per share, dividend-discount model | 176.21 | 193.13 | 211.89 | 214.79 | 220.60 | 225.98 |
-| Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
-| Price | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 |
-| Implied multiple (derived) | 31.7x | 6.5x | 3.8x | 3.7x | 3.5x | 3.3x |
-
-*Source: valuation result [D30][C34]. Implied multiple, free cash flow per share, and equity intrinsic value (derived) [C36][C37]. FY2025A is year 0. Revenue and EBITDA through FY2032E are the forecast [C18]. May not sum due to rounding.*
-
-</div>
-
-<div class="fig" markdown="1">
-
-**Figure 14 (continued) – Base-case year statement, FY2031E–FY2035E (US$ millions unless noted)**
-
-| | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E |
-|---|---:|---:|---:|---:|---:|
-| Revenue | 1,582 | 1,760 | 1,946 | 2,140 | 2,337 |
-| EBITDA | 850 | 971 | 1,093 | 1,220 | 1,349 |
-| Stock-based compensation | 172 | 196 | 221 | 246 | 272 |
-| Interest | 167 | 206 | 235 | 264 | 295 |
-| Depreciation and amortization | 31.6 | 50.4 | 76.8 | 112 | 155 |
-| Pretax income | 479 | 519 | 561 | 598 | 627 |
-| Net operating loss | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Cash taxes | 101 | 109 | 118 | 125 | 132 |
-| Capital expenditure | 43.1 | 69.7 | 107 | 158 | 221 |
-| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Change in working capital | 35.7 | 27.7 | 29.2 | 30.2 | 30.9 |
-| Change in debt | 394 | 302 | 306 | 317 | 324 |
-| Free cash flow, owners' earnings | 331 | 363 | 383 | 396 | 399 |
-| Free cash flow to equity | 725 | 664 | 690 | 713 | 723 |
-| Free cash flow per share (derived) | 8.90 | 9.74 | 10.30 | 10.63 | 10.71 |
-| Buybacks | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Dividends (US$ per share) | 19.48 | 17.84 | 18.52 | 19.14 | 19.41 |
-| Free cash flow to the firm | 464 | 525 | 569 | 605 | 632 |
-| Firm, intrinsic value | 10,705 | 11,252 | 11,804 | 12,370 | 12,960 |
-| Debt, market value | 2,125 | 2,427 | 2,733 | 3,050 | 3,374 |
-| Enterprise value | 10,705 | 11,252 | 11,804 | 12,370 | 12,960 |
-| WACC | 10.0% | 10.0% | 9.9% | 9.9% | 9.8% |
-| Equity, intrinsic value (derived) | 8,580 | 8,825 | 9,071 | 9,321 | 9,586 |
-| Cash | 2,878 | 3,542 | 4,232 | 4,944 | 5,667 |
-| Cash on the balance sheet | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Intrinsic value per share | 230.46 | 237.05 | 243.66 | 250.36 | 257.50 |
-| Intrinsic value per share, dividend-discount model | 230.46 | 237.05 | 243.66 | 250.36 | 257.50 |
-| Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
-| Price | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 |
-| Implied multiple (derived) | 3.3x | 3.2x | 3.1x | 3.0x | 3.0x |
-
-*Source: valuation result [D30][C34]. Implied multiple, free cash flow per share, and equity intrinsic value (derived) [C36][C37]. May not sum due to rounding.*
-
-</div>
-
-<div class="fig" markdown="1">
-
-**Figure 14 (continued) – Base-case year statement, FY2036E–FY2040E (US$ millions unless noted)**
-
-| | FY2036E | FY2037E | FY2038E | FY2039E | FY2040E |
-|---|---:|---:|---:|---:|---:|
-| Revenue | 2,537 | 2,736 | 2,933 | 3,123 | 3,303 |
-| EBITDA | 1,480 | 1,611 | 1,740 | 1,864 | 1,983 |
-| Stock-based compensation | 299 | 325 | 351 | 376 | 400 |
-| Interest | 326 | 358 | 390 | 421 | 451 |
-| Depreciation and amortization | 206 | 260 | 314 | 362 | 399 |
-| Pretax income | 650 | 668 | 685 | 705 | 733 |
-| Net operating loss | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Cash taxes | 136 | 140 | 144 | 148 | 154 |
-| Capital expenditure | 295 | 375 | 455 | 527 | 581 |
-| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Change in working capital | 31.2 | 31.1 | 30.6 | 29.7 | 28.2 |
-| Change in debt | 328 | 327 | 322 | 312 | 297 |
-| Free cash flow, owners' earnings | 393 | 381 | 369 | 363 | 369 |
-| Free cash flow to equity | 720 | 708 | 691 | 675 | 666 |
-| Free cash flow per share (derived) | 10.55 | 10.24 | 9.92 | 9.75 | 9.92 |
-| Buybacks | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Dividends (US$ per share) | 19.35 | 19.02 | 18.56 | 18.12 | 17.88 |
-| Free cash flow to the firm | 650 | 664 | 677 | 695 | 725 |
-| Firm, intrinsic value | 13,584 | 14,250 | 14,965 | 15,728 | 16,532 |
-| Debt, market value | 3,701 | 4,028 | 4,350 | 4,661 | 4,958 |
-| Enterprise value | 13,584 | 14,250 | 14,965 | 15,728 | 16,532 |
-| WACC | 9.8% | 9.8% | 9.7% | 9.7% | 9.7% |
-| Equity, intrinsic value (derived) | 9,883 | 10,222 | 10,615 | 11,066 | 11,574 |
-| Cash | 6,387 | 7,095 | 7,786 | 8,461 | 9,126 |
-| Cash on the balance sheet | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Intrinsic value per share | 265.45 | 274.58 | 285.13 | 297.24 | 310.88 |
-| Intrinsic value per share, dividend-discount model | 265.45 | 274.58 | 285.13 | 297.24 | 310.88 |
-| Shares | 37.23 | 37.23 | 37.23 | 37.23 | 37.23 |
-| Price | 28.30 | 28.30 | 28.30 | 28.30 | 28.30 |
-| Implied multiple (derived) | 3.0x | 2.9x | 2.9x | 2.9x | n/a |
-
-*Source: valuation result [D30][C34]. Implied multiple, free cash flow per share, and equity intrinsic value (derived) [C36][C37]. The FY2040E implied multiple is n/a because there is no next year's EBITDA [C36]. May not sum due to rounding.*
+*Source: valuation result [D30][C34]. Implied multiple, free cash flow per share, and equity intrinsic value (derived) [C36][C37]. FY2025A is year 0. Revenue and EBITDA through FY2032E are the forecast [C18]. The FY2040E implied multiple is n/a because there is no next year's EBITDA [C36]. May not sum due to rounding.*
 
 </div>
 

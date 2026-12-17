@@ -92,7 +92,7 @@ Appendices:
 
 ## PDF layout: no table breaks across pages
 - Keep every table on one page together with its Figure caption, any sub-label and its Source line: wrap caption + table + Source in a block (e.g. `div.fig`) styled `break-inside: avoid; page-break-inside: avoid`, with `break-after: avoid` on the caption, `thead {display: table-header-group}` and `tr {break-inside: avoid}`.
-- For tables too long for one page, split them into logical blocks (e.g. year ranges), each with its own label, and use a smaller font (about 6pt) for tables over about 24 rows, rather than letting a table break mid-way.
+- For tables too long for one page, split them into logical blocks (e.g. year ranges), each with its own label, and use a smaller font (about 6pt) for tables over about 24 rows, rather than letting a table break mid-way. The base-case year statement is the exception. It is one table on its own letter-landscape page, with a page break before the figure and after it. The rest of the report stays portrait. Use about 6pt type and tighter cell padding than the portrait tables. Each company renderer copies that named page into its own stylesheet.
 - After Markdown conversion, wrap each prose run of one or more bracketed tags that sits outside a table cell and outside an italic Source line in a single `sup`. Drop the brackets and join the tags with commas: `[G2][E1]` becomes `<sup>G2, E1</sup>`. Leave the tag characters as real text so a search still hits them. Style `sup` so the line spacing does not jump (`font-size: 0.75em; line-height: 0; vertical-align: super`).
 - After rendering, check page by page that no table appears on two pages, and fix it before delivering.
 
