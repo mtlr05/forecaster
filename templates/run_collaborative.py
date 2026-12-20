@@ -41,7 +41,8 @@ def main(argv=None):
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    errors = check_request(request)
+    forecast = _sibling_forecast(request_path)
+    errors = check_request(request, forecast)
     if errors:
         _write_result(out, request, {"ok": False, "errors": errors})
         print("\n".join(errors), file=sys.stderr)
@@ -104,8 +105,17 @@ def main(argv=None):
     return 1 if failed else 0
 
 
+def _sibling_forecast(request_path):
+    """Load forecast.json beside the request, or in the ticker folder above collab/."""
+    for folder in (request_path.parent, request_path.parent.parent):
+        path = folder / "forecast.json"
+        if path.is_file():
+            return json.loads(path.read_text())
+    return None
+
+
 def _stamp_baseline(leaves, case):
-    """Year-0 figures the user stated need the baseline fiscal year."""
+    """Year-0 figures need the baseline fiscal year."""
     baseline = case.get("baseline") if isinstance(case.get("baseline"), dict) else {}
     date = baseline.get("date") if isinstance(baseline.get("date"), dict) else {}
     period = date.get("value")

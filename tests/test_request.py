@@ -48,9 +48,23 @@ def _forecast_for(request, scenario="base"):
         finagle["acquisition_disclosure"] = {
             "status": block["forecast.acquisition_disclosure.status"]["value"]
         }
-    payload = {"ticker": request["ticker"], "finagle": finagle}
+    baseline = "FY25A"
+    organic = {
+        "revenue": {baseline: {"value": block["baseline.revenue"]["value"], "tag": "A"}},
+        "ebitda": {baseline: {"value": block["baseline.ebitda"]["value"], "tag": "A"}},
+    }
+    payload = {
+        "ticker": request["ticker"],
+        "baseline_period": baseline,
+        "finagle": finagle,
+        "organic": organic,
+    }
     if scenario != "base":
-        payload = {"ticker": request["ticker"], "scenarios": {scenario: {"finagle": finagle}}}
+        payload = {
+            "ticker": request["ticker"],
+            "baseline_period": baseline,
+            "scenarios": {scenario: {"finagle": finagle, "organic": organic}},
+        }
     return payload
 
 
@@ -70,6 +84,13 @@ def test_prompt_item_needs_a_quote_and_a_date():
     errors = check_request(request)
     assert any("quote" in error for error in errors)
     assert any("date" in error for error in errors)
+
+
+def test_year_zero_revenue_and_ebitda_are_required():
+    request = _synthetic()
+    del request["forecaster"]["base"]["baseline.ebitda"]
+    errors = check_request(request)
+    assert any("baseline.ebitda" in error for error in errors)
 
 
 def test_year_zero_working_capital_belongs_in_prompt_inputs():
@@ -178,6 +199,13 @@ def test_forecaster_block_must_match_the_forecast_file():
     forecast["finagle"]["me"] = {"value": 0.99, "tag": "C", "citation": {"text": "changed"}}
     errors = check_request(request, forecast)
     assert any("differs from forecast.json" in error for error in errors)
+    forecast = _forecast_for(request)
+    forecast["organic"]["ebitda"]["FY25A"]["value"] = 99.0
+    errors = check_request(request, forecast)
+    assert any("baseline.ebitda" in error and "differs from forecast.json" in error for error in errors)
+    forecast = _forecast_for(request)
+    forecast["totals"] = forecast.pop("organic")
+    assert check_request(request, forecast) == []
 
 
 def test_empty_prompt_inputs_add_no_leaves():
@@ -191,6 +219,8 @@ def test_empty_prompt_inputs_add_no_leaves():
     assert "year" not in paths
     assert "forecast.sales_growth" in paths
     assert "forecast.margin_path.gsnext" in paths
+    assert "baseline.revenue" in paths
+    assert "baseline.ebitda" in paths
 
 
 def test_prompt_input_replaces_the_forecaster_leaf():

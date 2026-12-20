@@ -7,7 +7,7 @@ description: Build an evidence-based revenue and EBITDA forecast for a public co
 
 A way to build a revenue and EBITDA forecast, and the inputs a Finagle valuation reads. The same skill updates an existing case in `forecasts/<TICKER>/`, to take in a company update or a modelling refinement. On an update, start from that case's `forecast.md`, including its Status block, and follow the revision rules in section 4.
 
-Finagle is the valuation model beside this repo. Every forecast writes the inputs it reads: the growth and margin leaves in section 2f, and the cash and share schedule in section 2g. A collaborative run sends them. Finagle runs only when the user asks for a joint valuation.
+Finagle is the valuation model beside this repo. Every forecast writes the inputs it reads: the year-0 revenue and EBITDA the growth rates compound from, the growth and margin leaves in section 2f, and the cash and share schedule in section 2g. A collaborative run sends them. Finagle runs only when the user asks for a joint valuation.
 
 The explicit window is the longest of two years, the years management guidance covers, and the years Consensus estimates cover, unless the prompt states otherwise. On an update, keep the window already in the case unless the prompt changes it. Section 2f is that rule. Judgment is the work. The steps below are the default method, not a rulebook: a figure or an instruction in the prompt overrides them, and that override is tagged `[P]`.
 
@@ -254,7 +254,7 @@ On an update, keep the explicit window already in the case unless the prompt cha
 
 ## Collaborative run
 
-Only when the user asks for a joint valuation. Follow [collaborative-run.md](references/collaborative-run.md). Copy the user's `prompt_inputs` into the request unchanged. Copy `cash_share_adjustments` from the forecast. Add nothing the user did not state. The published value is the one in the result file. Write the valuation section of the report from that file. Apply a post-run factor only when the request has one, and show the raw and adjusted values side by side, tagged `[P]` with the user's date.
+Only when the user asks for a joint valuation. Follow [collaborative-run.md](references/collaborative-run.md). Copy year-0 revenue and EBITDA, and `cash_share_adjustments`, from the forecast. Copy the user's `prompt_inputs` into the request unchanged. Add nothing else the user did not state. The published value is the one in the result file. Write the valuation section of the report from that file. Apply a post-run factor only when the request has one, and show the raw and adjusted values side by side, tagged `[P]` with the user's date.
 
 ## Sources and credit
 

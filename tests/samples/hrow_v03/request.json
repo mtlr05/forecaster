@@ -11,6 +11,18 @@
  ],
  "forecaster": {
   "base": {
+   "baseline.revenue": {
+    "value": 272.303,
+    "tag": "A",
+    "cite_id": "A1",
+    "evidence": "FY2025A revenue"
+   },
+   "baseline.ebitda": {
+    "value": 61.923,
+    "tag": "A",
+    "cite_id": "A3",
+    "evidence": "FY2025A adjusted EBITDA"
+   },
    "forecast.sales_growth": {
     "value": [
      0.274558121,
@@ -71,6 +83,18 @@
    }
   },
   "bull": {
+   "baseline.revenue": {
+    "value": 272.303,
+    "tag": "A",
+    "cite_id": "A1",
+    "evidence": "FY2025A revenue"
+   },
+   "baseline.ebitda": {
+    "value": 61.923,
+    "tag": "A",
+    "cite_id": "A3",
+    "evidence": "FY2025A adjusted EBITDA"
+   },
    "forecast.sales_growth": {
     "value": [
      0.318376955,
@@ -131,6 +155,18 @@
    }
   },
   "bear": {
+   "baseline.revenue": {
+    "value": 272.303,
+    "tag": "A",
+    "cite_id": "A1",
+    "evidence": "FY2025A revenue"
+   },
+   "baseline.ebitda": {
+    "value": 61.923,
+    "tag": "A",
+    "cite_id": "A3",
+    "evidence": "FY2025A adjusted EBITDA"
+   },
    "forecast.sales_growth": {
     "value": [
      0.239376724,
