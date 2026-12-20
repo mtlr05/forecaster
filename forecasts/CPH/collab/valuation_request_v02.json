@@ -1,0 +1,229 @@
+{
+  "mode": "collaborative",
+  "ticker": "CPH.TO",
+  "version": "v02",
+  "parent_version": "v01",
+  "forecast_commit": "uncommitted (refreshed CPH forecast 19 December 2026 in output/CPH/2026-12-19; forecaster main bbab102; forecasts/CPH v01 last changed ce35e23)",
+  "scenarios": [
+    "base",
+    "bull",
+    "bear"
+  ],
+  "forecaster": {
+    "base": {
+      "forecast.sales_growth": {
+        "value": [
+          -0.01780711309923777,
+          0.055989262022869246
+        ],
+        "tag": "C",
+        "cite_id": "C12",
+        "evidence": "Revenue growth FY26E, FY27E off FY25A (base)."
+      },
+      "forecast.ebitda_growth": {
+        "value": [
+          0.021438801301518984,
+          0.03015796827212891
+        ],
+        "tag": "C",
+        "cite_id": "C12_2",
+        "evidence": "Adjusted EBITDA growth FY26E, FY27E off FY25A (base)."
+      },
+      "forecast.margin_path.me": {
+        "value": 0.564198,
+        "tag": "C",
+        "cite_id": "C13",
+        "evidence": "FY27E adjusted EBITDA / FY27E revenue (base)."
+      },
+      "forecast.margin_path.mc": {
+        "value": 0.687025,
+        "tag": "S",
+        "cite_id": "S8",
+        "evidence": "Average of me and FY27E gross margin (base)."
+      },
+      "forecast.margin_path.gsnext": {
+        "value": 0.01888,
+        "tag": "S",
+        "cite_id": "S9",
+        "evidence": "FY2028E line build / FY2027E revenue - 1 (base)."
+      },
+      "forecast.ebitda_basis": {
+        "value": "organic",
+        "tag": "S",
+        "cite_id": "S10",
+        "evidence": "Existing business only; no acquisition in the window."
+      },
+      "forecast.acquisition_disclosure.status": {
+        "value": "none",
+        "tag": "G",
+        "cite_id": "G6",
+        "evidence": "Acquisition opportunity ultimately did not materialize."
+      }
+    },
+    "bull": {
+      "forecast.sales_growth": {
+        "value": [
+          -0.0019585243227261406,
+          0.09431404220954653
+        ],
+        "tag": "C",
+        "cite_id": "C12_5",
+        "evidence": "Revenue growth FY26E, FY27E off FY25A (bull)."
+      },
+      "forecast.ebitda_growth": {
+        "value": [
+          0.04462039045729793,
+          0.0967239609592816
+        ],
+        "tag": "C",
+        "cite_id": "C12_6",
+        "evidence": "Adjusted EBITDA growth FY26E, FY27E off FY25A (bull)."
+      },
+      "forecast.margin_path.me": {
+        "value": 0.58336,
+        "tag": "C",
+        "cite_id": "C13_3",
+        "evidence": "FY27E adjusted EBITDA / FY27E revenue (bull)."
+      },
+      "forecast.margin_path.mc": {
+        "value": 0.696606,
+        "tag": "S",
+        "cite_id": "S8_3",
+        "evidence": "Average of me and FY27E gross margin (bull)."
+      },
+      "forecast.margin_path.gsnext": {
+        "value": 0.01888,
+        "tag": "S",
+        "cite_id": "S9",
+        "evidence": "FY2028E line build / FY2027E revenue - 1 (bull)."
+      },
+      "forecast.ebitda_basis": {
+        "value": "organic",
+        "tag": "S",
+        "cite_id": "S10",
+        "evidence": "Existing business only; no acquisition in the window."
+      },
+      "forecast.acquisition_disclosure.status": {
+        "value": "none",
+        "tag": "G",
+        "cite_id": "G6",
+        "evidence": "Acquisition opportunity ultimately did not materialize."
+      }
+    },
+    "bear": {
+      "forecast.sales_growth": {
+        "value": [
+          -0.039829598796204846,
+          0.02388132874100668
+        ],
+        "tag": "C",
+        "cite_id": "C12_3",
+        "evidence": "Revenue growth FY26E, FY27E off FY25A (bear)."
+      },
+      "forecast.ebitda_growth": {
+        "value": [
+          -0.01652942885303532,
+          -0.058671087392039856
+        ],
+        "tag": "C",
+        "cite_id": "C12_4",
+        "evidence": "Adjusted EBITDA growth FY26E, FY27E off FY25A (bear)."
+      },
+      "forecast.margin_path.me": {
+        "value": 0.523692,
+        "tag": "C",
+        "cite_id": "C13_2",
+        "evidence": "FY27E adjusted EBITDA / FY27E revenue (bear)."
+      },
+      "forecast.margin_path.mc": {
+        "value": 0.659568,
+        "tag": "S",
+        "cite_id": "S8_2",
+        "evidence": "Average of me and FY27E gross margin (bear)."
+      },
+      "forecast.margin_path.gsnext": {
+        "value": 0.01888,
+        "tag": "S",
+        "cite_id": "S9",
+        "evidence": "FY2028E line build / FY2027E revenue - 1 (bear)."
+      },
+      "forecast.ebitda_basis": {
+        "value": "organic",
+        "tag": "S",
+        "cite_id": "S10",
+        "evidence": "Existing business only; no acquisition in the window."
+      },
+      "forecast.acquisition_disclosure.status": {
+        "value": "none",
+        "tag": "G",
+        "cite_id": "G6",
+        "evidence": "Acquisition opportunity ultimately did not materialize."
+      }
+    }
+  },
+  "prompt_inputs": [
+    {
+      "path": "rates.lam",
+      "value": 1,
+      "applies_to": [
+        "base",
+        "bull",
+        "bear"
+      ],
+      "quote": "Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.",
+      "date": "2026-12-19",
+      "note": "Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25."
+    },
+    {
+      "path": "baseline.nol",
+      "value": 135.637,
+      "applies_to": [
+        "base",
+        "bull",
+        "bear"
+      ],
+      "quote": "Include baseline.nol = 135.637 only and leave baseline.da to Finagle.",
+      "date": "2026-12-19",
+      "note": "USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.'"
+    }
+  ],
+  "cash_share_adjustments": {
+    "base": [
+      {
+        "kind": "cash",
+        "name": "Piclidenoson (CF-101) development and regulatory milestones payable to Can-Fite",
+        "when": {
+          "value": "2027-12-31",
+          "tag": "S",
+          "citation": {
+            "id": "S13",
+            "text": "No payment date given; placed at FY2027 year-end.",
+            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+            "page": 18
+          }
+        },
+        "probability": {
+          "value": 0.5,
+          "tag": "S",
+          "citation": {
+            "id": "S12",
+            "text": "Contingent on clinical and regulatory milestones; probability assumed.",
+            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+            "page": 18
+          }
+        },
+        "amount": {
+          "value": -0.693193,
+          "tag": "G",
+          "citation": {
+            "id": "A27",
+            "text": "CDN$1.0 million converted at C1 = -0.693 USD.",
+            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+            "page": 18
+          }
+        }
+      }
+    ]
+  },
+  "post_finagle": null
+}

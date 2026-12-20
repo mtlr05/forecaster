@@ -1,0 +1,4440 @@
+{
+ "ticker": "CPH.TO",
+ "mode": "collaborative",
+ "version": "v02",
+ "parent_version": "v01",
+ "currency": "USD",
+ "finagle_commit": "a3e0c7413712df0d6df2e18d560a794e2e391dbc",
+ "ff_log": {
+  "git_fetch": {
+   "returncode": 0,
+   "stdout": "",
+   "stderr": ""
+  },
+  "git_merge_ff_only": {
+   "returncode": 0,
+   "stdout": "Already up to date.",
+   "stderr": ""
+  }
+ },
+ "git_log_last5": "a3e0c7413712df0d6df2e18d560a794e2e391dbc 2026-12-11 11:33:59 -0500 method=2 update to log-growth bridge\ncae8b40438b135e316d78dc6d31a6672dc3ca7eb 2026-12-08 16:57:39 -0500 pkl update\n49e57ed09c214fb8868794d113a21c8f742ce4b0 2026-12-08 16:54:59 -0500 update pkl\n9a322ba19a8f0138522cfb6a402e964a15e6a9b2 2026-12-08 16:51:26 -0500 new tests\n0a79ddfc5694a49a45cbc5b96d802276ae402f9f 2026-12-08 15:19:20 -0500 Update README.md",
+ "git_status_short": "D .ipynb_checkpoints/Valuation_template-checkpoint.ipynb\n D finagle.egg-info/PKG-INFO\n D finagle.egg-info/SOURCES.txt\n D finagle.egg-info/dependency_links.txt\n D finagle.egg-info/requires.txt\n D finagle.egg-info/top_level.txt\n D \"tests/.ipynb_checkpoints/Valuation notebook-checkpoint.ipynb\"\n?? HLS.TO.log\n?? HROW.log\n?? VHI.TO.log",
+ "run_at": "2026-12-19T11:21:43-05:00",
+ "sec_user_agent": "David May davidmay44@hotmail.com",
+ "hash_check": {
+  "request": {
+   "path": "/workspace/forecaster-work/output/CPH/2026-12-19/collab/valuation_request_v02.json",
+   "sha256": "4fac6ff2988770c6cdde7f0e97eb282a6f9c924b20a13a3b5c0d03ac8a4f642e",
+   "expected": "4fac6ff2988770c6cdde7f0e97eb282a6f9c924b20a13a3b5c0d03ac8a4f642e",
+   "match": true
+  },
+  "forecast": {
+   "path": "/workspace/forecaster-work/output/CPH/2026-12-19/forecast.json",
+   "sha256": "f48ccb245f28b9603340aade9b77c5f8652260c194a6a7e1a15c6cff576d2652",
+   "expected": "f48ccb245f28b9603340aade9b77c5f8652260c194a6a7e1a15c6cff576d2652",
+   "match": true
+  }
+ },
+ "relayed_provenance": [
+  {
+   "quote": "Use lam=1.",
+   "date": "2026-12-19",
+   "relayed_by": "Forecaster"
+  },
+  {
+   "quote": "Include baseline.nol = 135.637 only and leave baseline.da to Finagle.",
+   "date": "2026-12-19",
+   "relayed_by": "Forecaster"
+  },
+  {
+   "quote": "Run v02 now on this forecast using 1.4426 spot FX.",
+   "date": "2026-12-19",
+   "relayed_by": "Forecaster"
+  }
+ ],
+ "fetched_by_build_baseline": {
+  "price": {
+   "value": 9.852319100499153,
+   "source": "yahoo",
+   "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+   "as_of": "2026-12-19",
+   "currency": "USD",
+   "note": "Converted from the CAD listing price to the reporting currency."
+  },
+  "price_trading_cad": 14.21,
+  "finagle_cadusd": 0.693337,
+  "finagle_fx_cad_per_usd": 1.442300064759273,
+  "request_fx_cad_per_usd": 1.4426,
+  "shares": {
+   "value": 25.231012,
+   "source": "yahoo",
+   "evidence": "info.sharesOutstanding",
+   "as_of": "2026-12-19"
+  },
+  "risk_free": {
+   "value": 0.049710000000000004,
+   "source": "yahoo",
+   "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+   "as_of": "2026-12-19"
+  },
+  "inflation": {
+   "value": 0.02,
+   "source": "assumption",
+   "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target."
+  },
+  "build_baseline_warnings": [
+   "The fred inflation series T10YIE could not be loaded: TimeoutError: The read operation timed out"
+  ],
+  "fred_status": "FRED T10YIE timed out in build_baseline; inflation fell back to 0.02",
+  "baseline": {
+   "date": {
+    "value": "2025-12-31",
+    "source": "yahoo",
+    "evidence": "annual statement column",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year"
+   },
+   "revenue": {
+    "value": 50.451,
+    "source": "yahoo",
+    "evidence": "Operating Revenue",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD"
+   },
+   "ebitda": {
+    "value": 25.835,
+    "source": "yahoo",
+    "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD",
+    "note": "Operating income plus depreciation and amortization plus stock-based compensation. Yahoo's own EBITDA row does not add back SBC."
+   },
+   "capex": {
+    "value": 0.201,
+    "source": "yahoo",
+    "evidence": "Capital Expenditure",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD",
+    "note": "Positive cash outflow."
+   },
+   "da": {
+    "value": 7.232,
+    "source": "yahoo",
+    "evidence": "Depreciation And Amortization",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD"
+   },
+   "tax": {
+    "value": -10.166,
+    "source": "yahoo",
+    "evidence": "Tax Provision",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD"
+   },
+   "interest": {
+    "value": 1.165,
+    "source": "yahoo",
+    "evidence": "Net Interest Income",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD",
+    "note": "Interest Expense was blank. Net interest income, with the sign flipped so an expense is positive."
+   },
+   "sbc": {
+    "value": 1.738,
+    "source": "yahoo",
+    "evidence": "Stock Based Compensation",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD"
+   },
+   "debt": {
+    "value": 5.505,
+    "source": "yahoo",
+    "evidence": "Total Debt",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD",
+    "note": "Yahoo Total Debt can include lease liabilities."
+   },
+   "cash": {
+    "value": 7.493,
+    "source": "yahoo",
+    "evidence": "Cash Cash Equivalents And Short Term Investments",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD"
+   },
+   "gross_margin": {
+    "value": 0.8012130582149015,
+    "source": "yahoo",
+    "evidence": "Gross Profit / Operating Revenue",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "note": "Gross profit divided by revenue."
+   },
+   "wc": {
+    "value": -4.488,
+    "source": "yahoo",
+    "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD",
+    "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+   },
+   "dwc": {
+    "value": -5.261,
+    "source": "yahoo",
+    "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+    "period_end": "2025-12-31",
+    "basis": "fiscal_year",
+    "currency": "USD",
+    "note": "Year-0 working capital minus the prior annual column at 2024-12-31."
+   },
+   "ebitda_definition": {
+    "value": "before_sbc",
+    "source": "yahoo",
+    "evidence": "rebuilt as Operating Income + D&A + Stock Based Compensation"
+   },
+   "nol": {
+    "value": 0,
+    "source": "assumption",
+    "evidence": "No net operating loss was stated."
+   },
+   "noa": {
+    "value": 0,
+    "source": "assumption",
+    "evidence": "No non-operating assets were stated."
+   }
+  }
+ },
+ "fred_fetched_outside_finagle": {
+  "ok": false,
+  "observed": null,
+  "percent": null
+ },
+ "fx_note": "Values are in USD (reporting currency). CAD = USD x 1.4426 (request/forecast spot FX, Bank of Canada 18 Dec 2026). Finagle converted the CAD price with its own Yahoo CADUSD=X rate; the CAD price implied at Finagle FX is also shown.",
+ "csa_rule": "Missing scenario uses the base list (collaborative-run.md), so the base Piclidenoson item is applied to bull and bear as well as base.",
+ "v01_comparison": "No CPH v01 result or request exists in the collab folder (only valuation_request_v02.json was present).",
+ "scenarios": {
+  "base": {
+   "prompt_inputs_applied": [
+    "rates.lam",
+    "baseline.nol"
+   ],
+   "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing": []
+   },
+   "cash_share_schedule": {
+    "source_list": "base",
+    "price_date": "2026-12-19",
+    "opening_cash": 7.493,
+    "opening_shares": 25.231012,
+    "items": [
+     {
+      "name": "Piclidenoson (CF-101) development and regulatory milestones payable to Can-Fite",
+      "kind": "cash",
+      "date": "2027-12-31",
+      "t_years": 1.0321697467488022,
+      "probability": 0.5,
+      "discount_rate_re": 0.10471,
+      "discount_factor": 0.9023196772140125,
+      "amount": -0.693193,
+      "present_value": -0.3127408420035065
+     }
+    ],
+    "sum_pv_cash": -0.3127408420035065,
+    "sum_new_shares": 0.0,
+    "adjusted_cash": 7.180259157996494,
+    "adjusted_shares": 25.231012,
+    "rule": "t = (item date - price date).days / 365.25 (0 if past); PV = amount x probability / (1+re)^t; added to year-0 cash only."
+   },
+   "update_case_warnings": null,
+   "ok": true,
+   "ticker": "CPH.TO",
+   "path": "ebitda",
+   "value_per_share": 9.281045455555885,
+   "value_per_share_DDM": 9.281045455555885,
+   "vpsbb": 0,
+   "equity": 226.9899101036795,
+   "firm": 232.49491010367967,
+   "fcfet": 14.723503272046408,
+   "terminal_wacc": 0.10652572196950927,
+   "article_price_target": null,
+   "years": [
+    {
+     "year": 0,
+     "date": "2025-12-31",
+     "revenue": 50.451,
+     "ebitda": 25.835,
+     "capex": 0.201,
+     "MnA": 0,
+     "dDebt": 0.0,
+     "fcf": 38.15800000000001,
+     "fcfe": 38.15800000000001,
+     "fcff": 39.07835000000001,
+     "debt": 5.505,
+     "cash": 7.180259157996494,
+     "cashBS": 7.180259157996494,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 1.5123452043857777,
+     "equity": 226.9899101036795,
+     "firm": 232.49491010367967
+    },
+    {
+     "year": 1,
+     "date": "2026-12-31",
+     "revenue": 49.55261333703036,
+     "ebitda": 26.388871431624743,
+     "capex": 0.42453607684598393,
+     "MnA": 0,
+     "dDebt": 0.11802060116486235,
+     "fcf": 22.94415639452734,
+     "fcfe": 23.0621769956922,
+     "fcff": 23.86450639452734,
+     "debt": 5.623020601164862,
+     "cash": 30.242436153688693,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.9140409031430131,
+     "equity": 227.69584659494362,
+     "firm": 233.31886719610864
+    },
+    {
+     "year": 2,
+     "date": "2027-12-31",
+     "revenue": 52.32702758907528,
+     "ebitda": 27.184706178996972,
+     "capex": 0.8361192571977736,
+     "MnA": 0,
+     "dDebt": 0.16957887688345696,
+     "fcf": 23.57661706766444,
+     "fcfe": 23.746195944547896,
+     "fcff": 24.516698268442294,
+     "debt": 5.792599478048319,
+     "cash": 53.98863209823659,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.9411511494088266,
+     "equity": 227.79168274735227,
+     "firm": 233.58428222540076
+    },
+    {
+     "year": 3,
+     "date": "2028-12-30",
+     "revenue": 53.31496186995702,
+     "ebitda": 27.863441728319753,
+     "capex": 1.5355251315792111,
+     "MnA": 0,
+     "dDebt": 0.14462702531534433,
+     "fcf": 23.31547787266289,
+     "fcfe": 23.460104897978233,
+     "fcff": 24.283910012467025,
+     "debt": 5.9372265033636635,
+     "cash": 77.44873699621482,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.929812284104111,
+     "equity": 228.1836449498493,
+     "firm": 234.12087145321314
+    },
+    {
+     "year": 4,
+     "date": "2029-12-30",
+     "revenue": 54.52701088436815,
+     "ebitda": 28.696149702445567,
+     "capex": 2.629545624712535,
+     "MnA": 0,
+     "dDebt": 0.17743593565173565,
+     "fcf": 22.98747642438908,
+     "fcfe": 23.164912360040816,
+     "fcff": 23.98008794343917,
+     "debt": 6.114662439015399,
+     "cash": 100.61364935625564,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.9181126924294918,
+     "equity": 228.91184205250724,
+     "firm": 235.02650449152276
+    },
+    {
+     "year": 5,
+     "date": "2030-12-30",
+     "revenue": 55.97674778625628,
+     "ebitda": 29.692155197465265,
+     "capex": 4.198939056022805,
+     "MnA": 0,
+     "dDebt": 0.21223186568931496,
+     "fcf": 22.330678255291406,
+     "fcfe": 22.54291012098072,
+     "fcff": 23.352954290849596,
+     "debt": 6.326894304704714,
+     "cash": 123.15655947723636,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8934604018650033,
+     "equity": 230.33829091284457,
+     "firm": 236.66518521754938
+    },
+    {
+     "year": 6,
+     "date": "2031-12-30",
+     "revenue": 57.680749959804665,
+     "ebitda": 30.862847290747336,
+     "capex": 6.252209340876328,
+     "MnA": 0,
+     "dDebt": 0.2494546148061847,
+     "fcf": 21.347049093564223,
+     "fcfe": 21.59650370837041,
+     "fcff": 22.404806981545146,
+     "debt": 6.576348919510899,
+     "cash": 144.75306318560678,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8559507525251231,
+     "equity": 232.86050964595813,
+     "firm": 239.43685856546912
+    },
+    {
+     "year": 7,
+     "date": "2032-12-29",
+     "revenue": 59.65891127967616,
+     "ebitda": 32.22189357153206,
+     "capex": 8.680855549765699,
+     "MnA": 0,
+     "dDebt": 0.2895896952088215,
+     "fcf": 20.15761944666758,
+     "fcfe": 20.447209141876403,
+     "fcff": 21.257082249223778,
+     "debt": 6.86593861471972,
+     "cash": 165.2002723274832,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8103998817755071,
+     "equity": 236.79612446911003,
+     "firm": 243.66206308382982
+    },
+    {
+     "year": 8,
+     "date": "2033-12-29",
+     "revenue": 61.934824171356695,
+     "ebitda": 33.78550262593889,
+     "capex": 11.238972981820186,
+     "MnA": 0,
+     "dDebt": 0.3331785502035842,
+     "fcf": 17.524599631171355,
+     "fcfe": 17.85777818137494,
+     "fcff": 18.672477306749432,
+     "debt": 7.199117164923305,
+     "cash": 183.05805050885812,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.7077709836361277,
+     "equity": 243.73326848089565,
+     "firm": 250.932385645819
+    },
+    {
+     "year": 9,
+     "date": "2034-12-29",
+     "revenue": 64.5362416236141,
+     "ebitda": 35.57274145107604,
+     "capex": 13.56831144488537,
+     "MnA": 0,
+     "dDebt": 0.3808302586560881,
+     "fcf": 13.794072493706322,
+     "fcfe": 14.17490275236241,
+     "fcff": 14.99765241790926,
+     "debt": 7.579947423579393,
+     "cash": 197.23295326122053,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.5618047644051063,
+     "equity": 255.07967627116784,
+     "firm": 262.65962369474727
+    },
+    {
+     "year": 10,
+     "date": "2035-12-29",
+     "revenue": 67.49563165356695,
+     "ebitda": 37.6059163864044,
+     "capex": 15.274255792103144,
+     "MnA": 0,
+     "dDebt": 0.4332350694400091,
+     "fcf": 13.65577461232897,
+     "fcfe": 14.08900968176898,
+     "fcff": 14.923023406387335,
+     "debt": 8.013182493019402,
+     "cash": 211.3219629429895,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.5584004986311679,
+     "equity": 267.7000594917529,
+     "firm": 275.71324198477225
+    }
+   ],
+   "acquisitions_summary": [],
+   "ebitda_reconciliation": [],
+   "log": [],
+   "sanity_flags": [],
+   "steps": [
+    {
+     "method": "forecast_ebitda",
+     "args": {
+      "ebitda_ttm": 25.835,
+      "gf": [
+       0.021438801301518984,
+       0.03015796827212891
+      ],
+      "me": 0.5195155817463734,
+      "mc": 0.687025,
+      "gsnext": 0.01888
+     }
+    },
+    {
+     "method": "forecast_dwc",
+     "args": {
+      "dwc_f": [
+       -5.261
+      ],
+      "wc0": -4.488
+     }
+    },
+    {
+     "method": "forecast_sbc",
+     "args": {
+      "sbc_f": [
+       1.738
+      ]
+     }
+    },
+    {
+     "method": "forecast_capex",
+     "args": {
+      "capex_f": [
+       0.201
+      ],
+      "method": null,
+      "lam": 1,
+      "inflation": 0.02
+     }
+    },
+    {
+     "method": "load_financials",
+     "args": {}
+    },
+    {
+     "method": "fcf_from_ebitda",
+     "args": {}
+    },
+    {
+     "method": "fcf_to_debt",
+     "args": {
+      "leverage": 0.21308302690149022,
+      "year_d": 1
+     }
+    },
+    {
+     "method": "value",
+     "args": {}
+    }
+   ],
+   "provenance": [
+    {
+     "path": "market.shares",
+     "value": 25.231012,
+     "source": "yahoo",
+     "evidence": "info.sharesOutstanding",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "market.price",
+     "value": 9.852319100499153,
+     "source": "yahoo",
+     "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+     "period_end": null,
+     "basis": null,
+     "currency": "USD",
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "rates.risk_free",
+     "value": 0.049710000000000004,
+     "source": "yahoo",
+     "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "rates.re",
+     "value": 0.10471,
+     "source": "assumption",
+     "evidence": "0.055 plus the 10-year yield.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    {
+     "path": "rates.gt",
+     "value": 0.049710000000000004,
+     "source": "assumption",
+     "evidence": "Terminal growth equals the 10-year yield.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    {
+     "path": "rates.roict",
+     "value": 0.15,
+     "source": "assumption",
+     "evidence": "Terminal ROIC of 15 percent.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.inflation",
+     "value": 0.02,
+     "source": "assumption",
+     "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.lam",
+     "value": 1,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.t",
+     "value": 0.21,
+     "source": "assumption",
+     "evidence": "US federal statutory tax rate. No marginal rate was stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.rd",
+     "value": 0.21162579473206178,
+     "source": "assumption",
+     "evidence": "Year-0 interest divided by year-0 debt.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.interest",
+      "baseline.debt"
+     ]
+    },
+    {
+     "path": "baseline.date",
+     "value": "2025-12-31",
+     "source": "yahoo",
+     "evidence": "annual statement column",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.revenue",
+     "value": 50.451,
+     "source": "yahoo",
+     "evidence": "Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.ebitda",
+     "value": 25.835,
+     "source": "yahoo",
+     "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.capex",
+     "value": 0.201,
+     "source": "yahoo",
+     "evidence": "Capital Expenditure",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.da",
+     "value": 7.232,
+     "source": "yahoo",
+     "evidence": "Depreciation And Amortization",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.tax",
+     "value": -10.166,
+     "source": "yahoo",
+     "evidence": "Tax Provision",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.interest",
+     "value": 1.165,
+     "source": "yahoo",
+     "evidence": "Net Interest Income",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.sbc",
+     "value": 1.738,
+     "source": "yahoo",
+     "evidence": "Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.debt",
+     "value": 5.505,
+     "source": "yahoo",
+     "evidence": "Total Debt",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.cash",
+     "value": 7.180259157996494,
+     "source": "yahoo",
+     "evidence": "Cash Cash Equivalents And Short Term Investments",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.gross_margin",
+     "value": 0.8012130582149015,
+     "source": "yahoo",
+     "evidence": "Gross Profit / Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.wc",
+     "value": -4.488,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.dwc",
+     "value": -5.261,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.ebitda_definition",
+     "value": "before_sbc",
+     "source": "yahoo",
+     "evidence": "rebuilt as Operating Income + D&A + Stock Based Compensation",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.nol",
+     "value": 135.637,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.noa",
+     "value": 0,
+     "source": "assumption",
+     "evidence": "No non-operating assets were stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.me",
+     "value": 0.564198,
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C13 FY27E adjusted EBITDA / FY27E revenue (base).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.mc",
+     "value": 0.687025,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S8 Average of me and FY27E gross margin (base).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.gsnext",
+     "value": 0.01888,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (base).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.dwc.mode",
+     "value": "revenue",
+     "source": "assumption",
+     "evidence": "Working capital held at its year-0 share of revenue.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.wc"
+     ]
+    },
+    {
+     "path": "forecast.sales_growth",
+     "value": [
+      -0.01780711309923777,
+      0.055989262022869246
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12 Revenue growth FY26E, FY27E off FY25A (base).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.ebitda_growth",
+     "value": [
+      0.021438801301518984,
+      0.03015796827212891
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_2 Adjusted EBITDA growth FY26E, FY27E off FY25A (base).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.ebitda_basis",
+     "value": "organic",
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S10 Existing business only; no acquisition in the window.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.acquisition_disclosure.status",
+     "value": "none",
+     "source": "assumption",
+     "evidence": "Forecaster [G] cite: G6 Acquisition opportunity ultimately did not materialize.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "debt.mode",
+     "value": "target",
+     "source": "assumption",
+     "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    {
+     "path": "debt.leverage",
+     "value": 0.21308302690149022,
+     "source": "assumption",
+     "evidence": "Year-0 debt divided by year-0 EBITDA.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    {
+     "path": "debt.start_year",
+     "value": 1,
+     "source": "assumption",
+     "evidence": "The target applies from the first forecast year.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "distribution.mode",
+     "value": "none",
+     "source": "assumption",
+     "evidence": "No distribution was stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    }
+   ],
+   "defaults_filled": [
+    "baseline.noa",
+    "debt.leverage",
+    "debt.mode",
+    "debt.start_year",
+    "distribution.mode",
+    "forecast.dwc.mode",
+    "rates.gt",
+    "rates.inflation",
+    "rates.rd",
+    "rates.re",
+    "rates.roict",
+    "rates.t"
+   ],
+   "notebook_forecast_capex_lines": [
+    "co.forecast_capex(capex_f=[0.201], method=None, lam=1, inflation=0.02, financials=financials)"
+   ],
+   "settings_used": {
+    "year": 10,
+    "baseline.da": {
+     "value": 7.232,
+     "source": "yahoo",
+     "evidence": "Depreciation And Amortization",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.nol": {
+     "value": 135.637,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.cash": {
+     "value": 7.180259157996494,
+     "source": "yahoo",
+     "evidence": "Cash Cash Equivalents And Short Term Investments",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Year-0 cash after cash_share_adjustments PV (opening 7.493000 -0.312741)."
+    },
+    "baseline.capex": {
+     "value": 0.201,
+     "source": "yahoo",
+     "evidence": "Capital Expenditure",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Positive cash outflow."
+    },
+    "baseline.revenue": {
+     "value": 50.451,
+     "source": "yahoo",
+     "evidence": "Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.ebitda": {
+     "value": 25.835,
+     "source": "yahoo",
+     "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Operating income plus depreciation and amortization plus stock-based compensation. Yahoo's own EBITDA row does not add back SBC."
+    },
+    "baseline.wc": {
+     "value": -4.488,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+    },
+    "baseline.dwc": {
+     "value": -5.261,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Year-0 working capital minus the prior annual column at 2024-12-31."
+    },
+    "rates.lam": {
+     "value": 1,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+    },
+    "rates.inflation": {
+     "value": 0.02,
+     "source": "assumption",
+     "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target."
+    },
+    "rates.risk_free": {
+     "value": 0.049710000000000004,
+     "source": "yahoo",
+     "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+     "as_of": "2026-12-19"
+    },
+    "rates.re": {
+     "value": 0.10471,
+     "source": "assumption",
+     "evidence": "0.055 plus the 10-year yield.",
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    "rates.gt": {
+     "value": 0.049710000000000004,
+     "source": "assumption",
+     "evidence": "Terminal growth equals the 10-year yield.",
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    "rates.roict": {
+     "value": 0.15,
+     "source": "assumption",
+     "evidence": "Terminal ROIC of 15 percent."
+    },
+    "rates.t": {
+     "value": 0.21,
+     "source": "assumption",
+     "evidence": "US federal statutory tax rate. No marginal rate was stated."
+    },
+    "rates.rd": {
+     "value": 0.21162579473206178,
+     "source": "assumption",
+     "evidence": "Year-0 interest divided by year-0 debt.",
+     "derived_from": [
+      "baseline.interest",
+      "baseline.debt"
+     ]
+    },
+    "forecast.dwc.mode": {
+     "value": "revenue",
+     "source": "assumption",
+     "evidence": "Working capital held at its year-0 share of revenue.",
+     "derived_from": [
+      "baseline.wc"
+     ]
+    },
+    "forecast.sales_growth": {
+     "value": [
+      -0.01780711309923777,
+      0.055989262022869246
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12 Revenue growth FY26E, FY27E off FY25A (base)."
+    },
+    "forecast.ebitda_growth": {
+     "value": [
+      0.021438801301518984,
+      0.03015796827212891
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_2 Adjusted EBITDA growth FY26E, FY27E off FY25A (base)."
+    },
+    "forecast.margin_path.me": {
+     "value": 0.564198,
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C13 FY27E adjusted EBITDA / FY27E revenue (base)."
+    },
+    "forecast.margin_path.mc": {
+     "value": 0.687025,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S8 Average of me and FY27E gross margin (base)."
+    },
+    "forecast.margin_path.gsnext": {
+     "value": 0.01888,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (base)."
+    },
+    "debt.mode": {
+     "value": "target",
+     "source": "assumption",
+     "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    "debt.leverage": {
+     "value": 0.21308302690149022,
+     "source": "assumption",
+     "evidence": "Year-0 debt divided by year-0 EBITDA.",
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    "distribution.mode": {
+     "value": "none",
+     "source": "assumption",
+     "evidence": "No distribution was stated."
+    },
+    "market.shares": {
+     "value": 25.231012,
+     "source": "yahoo",
+     "evidence": "info.sharesOutstanding",
+     "as_of": "2026-12-19"
+    },
+    "market.price": {
+     "value": 9.852319100499153,
+     "source": "yahoo",
+     "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+     "as_of": "2026-12-19",
+     "currency": "USD",
+     "note": "Converted from the CAD listing price to the reporting currency."
+    }
+   },
+   "replay": {
+    "revenue": [
+     50.451,
+     49.55261333703036,
+     52.32702758907528,
+     53.31496186995702,
+     54.52701088436815,
+     55.97674778625628,
+     57.680749959804665,
+     59.65891127967616,
+     61.934824171356695,
+     64.5362416236141,
+     67.49563165356695
+    ],
+    "ebitda": [
+     25.835,
+     26.388871431624743,
+     27.184706178996972,
+     27.863441728319753,
+     28.696149702445567,
+     29.692155197465265,
+     30.862847290747336,
+     32.22189357153206,
+     33.78550262593889,
+     35.57274145107604,
+     37.6059163864044
+    ],
+    "da": [
+     7.232,
+     7.449672350083584,
+     7.688382557388267,
+     7.949720419181413,
+     8.23545851795943,
+     8.547572055931944,
+     8.888261330866785,
+     9.259977207733579,
+     9.665449994055745,
+     10.107722188668696,
+     10.590185645082512
+    ],
+    "capex": [
+     0.201,
+     0.42453607684598393,
+     0.8361192571977736,
+     1.5355251315792111,
+     2.629545624712535,
+     4.198939056022805,
+     6.252209340876328,
+     8.680855549765699,
+     11.238972981820186,
+     13.56831144488537,
+     15.274255792103144
+    ],
+    "dwc": [
+     -5.261,
+     0.07991832358937911,
+     -0.24680523999876297,
+     -0.08788426498180921,
+     -0.10782097434495203,
+     -0.1289651189406336,
+     -0.15158394788775545,
+     -0.1759724882278505,
+     -0.20245975417458956,
+     -0.231415859462275,
+     -0.2632602417083583
+    ],
+    "sbc": [
+     1.738,
+     1.7752606366620398,
+     1.8287988906172532,
+     1.8744595209529602,
+     1.9304783504103114,
+     1.997482706916765,
+     2.076238768775648,
+     2.167665996799795,
+     2.2728547924862315,
+     2.3930878514406873,
+     2.5298657898034005
+    ],
+    "interest": [
+     1.165,
+     1.165,
+     1.1899762035162698,
+     1.2258634681065017,
+     1.2564702772785956,
+     1.2940202981749211,
+     1.3389340354188906,
+     1.3917250665268297,
+     1.4530097159216122,
+     1.5235188913961217,
+     1.6041123975422331
+    ],
+    "income_pretax": [
+     15.700000000000003,
+     15.99893844487912,
+     16.477548527475182,
+     16.813398320078875,
+     17.27374255679723,
+     17.853080136441633,
+     18.559413155686013,
+     19.40252530047185,
+     20.3941881234753,
+     21.548412519570533,
+     22.881752553976252
+    ],
+    "tax": [
+     -10.166,
+     3.359777073424615,
+     3.4602851907697882,
+     3.5308136472165637,
+     3.6274859369274184,
+     3.749146828652743,
+     3.8974767626940627,
+     4.074530313099089,
+     4.282779505929813,
+     4.525166629109813,
+     4.805168036335013
+    ],
+    "tax_cash": [
+     -10.166,
+     8.881784197001252e-16,
+     8.881784197001252e-16,
+     0.0,
+     0.0,
+     0.0,
+     -4.440892098500626e-16,
+     8.881784197001252e-16,
+     1.4985252587140923,
+     4.525166629109813,
+     4.805168036335013
+    ],
+    "nol": [
+     135.637,
+     119.63806155512088,
+     103.1605130276457,
+     86.34711470756683,
+     69.0733721507696,
+     51.22029201432797,
+     32.66087885864195,
+     13.2583535581701,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fcf": [
+     38.15800000000001,
+     22.94415639452734,
+     23.57661706766444,
+     23.31547787266289,
+     22.98747642438908,
+     22.330678255291406,
+     21.347049093564223,
+     20.15761944666758,
+     17.524599631171355,
+     13.794072493706322,
+     13.65577461232897
+    ],
+    "fcfe": [
+     38.15800000000001,
+     23.0621769956922,
+     23.746195944547896,
+     23.460104897978233,
+     23.164912360040816,
+     22.54291012098072,
+     21.59650370837041,
+     20.447209141876403,
+     17.85777818137494,
+     14.17490275236241,
+     14.08900968176898
+    ],
+    "fcff": [
+     39.07835000000001,
+     23.86450639452734,
+     24.516698268442294,
+     24.283910012467025,
+     23.98008794343917,
+     23.352954290849596,
+     22.404806981545146,
+     21.257082249223778,
+     18.672477306749432,
+     14.99765241790926,
+     14.923023406387335
+    ],
+    "debt": [
+     5.505,
+     5.623020601164862,
+     5.792599478048319,
+     5.9372265033636635,
+     6.114662439015399,
+     6.326894304704714,
+     6.576348919510899,
+     6.86593861471972,
+     7.199117164923305,
+     7.579947423579393,
+     8.013182493019402
+    ],
+    "cash": [
+     7.180259157996494,
+     30.242436153688693,
+     53.98863209823659,
+     77.44873699621482,
+     100.61364935625564,
+     123.15655947723636,
+     144.75306318560678,
+     165.2002723274832,
+     183.05805050885812,
+     197.23295326122053,
+     211.3219629429895
+    ],
+    "cashBS": [
+     7.180259157996494,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shares": [
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012
+    ],
+    "equity": [
+     226.9899101036795,
+     227.69584659494362,
+     227.79168274735227,
+     228.1836449498493,
+     228.91184205250724,
+     230.33829091284457,
+     232.86050964595813,
+     236.79612446911003,
+     243.73326848089565,
+     255.07967627116784,
+     267.7000594917529
+    ],
+    "DDM": [
+     8.996464751539872,
+     9.0244436725306,
+     9.028242020072453,
+     9.04377695789013,
+     9.072638150721312,
+     9.129173689618339,
+     9.229138714133153,
+     9.385121947114529,
+     9.660067082560765,
+     10.109767942370597,
+     10.609961244985056
+    ],
+    "dividend": [
+     1.5123452043857777,
+     0.9140409031430131,
+     0.9411511494088266,
+     0.929812284104111,
+     0.9181126924294918,
+     0.8934604018650033,
+     0.8559507525251231,
+     0.8103998817755071,
+     0.7077709836361277,
+     0.5618047644051063,
+     0.5584004986311679
+    ],
+    "value_per_share": [
+     9.281045455555885,
+     9.0244436725306,
+     9.028242020072451,
+     9.043776957890127,
+     9.072638150721312,
+     9.129173689618339,
+     9.229138714133152,
+     9.385121947114529,
+     9.660067082560765,
+     10.109767942370597,
+     10.609961244985056
+    ],
+    "noa": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_dates": [
+     "2025-12-31",
+     "2026-12-31",
+     "2027-12-31",
+     "2028-12-30",
+     "2029-12-30",
+     "2030-12-30",
+     "2031-12-30",
+     "2032-12-29",
+     "2033-12-29",
+     "2034-12-29",
+     "2035-12-29"
+    ],
+    "_gt": 0.049710000000000004,
+    "_re": 0.10471,
+    "_reinvest": [
+     1.0,
+     0.02
+    ],
+    "_da_bridge": "growth"
+   },
+   "value_per_share_CAD_at_request_fx_1.4426": 13.38883617418492,
+   "value_per_share_DDM_CAD_at_request_fx_1.4426": 13.38883617418492,
+   "controls_in_memory_not_saved": {
+    "without_csa": {
+     "value_per_share": 9.293440552589786,
+     "value_per_share_DDM": 9.293440552589786,
+     "cash0": 7.493
+    },
+    "inflation_0.0214": {
+     "value_per_share": 9.392100968768414,
+     "value_per_share_DDM": 9.392100968768414,
+     "terminal_capex": 14.894005846730527,
+     "terminal_da": 10.326544812570697,
+     "log": [],
+     "sanity_flags": []
+    }
+   },
+   "value_per_share_CAD_at_finagle_fx": 13.38605246158201,
+   "value_per_share_DDM_CAD_at_finagle_fx": 13.38605246158201
+  },
+  "bull": {
+   "prompt_inputs_applied": [
+    "rates.lam",
+    "baseline.nol"
+   ],
+   "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing": []
+   },
+   "cash_share_schedule": {
+    "source_list": "base (missing scenario uses the base list)",
+    "price_date": "2026-12-19",
+    "opening_cash": 7.493,
+    "opening_shares": 25.231012,
+    "items": [
+     {
+      "name": "Piclidenoson (CF-101) development and regulatory milestones payable to Can-Fite",
+      "kind": "cash",
+      "date": "2027-12-31",
+      "t_years": 1.0321697467488022,
+      "probability": 0.5,
+      "discount_rate_re": 0.10471,
+      "discount_factor": 0.9023196772140125,
+      "amount": -0.693193,
+      "present_value": -0.3127408420035065
+     }
+    ],
+    "sum_pv_cash": -0.3127408420035065,
+    "sum_new_shares": 0.0,
+    "adjusted_cash": 7.180259157996494,
+    "adjusted_shares": 25.231012,
+    "rule": "t = (item date - price date).days / 365.25 (0 if past); PV = amount x probability / (1+re)^t; added to year-0 cash only."
+   },
+   "update_case_warnings": null,
+   "ok": true,
+   "ticker": "CPH.TO",
+   "path": "ebitda",
+   "value_per_share": 9.991183111904816,
+   "value_per_share_DDM": 9.991183111904816,
+   "vpsbb": 0,
+   "equity": 244.90740183267124,
+   "firm": 250.41240183267135,
+   "fcfet": 15.952722402393935,
+   "terminal_wacc": 0.10652482777788504,
+   "article_price_target": null,
+   "years": [
+    {
+     "year": 0,
+     "date": "2025-12-31",
+     "revenue": 50.451,
+     "ebitda": 25.835,
+     "capex": 0.201,
+     "MnA": 0,
+     "dDebt": 0.0,
+     "fcf": 38.15800000000001,
+     "fcfe": 38.15800000000001,
+     "fcff": 39.07835000000001,
+     "debt": 5.505,
+     "cash": 7.180259157996494,
+     "cashBS": 7.180259157996494,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 1.5123452043857777,
+     "equity": 244.90740183267124,
+     "firm": 250.41240183267135
+    },
+    {
+     "year": 1,
+     "date": "2026-12-31",
+     "revenue": 50.35219048939415,
+     "ebitda": 26.987767787464293,
+     "capex": 0.4306445800938689,
+     "MnA": 0,
+     "dDebt": 0.24563524946742543,
+     "fcf": 23.567783111595247,
+     "fcfe": 23.813418361062674,
+     "fcff": 24.488133111595246,
+     "debt": 5.750635249467425,
+     "cash": 30.99367751905917,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.9438154268668524,
+     "equity": 246.7382375175076,
+     "firm": 252.48887276697513
+    },
+    {
+     "year": 2,
+     "date": "2027-12-31",
+     "revenue": 55.10110910855399,
+     "ebitda": 29.598131585317148,
+     "capex": 0.8591253912284508,
+     "MnA": 0,
+     "dDebt": 0.5562242193605558,
+     "fcf": 25.953318404668973,
+     "fcfe": 26.509542624029528,
+     "fcff": 26.91473478102635,
+     "debt": 6.306859468827981,
+     "cash": 57.5032201430887,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 1.0506729822818652,
+     "equity": 246.0646557439363,
+     "firm": 252.3715152127644
+    },
+    {
+     "year": 3,
+     "date": "2028-12-30",
+     "revenue": 56.14141804852349,
+     "ebitda": 30.32281703475354,
+     "capex": 1.5959113530760127,
+     "MnA": 0,
+     "dDebt": 0.15441816911737405,
+     "fcf": 25.44484565278808,
+     "fcfe": 25.599263821905453,
+     "fcff": 26.499254029197857,
+     "debt": 6.461277637945355,
+     "cash": 83.10248396499415,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 1.0145952061655494,
+     "equity": 246.2308220249784,
+     "firm": 252.6920996629239
+    },
+    {
+     "year": 4,
+     "date": "2029-12-30",
+     "revenue": 57.41772301108412,
+     "ebitda": 31.211898729503048,
+     "capex": 2.760422854497677,
+     "MnA": 0,
+     "dDebt": 0.18944821867993156,
+     "fcf": 25.09791935548,
+     "fcfe": 25.28736757415993,
+     "fcff": 26.178144037420598,
+     "debt": 6.650725856625287,
+     "cash": 108.38985153915408,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 1.0022335835819796,
+     "equity": 246.72628382505403,
+     "firm": 253.3770096816794
+    },
+    {
+     "year": 5,
+     "date": "2030-12-30",
+     "revenue": 58.94431672164132,
+     "ebitda": 32.27533306783946,
+     "capex": 4.445873539039036,
+     "MnA": 0,
+     "dDebt": 0.2265998077237068,
+     "fcf": 24.386535463952033,
+     "fcfe": 24.613135271675738,
+     "fcff": 25.498432928465217,
+     "debt": 6.8773256643489935,
+     "cash": 133.0029868108298,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.9755112189584682,
+     "equity": 247.94785773269973,
+     "firm": 254.8251833970488
+    },
+    {
+     "year": 6,
+     "date": "2031-12-30",
+     "revenue": 60.738655403043985,
+     "ebitda": 33.525280159336646,
+     "capex": 6.667349735709733,
+     "MnA": 0,
+     "dDebt": 0.26634250972293305,
+     "fcf": 23.306782155423594,
+     "fcfe": 23.573124665146526,
+     "fcff": 24.45656356780935,
+     "debt": 7.143668174071927,
+     "cash": 156.57611147597635,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.9342916829949796,
+     "equity": 250.3373532507442,
+     "firm": 257.4810214248162
+    },
+    {
+     "year": 7,
+     "date": "2032-12-29",
+     "revenue": 62.82168759009138,
+     "ebitda": 34.976332879026984,
+     "capex": 9.310307148552756,
+     "MnA": 0,
+     "dDebt": 0.30919470570525753,
+     "fcf": 21.986577214606484,
+     "fcfe": 22.295771920311743,
+     "fcff": 23.180886933772168,
+     "debt": 7.452862879777184,
+     "cash": 178.8718833962881,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8836653845003024,
+     "equity": 254.25440558931788,
+     "firm": 261.70726846909514
+    },
+    {
+     "year": 8,
+     "date": "2033-12-29",
+     "revenue": 65.21825644454387,
+     "ebitda": 36.64579712245172,
+     "capex": 12.105686457636349,
+     "MnA": 0,
+     "dDebt": 0.35573449429274806,
+     "fcf": 16.417608380664092,
+     "fcfe": 16.77334287495684,
+     "fcff": 17.663610624334016,
+     "debt": 7.808597374069932,
+     "cash": 195.64522627124495,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.6647907295576111,
+     "equity": 264.10404152361855,
+     "firm": 271.91263889768857
+    },
+    {
+     "year": 9,
+     "date": "2034-12-29",
+     "revenue": 67.95758626085582,
+     "ebitda": 38.554030708473526,
+     "capex": 14.6564730773348,
+     "MnA": 0,
+     "dDebt": 0.4066121885446128,
+     "fcf": 14.983290962967514,
+     "fcfe": 15.389903151512128,
+     "fcff": 16.288766456741403,
+     "debt": 8.215209562614545,
+     "cash": 211.03512942275708,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.6099598046844942,
+     "equity": 276.36847256004455,
+     "firm": 284.5836821226591
+    },
+    {
+     "year": 10,
+     "date": "2035-12-29",
+     "revenue": 71.07386632583018,
+     "ebitda": 40.72485009941506,
+     "capex": 16.522819877978534,
+     "MnA": 0,
+     "dDebt": 0.46256476667826973,
+     "fcf": 14.794952329784259,
+     "fcfe": 15.257517096462529,
+     "fcff": 16.16840702932146,
+     "debt": 8.677774329292815,
+     "cash": 226.2926465192196,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.6047128468910612,
+     "equity": 290.0494982253443,
+     "firm": 298.7272725546371
+    }
+   ],
+   "acquisitions_summary": [],
+   "ebitda_reconciliation": [],
+   "log": [],
+   "sanity_flags": [],
+   "steps": [
+    {
+     "method": "forecast_ebitda",
+     "args": {
+      "ebitda_ttm": 25.835,
+      "gf": [
+       0.04462039045729793,
+       0.0967239609592816
+      ],
+      "me": 0.5371603596400618,
+      "mc": 0.696606,
+      "gsnext": 0.01888
+     }
+    },
+    {
+     "method": "forecast_dwc",
+     "args": {
+      "dwc_f": [
+       -5.261
+      ],
+      "wc0": -4.488
+     }
+    },
+    {
+     "method": "forecast_sbc",
+     "args": {
+      "sbc_f": [
+       1.738
+      ]
+     }
+    },
+    {
+     "method": "forecast_capex",
+     "args": {
+      "capex_f": [
+       0.201
+      ],
+      "method": null,
+      "lam": 1,
+      "inflation": 0.02
+     }
+    },
+    {
+     "method": "load_financials",
+     "args": {}
+    },
+    {
+     "method": "fcf_from_ebitda",
+     "args": {}
+    },
+    {
+     "method": "fcf_to_debt",
+     "args": {
+      "leverage": 0.21308302690149022,
+      "year_d": 1
+     }
+    },
+    {
+     "method": "value",
+     "args": {}
+    }
+   ],
+   "provenance": [
+    {
+     "path": "market.shares",
+     "value": 25.231012,
+     "source": "yahoo",
+     "evidence": "info.sharesOutstanding",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "market.price",
+     "value": 9.852319100499153,
+     "source": "yahoo",
+     "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+     "period_end": null,
+     "basis": null,
+     "currency": "USD",
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "rates.risk_free",
+     "value": 0.049710000000000004,
+     "source": "yahoo",
+     "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "rates.re",
+     "value": 0.10471,
+     "source": "assumption",
+     "evidence": "0.055 plus the 10-year yield.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    {
+     "path": "rates.gt",
+     "value": 0.049710000000000004,
+     "source": "assumption",
+     "evidence": "Terminal growth equals the 10-year yield.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    {
+     "path": "rates.roict",
+     "value": 0.15,
+     "source": "assumption",
+     "evidence": "Terminal ROIC of 15 percent.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.inflation",
+     "value": 0.02,
+     "source": "assumption",
+     "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.lam",
+     "value": 1,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.t",
+     "value": 0.21,
+     "source": "assumption",
+     "evidence": "US federal statutory tax rate. No marginal rate was stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.rd",
+     "value": 0.21162579473206178,
+     "source": "assumption",
+     "evidence": "Year-0 interest divided by year-0 debt.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.interest",
+      "baseline.debt"
+     ]
+    },
+    {
+     "path": "baseline.date",
+     "value": "2025-12-31",
+     "source": "yahoo",
+     "evidence": "annual statement column",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.revenue",
+     "value": 50.451,
+     "source": "yahoo",
+     "evidence": "Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.ebitda",
+     "value": 25.835,
+     "source": "yahoo",
+     "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.capex",
+     "value": 0.201,
+     "source": "yahoo",
+     "evidence": "Capital Expenditure",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.da",
+     "value": 7.232,
+     "source": "yahoo",
+     "evidence": "Depreciation And Amortization",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.tax",
+     "value": -10.166,
+     "source": "yahoo",
+     "evidence": "Tax Provision",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.interest",
+     "value": 1.165,
+     "source": "yahoo",
+     "evidence": "Net Interest Income",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.sbc",
+     "value": 1.738,
+     "source": "yahoo",
+     "evidence": "Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.debt",
+     "value": 5.505,
+     "source": "yahoo",
+     "evidence": "Total Debt",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.cash",
+     "value": 7.180259157996494,
+     "source": "yahoo",
+     "evidence": "Cash Cash Equivalents And Short Term Investments",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.gross_margin",
+     "value": 0.8012130582149015,
+     "source": "yahoo",
+     "evidence": "Gross Profit / Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.wc",
+     "value": -4.488,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.dwc",
+     "value": -5.261,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.ebitda_definition",
+     "value": "before_sbc",
+     "source": "yahoo",
+     "evidence": "rebuilt as Operating Income + D&A + Stock Based Compensation",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.nol",
+     "value": 135.637,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.noa",
+     "value": 0,
+     "source": "assumption",
+     "evidence": "No non-operating assets were stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.me",
+     "value": 0.58336,
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C13_3 FY27E adjusted EBITDA / FY27E revenue (bull).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.mc",
+     "value": 0.696606,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S8_3 Average of me and FY27E gross margin (bull).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.gsnext",
+     "value": 0.01888,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (bull).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.dwc.mode",
+     "value": "revenue",
+     "source": "assumption",
+     "evidence": "Working capital held at its year-0 share of revenue.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.wc"
+     ]
+    },
+    {
+     "path": "forecast.sales_growth",
+     "value": [
+      -0.0019585243227261406,
+      0.09431404220954653
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_5 Revenue growth FY26E, FY27E off FY25A (bull).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.ebitda_growth",
+     "value": [
+      0.04462039045729793,
+      0.0967239609592816
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_6 Adjusted EBITDA growth FY26E, FY27E off FY25A (bull).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.ebitda_basis",
+     "value": "organic",
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S10 Existing business only; no acquisition in the window.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.acquisition_disclosure.status",
+     "value": "none",
+     "source": "assumption",
+     "evidence": "Forecaster [G] cite: G6 Acquisition opportunity ultimately did not materialize.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "debt.mode",
+     "value": "target",
+     "source": "assumption",
+     "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    {
+     "path": "debt.leverage",
+     "value": 0.21308302690149022,
+     "source": "assumption",
+     "evidence": "Year-0 debt divided by year-0 EBITDA.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    {
+     "path": "debt.start_year",
+     "value": 1,
+     "source": "assumption",
+     "evidence": "The target applies from the first forecast year.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "distribution.mode",
+     "value": "none",
+     "source": "assumption",
+     "evidence": "No distribution was stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    }
+   ],
+   "defaults_filled": [
+    "baseline.noa",
+    "debt.leverage",
+    "debt.mode",
+    "debt.start_year",
+    "distribution.mode",
+    "forecast.dwc.mode",
+    "rates.gt",
+    "rates.inflation",
+    "rates.rd",
+    "rates.re",
+    "rates.roict",
+    "rates.t"
+   ],
+   "notebook_forecast_capex_lines": [
+    "co.forecast_capex(capex_f=[0.201], method=None, lam=1, inflation=0.02, financials=financials)"
+   ],
+   "settings_used": {
+    "year": 10,
+    "baseline.da": {
+     "value": 7.232,
+     "source": "yahoo",
+     "evidence": "Depreciation And Amortization",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.nol": {
+     "value": 135.637,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.cash": {
+     "value": 7.180259157996494,
+     "source": "yahoo",
+     "evidence": "Cash Cash Equivalents And Short Term Investments",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Year-0 cash after cash_share_adjustments PV (opening 7.493000 -0.312741)."
+    },
+    "baseline.capex": {
+     "value": 0.201,
+     "source": "yahoo",
+     "evidence": "Capital Expenditure",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Positive cash outflow."
+    },
+    "baseline.revenue": {
+     "value": 50.451,
+     "source": "yahoo",
+     "evidence": "Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.ebitda": {
+     "value": 25.835,
+     "source": "yahoo",
+     "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Operating income plus depreciation and amortization plus stock-based compensation. Yahoo's own EBITDA row does not add back SBC."
+    },
+    "baseline.wc": {
+     "value": -4.488,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+    },
+    "baseline.dwc": {
+     "value": -5.261,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Year-0 working capital minus the prior annual column at 2024-12-31."
+    },
+    "rates.lam": {
+     "value": 1,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+    },
+    "rates.inflation": {
+     "value": 0.02,
+     "source": "assumption",
+     "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target."
+    },
+    "rates.risk_free": {
+     "value": 0.049710000000000004,
+     "source": "yahoo",
+     "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+     "as_of": "2026-12-19"
+    },
+    "rates.re": {
+     "value": 0.10471,
+     "source": "assumption",
+     "evidence": "0.055 plus the 10-year yield.",
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    "rates.gt": {
+     "value": 0.049710000000000004,
+     "source": "assumption",
+     "evidence": "Terminal growth equals the 10-year yield.",
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    "rates.roict": {
+     "value": 0.15,
+     "source": "assumption",
+     "evidence": "Terminal ROIC of 15 percent."
+    },
+    "rates.t": {
+     "value": 0.21,
+     "source": "assumption",
+     "evidence": "US federal statutory tax rate. No marginal rate was stated."
+    },
+    "rates.rd": {
+     "value": 0.21162579473206178,
+     "source": "assumption",
+     "evidence": "Year-0 interest divided by year-0 debt.",
+     "derived_from": [
+      "baseline.interest",
+      "baseline.debt"
+     ]
+    },
+    "forecast.dwc.mode": {
+     "value": "revenue",
+     "source": "assumption",
+     "evidence": "Working capital held at its year-0 share of revenue.",
+     "derived_from": [
+      "baseline.wc"
+     ]
+    },
+    "forecast.sales_growth": {
+     "value": [
+      -0.0019585243227261406,
+      0.09431404220954653
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_5 Revenue growth FY26E, FY27E off FY25A (bull)."
+    },
+    "forecast.ebitda_growth": {
+     "value": [
+      0.04462039045729793,
+      0.0967239609592816
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_6 Adjusted EBITDA growth FY26E, FY27E off FY25A (bull)."
+    },
+    "forecast.margin_path.me": {
+     "value": 0.58336,
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C13_3 FY27E adjusted EBITDA / FY27E revenue (bull)."
+    },
+    "forecast.margin_path.mc": {
+     "value": 0.696606,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S8_3 Average of me and FY27E gross margin (bull)."
+    },
+    "forecast.margin_path.gsnext": {
+     "value": 0.01888,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (bull)."
+    },
+    "debt.mode": {
+     "value": "target",
+     "source": "assumption",
+     "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    "debt.leverage": {
+     "value": 0.21308302690149022,
+     "source": "assumption",
+     "evidence": "Year-0 debt divided by year-0 EBITDA.",
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    "distribution.mode": {
+     "value": "none",
+     "source": "assumption",
+     "evidence": "No distribution was stated."
+    },
+    "market.shares": {
+     "value": 25.231012,
+     "source": "yahoo",
+     "evidence": "info.sharesOutstanding",
+     "as_of": "2026-12-19"
+    },
+    "market.price": {
+     "value": 9.852319100499153,
+     "source": "yahoo",
+     "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+     "as_of": "2026-12-19",
+     "currency": "USD",
+     "note": "Converted from the CAD listing price to the reporting currency."
+    }
+   },
+   "replay": {
+    "revenue": [
+     50.451,
+     50.35219048939415,
+     55.10110910855399,
+     56.14141804852349,
+     57.41772301108412,
+     58.94431672164132,
+     60.738655403043985,
+     62.82168759009138,
+     65.21825644454387,
+     67.95758626085582,
+     71.07386632583018
+    ],
+    "ebitda": [
+     25.835,
+     26.987767787464293,
+     29.598131585317148,
+     30.32281703475354,
+     31.211898729503048,
+     32.27533306783946,
+     33.525280159336646,
+     34.976332879026984,
+     36.64579712245172,
+     38.554030708473526,
+     40.72485009941506
+    ],
+    "da": [
+     7.232,
+     7.55686311720106,
+     7.899931278544628,
+     8.262351953630233,
+     8.64535214623934,
+     9.050244340171947,
+     9.478432919357033,
+     9.931421102258113,
+     10.410818434145959,
+     10.918348884690847,
+     11.455859602568497
+    ],
+    "capex": [
+     0.201,
+     0.4306445800938689,
+     0.8591253912284508,
+     1.5959113530760127,
+     2.760422854497677,
+     4.445873539039036,
+     6.667349735709733,
+     9.310307148552756,
+     12.105686457636349,
+     14.6564730773348,
+     16.522819877978534
+    ],
+    "dwc": [
+     -5.261,
+     0.00878985716039492,
+     -0.4224524144772035,
+     -0.09254338908214138,
+     -0.11353702943394824,
+     -0.13580211636995712,
+     -0.15962006703802006,
+     -0.18530154913616564,
+     -0.21319301934119841,
+     -0.24368421271348506,
+     -0.2772168030684219
+    ],
+    "sbc": [
+     1.738,
+     1.8155502386147837,
+     1.9911574490141746,
+     2.0399092706174433,
+     2.099720533844641,
+     2.17126103626495,
+     2.2553488258922814,
+     2.3529656103638046,
+     2.465275610560135,
+     2.5936483596410675,
+     2.7396860643616554
+    ],
+    "interest": [
+     1.165,
+     1.165,
+     1.2169827548827523,
+     1.3346941473541505,
+     1.3673730151146848,
+     1.4074651449533986,
+     1.4554195093490605,
+     1.511784454640108,
+     1.5772180299619292,
+     1.65250062503024,
+     1.7385502525787366
+    ],
+    "income_pretax": [
+     15.700000000000003,
+     16.45035443164845,
+     18.490060102875592,
+     18.685861663151716,
+     19.099453034304386,
+     19.646362546449165,
+     20.336078904738272,
+     21.18016171176496,
+     22.192485047783695,
+     23.389532839111375,
+     24.79075417990617
+    ],
+    "tax": [
+     -10.166,
+     3.4545744306461743,
+     3.8829126216038743,
+     3.9240309492618604,
+     4.010885137203921,
+     4.125736134754325,
+     4.270576569995037,
+     4.447833959470642,
+     4.660421860034576,
+     4.911801896213389,
+     5.2060583777802965
+    ],
+    "tax_cash": [
+     -10.166,
+     0.0,
+     8.881784197001252e-16,
+     8.881784197001252e-16,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     4.29320166297041,
+     4.911801896213389,
+     5.2060583777802965
+    ],
+    "nol": [
+     135.637,
+     119.18664556835155,
+     100.69658546547596,
+     82.01072380232425,
+     62.91127076801986,
+     43.26490822157069,
+     22.92882931683242,
+     1.7486676050674603,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fcf": [
+     38.15800000000001,
+     23.567783111595247,
+     25.953318404668973,
+     25.44484565278808,
+     25.09791935548,
+     24.386535463952033,
+     23.306782155423594,
+     21.986577214606484,
+     16.417608380664092,
+     14.983290962967514,
+     14.794952329784259
+    ],
+    "fcfe": [
+     38.15800000000001,
+     23.813418361062674,
+     26.509542624029528,
+     25.599263821905453,
+     25.28736757415993,
+     24.613135271675738,
+     23.573124665146526,
+     22.295771920311743,
+     16.77334287495684,
+     15.389903151512128,
+     15.257517096462529
+    ],
+    "fcff": [
+     39.07835000000001,
+     24.488133111595246,
+     26.91473478102635,
+     26.499254029197857,
+     26.178144037420598,
+     25.498432928465217,
+     24.45656356780935,
+     23.180886933772168,
+     17.663610624334016,
+     16.288766456741403,
+     16.16840702932146
+    ],
+    "debt": [
+     5.505,
+     5.750635249467425,
+     6.306859468827981,
+     6.461277637945355,
+     6.650725856625287,
+     6.8773256643489935,
+     7.143668174071927,
+     7.452862879777184,
+     7.808597374069932,
+     8.215209562614545,
+     8.677774329292815
+    ],
+    "cash": [
+     7.180259157996494,
+     30.99367751905917,
+     57.5032201430887,
+     83.10248396499415,
+     108.38985153915408,
+     133.0029868108298,
+     156.57611147597635,
+     178.8718833962881,
+     195.64522627124495,
+     211.03512942275708,
+     226.2926465192196
+    ],
+    "cashBS": [
+     7.180259157996494,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shares": [
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012
+    ],
+    "equity": [
+     244.90740183267124,
+     246.7382375175076,
+     246.0646557439363,
+     246.2308220249784,
+     246.72628382505403,
+     247.94785773269973,
+     250.3373532507442,
+     254.25440558931788,
+     264.10404152361855,
+     276.36847256004455,
+     290.0494982253443
+    ],
+    "DDM": [
+     9.706602407888802,
+     9.779165319151987,
+     9.752468737438528,
+     9.759054532770167,
+     9.778691549314551,
+     9.82710712248481,
+     9.921811826285216,
+     10.077059358115239,
+     10.467437513945876,
+     10.953523091346655,
+     11.495753647350503
+    ],
+    "dividend": [
+     1.5123452043857777,
+     0.9438154268668524,
+     1.0506729822818652,
+     1.0145952061655494,
+     1.0022335835819796,
+     0.9755112189584682,
+     0.9342916829949796,
+     0.8836653845003024,
+     0.6647907295576111,
+     0.6099598046844942,
+     0.6047128468910612
+    ],
+    "value_per_share": [
+     9.991183111904816,
+     9.779165319151987,
+     9.752468737438527,
+     9.759054532770165,
+     9.778691549314551,
+     9.827107122484811,
+     9.921811826285216,
+     10.077059358115239,
+     10.467437513945875,
+     10.953523091346655,
+     11.495753647350503
+    ],
+    "noa": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_dates": [
+     "2025-12-31",
+     "2026-12-31",
+     "2027-12-31",
+     "2028-12-30",
+     "2029-12-30",
+     "2030-12-30",
+     "2031-12-30",
+     "2032-12-29",
+     "2033-12-29",
+     "2034-12-29",
+     "2035-12-29"
+    ],
+    "_gt": 0.049710000000000004,
+    "_re": 0.10471,
+    "_reinvest": [
+     1.0,
+     0.02
+    ],
+    "_da_bridge": "growth"
+   },
+   "value_per_share_CAD_at_request_fx_1.4426": 14.413280757233888,
+   "value_per_share_DDM_CAD_at_request_fx_1.4426": 14.413280757233888,
+   "controls_in_memory_not_saved": {
+    "without_csa": {
+     "value_per_share": 10.003578208938716,
+     "value_per_share_DDM": 10.003578208938716,
+     "cash0": 7.493
+    },
+    "inflation_0.0214": {
+     "value_per_share": 10.111369890586301,
+     "value_per_share_DDM": 10.111369890586301,
+     "terminal_capex": 16.110836614115918,
+     "terminal_da": 11.170216929933158,
+     "log": [],
+     "sanity_flags": []
+    }
+   },
+   "value_per_share_CAD_at_finagle_fx": 14.41028404932207,
+   "value_per_share_DDM_CAD_at_finagle_fx": 14.41028404932207
+  },
+  "bear": {
+   "prompt_inputs_applied": [
+    "rates.lam",
+    "baseline.nol"
+   ],
+   "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing": []
+   },
+   "cash_share_schedule": {
+    "source_list": "base (missing scenario uses the base list)",
+    "price_date": "2026-12-19",
+    "opening_cash": 7.493,
+    "opening_shares": 25.231012,
+    "items": [
+     {
+      "name": "Piclidenoson (CF-101) development and regulatory milestones payable to Can-Fite",
+      "kind": "cash",
+      "date": "2027-12-31",
+      "t_years": 1.0321697467488022,
+      "probability": 0.5,
+      "discount_rate_re": 0.10471,
+      "discount_factor": 0.9023196772140125,
+      "amount": -0.693193,
+      "present_value": -0.3127408420035065
+     }
+    ],
+    "sum_pv_cash": -0.3127408420035065,
+    "sum_new_shares": 0.0,
+    "adjusted_cash": 7.180259157996494,
+    "adjusted_shares": 25.231012,
+    "rule": "t = (item date - price date).days / 365.25 (0 if past); PV = amount x probability / (1+re)^t; added to year-0 cash only."
+   },
+   "update_case_warnings": null,
+   "ok": true,
+   "ticker": "CPH.TO",
+   "path": "ebitda",
+   "value_per_share": 8.315203461950308,
+   "value_per_share_DDM": 8.31520346195031,
+   "vpsbb": 0,
+   "equity": 202.6207391729133,
+   "firm": 208.12573917291337,
+   "fcfet": 13.060765804531602,
+   "terminal_wacc": 0.10652790050357536,
+   "article_price_target": null,
+   "years": [
+    {
+     "year": 0,
+     "date": "2025-12-31",
+     "revenue": 50.451,
+     "ebitda": 25.835,
+     "capex": 0.201,
+     "MnA": 0,
+     "dDebt": 0.0,
+     "fcf": 38.15800000000001,
+     "fcfe": 38.15800000000001,
+     "fcff": 39.07835000000001,
+     "debt": 5.505,
+     "cash": 7.180259157996494,
+     "cashBS": 7.180259157996494,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 1.5123452043857777,
+     "equity": 202.6207391729133,
+     "firm": 208.12573917291337
+    },
+    {
+     "year": 1,
+     "date": "2026-12-31",
+     "revenue": 48.44155691113267,
+     "ebitda": 25.407962205581832,
+     "capex": 0.4156821361079994,
+     "MnA": 0,
+     "dDebt": -0.09099450583595914,
+     "fcf": 21.939252977423042,
+     "fcfe": 21.848258471587084,
+     "fcff": 22.85960297742304,
+     "debt": 5.414005494164041,
+     "cash": 29.028517629583575,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8659287416448886,
+     "equity": 201.98889830012197,
+     "firm": 207.4029037942861
+    },
+    {
+     "year": 2,
+     "date": "2027-12-31",
+     "revenue": 49.598405656453615,
+     "ebitda": 23.917249434564493,
+     "capex": 0.8032987070783468,
+     "MnA": 0,
+     "dDebt": -0.31764558948908306,
+     "fcf": 20.4621309884437,
+     "fcfe": 20.144485398954618,
+     "fcff": 21.36726812859881,
+     "debt": 5.096359904674958,
+     "cash": 49.17300302853819,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.7984018000924663,
+     "equity": 202.99467044217315,
+     "firm": 208.09103034684819
+    },
+    {
+     "year": 3,
+     "date": "2028-12-30",
+     "revenue": 50.534823555247456,
+     "ebitda": 24.53488071523615,
+     "capex": 1.4505849852591266,
+     "MnA": 0,
+     "dDebt": 0.13160674279456064,
+     "fcf": 20.43853903361157,
+     "fcfe": 20.57014577640613,
+     "fcff": 21.290570793514856,
+     "debt": 5.227966647469518,
+     "cash": 69.74314880494433,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8152723234567891,
+     "equity": 203.68009660776698,
+     "firm": 208.90806325523656
+    },
+    {
+     "year": 4,
+     "date": "2029-12-30",
+     "revenue": 51.68366960024656,
+     "ebitda": 25.29262280344412,
+     "capex": 2.4477084707515497,
+     "MnA": 0,
+     "dDebt": 0.16146197776601046,
+     "fcf": 20.139227709885382,
+     "fcfe": 20.300689687651392,
+     "fcff": 21.01326206120211,
+     "debt": 5.389428625235529,
+     "cash": 90.04383849259571,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.8045927641606841,
+     "equity": 204.7067498359149,
+     "firm": 210.0961784611505
+    },
+    {
+     "year": 5,
+     "date": "2030-12-30",
+     "revenue": 53.057809165743116,
+     "ebitda": 26.198961288379557,
+     "capex": 3.8594605567537297,
+     "MnA": 0,
+     "dDebt": 0.1931253477673538,
+     "fcf": 19.558713980241127,
+     "fcfe": 19.75183932800848,
+     "fcff": 20.45974225185521,
+     "debt": 5.582553973002883,
+     "cash": 109.7956778206042,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.7828397579933963,
+     "equity": 206.38975428322507,
+     "firm": 211.97230825622805
+    },
+    {
+     "year": 6,
+     "date": "2031-12-30",
+     "revenue": 54.67295519900979,
+     "ebitda": 27.264259927249196,
+     "capex": 5.686485367651006,
+     "MnA": 0,
+     "dDebt": 0.2269970585243799,
+     "fcf": 18.70589094089369,
+     "fcfe": 18.932887999418067,
+     "fcff": 19.639206753619064,
+     "debt": 5.8095510315272625,
+     "cash": 128.72856582002225,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.7503816334999986,
+     "equity": 209.06793745480354,
+     "firm": 214.87748848633083
+    },
+    {
+     "year": 7,
+     "date": "2032-12-29",
+     "revenue": 56.54796419755983,
+     "ebitda": 28.500955862404847,
+     "capex": 7.829096536570412,
+     "MnA": 0,
+     "dDebt": 0.26351891321973486,
+     "fcf": 17.691857717030963,
+     "fcfe": 17.955376630250697,
+     "fcff": 18.66312389175687,
+     "debt": 6.073069944746997,
+     "cash": 146.68394245027295,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.7116391776219954,
+     "equity": 213.00406455544535,
+     "firm": 219.07713450019236
+    },
+    {
+     "year": 8,
+     "date": "2033-12-29",
+     "revenue": 58.70519834674148,
+     "ebitda": 29.9237984757123,
+     "capex": 10.072325994617529,
+     "MnA": 0,
+     "dDebt": 0.30318361084797907,
+     "fcf": 16.745090541846956,
+     "fcfe": 17.048274152694937,
+     "fcff": 17.76041296212814,
+     "debt": 6.376253555594976,
+     "cash": 163.7322166029679,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.6756872912071437,
+     "equity": 218.2594460023511,
+     "firm": 224.6356995579461
+    },
+    {
+     "year": 9,
+     "date": "2034-12-29",
+     "revenue": 61.17096344030048,
+     "ebitda": 31.55013822694083,
+     "capex": 12.108721812889724,
+     "MnA": 0,
+     "dDebt": 0.34654539696199205,
+     "fcf": 14.48348630696109,
+     "fcfe": 14.830031703923082,
+     "fcff": 15.54949629059267,
+     "debt": 6.7227989525569685,
+     "cash": 178.56224830689098,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.5877699913076448,
+     "equity": 226.2833608893342,
+     "firm": 233.0061598418912
+    },
+    {
+     "year": 10,
+     "date": "2035-12-29",
+     "revenue": 63.97603443255975,
+     "ebitda": 33.400273291163295,
+     "capex": 13.602452975732241,
+     "MnA": 0,
+     "dDebt": 0.3942323796611049,
+     "fcf": 12.114790055093406,
+     "fcfe": 12.509022434754511,
+     "fcff": 13.238737015308812,
+     "debt": 7.117031332218073,
+     "cash": 191.0712707416455,
+     "cashBS": 0.0,
+     "shares": 25.231012,
+     "price": 9.852319100499153,
+     "dividend": 0.4957796554000494,
+     "equity": 237.46846917330188,
+     "firm": 244.58550050551997
+    }
+   ],
+   "acquisitions_summary": [],
+   "ebitda_reconciliation": [],
+   "log": [],
+   "sanity_flags": [],
+   "steps": [
+    {
+     "method": "forecast_ebitda",
+     "args": {
+      "ebitda_ttm": 25.835,
+      "gf": [
+       -0.01652942885303532,
+       -0.058671087392039856
+      ],
+      "me": 0.4822181099979056,
+      "mc": 0.659568,
+      "gsnext": 0.01888
+     }
+    },
+    {
+     "method": "forecast_dwc",
+     "args": {
+      "dwc_f": [
+       -5.261
+      ],
+      "wc0": -4.488
+     }
+    },
+    {
+     "method": "forecast_sbc",
+     "args": {
+      "sbc_f": [
+       1.738
+      ]
+     }
+    },
+    {
+     "method": "forecast_capex",
+     "args": {
+      "capex_f": [
+       0.201
+      ],
+      "method": null,
+      "lam": 1,
+      "inflation": 0.02
+     }
+    },
+    {
+     "method": "load_financials",
+     "args": {}
+    },
+    {
+     "method": "fcf_from_ebitda",
+     "args": {}
+    },
+    {
+     "method": "fcf_to_debt",
+     "args": {
+      "leverage": 0.21308302690149022,
+      "year_d": 1
+     }
+    },
+    {
+     "method": "value",
+     "args": {}
+    }
+   ],
+   "provenance": [
+    {
+     "path": "market.shares",
+     "value": 25.231012,
+     "source": "yahoo",
+     "evidence": "info.sharesOutstanding",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "market.price",
+     "value": 9.852319100499153,
+     "source": "yahoo",
+     "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+     "period_end": null,
+     "basis": null,
+     "currency": "USD",
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "rates.risk_free",
+     "value": 0.049710000000000004,
+     "source": "yahoo",
+     "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": "2026-12-19",
+     "derived_from": null
+    },
+    {
+     "path": "rates.re",
+     "value": 0.10471,
+     "source": "assumption",
+     "evidence": "0.055 plus the 10-year yield.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    {
+     "path": "rates.gt",
+     "value": 0.049710000000000004,
+     "source": "assumption",
+     "evidence": "Terminal growth equals the 10-year yield.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    {
+     "path": "rates.roict",
+     "value": 0.15,
+     "source": "assumption",
+     "evidence": "Terminal ROIC of 15 percent.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.inflation",
+     "value": 0.02,
+     "source": "assumption",
+     "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.lam",
+     "value": 1,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.t",
+     "value": 0.21,
+     "source": "assumption",
+     "evidence": "US federal statutory tax rate. No marginal rate was stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "rates.rd",
+     "value": 0.21162579473206178,
+     "source": "assumption",
+     "evidence": "Year-0 interest divided by year-0 debt.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.interest",
+      "baseline.debt"
+     ]
+    },
+    {
+     "path": "baseline.date",
+     "value": "2025-12-31",
+     "source": "yahoo",
+     "evidence": "annual statement column",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.revenue",
+     "value": 50.451,
+     "source": "yahoo",
+     "evidence": "Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.ebitda",
+     "value": 25.835,
+     "source": "yahoo",
+     "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.capex",
+     "value": 0.201,
+     "source": "yahoo",
+     "evidence": "Capital Expenditure",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.da",
+     "value": 7.232,
+     "source": "yahoo",
+     "evidence": "Depreciation And Amortization",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.tax",
+     "value": -10.166,
+     "source": "yahoo",
+     "evidence": "Tax Provision",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.interest",
+     "value": 1.165,
+     "source": "yahoo",
+     "evidence": "Net Interest Income",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.sbc",
+     "value": 1.738,
+     "source": "yahoo",
+     "evidence": "Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.debt",
+     "value": 5.505,
+     "source": "yahoo",
+     "evidence": "Total Debt",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.cash",
+     "value": 7.180259157996494,
+     "source": "yahoo",
+     "evidence": "Cash Cash Equivalents And Short Term Investments",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.gross_margin",
+     "value": 0.8012130582149015,
+     "source": "yahoo",
+     "evidence": "Gross Profit / Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.wc",
+     "value": -4.488,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.dwc",
+     "value": -5.261,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.ebitda_definition",
+     "value": "before_sbc",
+     "source": "yahoo",
+     "evidence": "rebuilt as Operating Income + D&A + Stock Based Compensation",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.nol",
+     "value": 135.637,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "baseline.noa",
+     "value": 0,
+     "source": "assumption",
+     "evidence": "No non-operating assets were stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.me",
+     "value": 0.523692,
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C13_2 FY27E adjusted EBITDA / FY27E revenue (bear).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.mc",
+     "value": 0.659568,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S8_2 Average of me and FY27E gross margin (bear).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.margin_path.gsnext",
+     "value": 0.01888,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (bear).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.dwc.mode",
+     "value": "revenue",
+     "source": "assumption",
+     "evidence": "Working capital held at its year-0 share of revenue.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.wc"
+     ]
+    },
+    {
+     "path": "forecast.sales_growth",
+     "value": [
+      -0.039829598796204846,
+      0.02388132874100668
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_3 Revenue growth FY26E, FY27E off FY25A (bear).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.ebitda_growth",
+     "value": [
+      -0.01652942885303532,
+      -0.058671087392039856
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_4 Adjusted EBITDA growth FY26E, FY27E off FY25A (bear).",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.ebitda_basis",
+     "value": "organic",
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S10 Existing business only; no acquisition in the window.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "forecast.acquisition_disclosure.status",
+     "value": "none",
+     "source": "assumption",
+     "evidence": "Forecaster [G] cite: G6 Acquisition opportunity ultimately did not materialize.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "debt.mode",
+     "value": "target",
+     "source": "assumption",
+     "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    {
+     "path": "debt.leverage",
+     "value": 0.21308302690149022,
+     "source": "assumption",
+     "evidence": "Year-0 debt divided by year-0 EBITDA.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    {
+     "path": "debt.start_year",
+     "value": 1,
+     "source": "assumption",
+     "evidence": "The target applies from the first forecast year.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    },
+    {
+     "path": "distribution.mode",
+     "value": "none",
+     "source": "assumption",
+     "evidence": "No distribution was stated.",
+     "period_end": null,
+     "basis": null,
+     "currency": null,
+     "as_of": null,
+     "derived_from": null
+    }
+   ],
+   "defaults_filled": [
+    "baseline.noa",
+    "debt.leverage",
+    "debt.mode",
+    "debt.start_year",
+    "distribution.mode",
+    "forecast.dwc.mode",
+    "rates.gt",
+    "rates.inflation",
+    "rates.rd",
+    "rates.re",
+    "rates.roict",
+    "rates.t"
+   ],
+   "notebook_forecast_capex_lines": [
+    "co.forecast_capex(capex_f=[0.201], method=None, lam=1, inflation=0.02, financials=financials)"
+   ],
+   "settings_used": {
+    "year": 10,
+    "baseline.da": {
+     "value": 7.232,
+     "source": "yahoo",
+     "evidence": "Depreciation And Amortization",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.nol": {
+     "value": 135.637,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.cash": {
+     "value": 7.180259157996494,
+     "source": "yahoo",
+     "evidence": "Cash Cash Equivalents And Short Term Investments",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Year-0 cash after cash_share_adjustments PV (opening 7.493000 -0.312741)."
+    },
+    "baseline.capex": {
+     "value": 0.201,
+     "source": "yahoo",
+     "evidence": "Capital Expenditure",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Positive cash outflow."
+    },
+    "baseline.revenue": {
+     "value": 50.451,
+     "source": "yahoo",
+     "evidence": "Operating Revenue",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD"
+    },
+    "baseline.ebitda": {
+     "value": 25.835,
+     "source": "yahoo",
+     "evidence": "Operating Income + Depreciation And Amortization + Stock Based Compensation",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Operating income plus depreciation and amortization plus stock-based compensation. Yahoo's own EBITDA row does not add back SBC."
+    },
+    "baseline.wc": {
+     "value": -4.488,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+    },
+    "baseline.dwc": {
+     "value": -5.261,
+     "source": "yahoo",
+     "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+     "period_end": "2025-12-31",
+     "basis": "fiscal_year",
+     "currency": "USD",
+     "note": "Year-0 working capital minus the prior annual column at 2024-12-31."
+    },
+    "rates.lam": {
+     "value": 1,
+     "source": "prompt",
+     "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+    },
+    "rates.inflation": {
+     "value": 0.02,
+     "source": "assumption",
+     "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target."
+    },
+    "rates.risk_free": {
+     "value": 0.049710000000000004,
+     "source": "yahoo",
+     "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+     "as_of": "2026-12-19"
+    },
+    "rates.re": {
+     "value": 0.10471,
+     "source": "assumption",
+     "evidence": "0.055 plus the 10-year yield.",
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    "rates.gt": {
+     "value": 0.049710000000000004,
+     "source": "assumption",
+     "evidence": "Terminal growth equals the 10-year yield.",
+     "derived_from": [
+      "rates.risk_free"
+     ]
+    },
+    "rates.roict": {
+     "value": 0.15,
+     "source": "assumption",
+     "evidence": "Terminal ROIC of 15 percent."
+    },
+    "rates.t": {
+     "value": 0.21,
+     "source": "assumption",
+     "evidence": "US federal statutory tax rate. No marginal rate was stated."
+    },
+    "rates.rd": {
+     "value": 0.21162579473206178,
+     "source": "assumption",
+     "evidence": "Year-0 interest divided by year-0 debt.",
+     "derived_from": [
+      "baseline.interest",
+      "baseline.debt"
+     ]
+    },
+    "forecast.dwc.mode": {
+     "value": "revenue",
+     "source": "assumption",
+     "evidence": "Working capital held at its year-0 share of revenue.",
+     "derived_from": [
+      "baseline.wc"
+     ]
+    },
+    "forecast.sales_growth": {
+     "value": [
+      -0.039829598796204846,
+      0.02388132874100668
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_3 Revenue growth FY26E, FY27E off FY25A (bear)."
+    },
+    "forecast.ebitda_growth": {
+     "value": [
+      -0.01652942885303532,
+      -0.058671087392039856
+     ],
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C12_4 Adjusted EBITDA growth FY26E, FY27E off FY25A (bear)."
+    },
+    "forecast.margin_path.me": {
+     "value": 0.523692,
+     "source": "assumption",
+     "evidence": "Forecaster [C] cite: C13_2 FY27E adjusted EBITDA / FY27E revenue (bear)."
+    },
+    "forecast.margin_path.mc": {
+     "value": 0.659568,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S8_2 Average of me and FY27E gross margin (bear)."
+    },
+    "forecast.margin_path.gsnext": {
+     "value": 0.01888,
+     "source": "assumption",
+     "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (bear)."
+    },
+    "debt.mode": {
+     "value": "target",
+     "source": "assumption",
+     "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    "debt.leverage": {
+     "value": 0.21308302690149022,
+     "source": "assumption",
+     "evidence": "Year-0 debt divided by year-0 EBITDA.",
+     "derived_from": [
+      "baseline.debt",
+      "baseline.ebitda"
+     ]
+    },
+    "distribution.mode": {
+     "value": "none",
+     "source": "assumption",
+     "evidence": "No distribution was stated."
+    },
+    "market.shares": {
+     "value": 25.231012,
+     "source": "yahoo",
+     "evidence": "info.sharesOutstanding",
+     "as_of": "2026-12-19"
+    },
+    "market.price": {
+     "value": 9.852319100499153,
+     "source": "yahoo",
+     "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+     "as_of": "2026-12-19",
+     "currency": "USD",
+     "note": "Converted from the CAD listing price to the reporting currency."
+    }
+   },
+   "replay": {
+    "revenue": [
+     50.451,
+     48.44155691113267,
+     49.598405656453615,
+     50.534823555247456,
+     51.68366960024656,
+     53.057809165743116,
+     54.67295519900979,
+     56.54796419755983,
+     58.70519834674148,
+     61.17096344030048,
+     63.97603443255975
+    ],
+    "ebitda": [
+     25.835,
+     25.407962205581832,
+     23.917249434564493,
+     24.53488071523615,
+     25.29262280344412,
+     26.198961288379557,
+     27.264259927249196,
+     28.500955862404847,
+     29.9237984757123,
+     31.55013822694083,
+     33.400273291163295
+    ],
+    "da": [
+     7.232,
+     7.2943052067419085,
+     7.386587158119757,
+     7.509968309807222,
+     7.66596380206789,
+     7.8565125060725665,
+     8.084017224341366,
+     8.3513952133145,
+     8.662140516066689,
+     9.020399969570127,
+     9.43106519899878
+    ],
+    "capex": [
+     0.201,
+     0.4156821361079994,
+     0.8032987070783468,
+     1.4505849852591266,
+     2.4477084707515497,
+     3.8594605567537297,
+     5.686485367651006,
+     7.829096536570412,
+     10.072325994617529,
+     12.108721812889724,
+     13.602452975732241
+    ],
+    "dwc": [
+     -5.261,
+     0.17875523939736737,
+     -0.1029104907534121,
+     -0.08330149114560216,
+     -0.1021985897198468,
+     -0.1222401611454389,
+     -0.14367951868745601,
+     -0.1667963050384051,
+     -0.19190237778294347,
+     -0.21934855086901783,
+     -0.24953239010643133
+    ],
+    "sbc": [
+     1.738,
+     1.7092718526534245,
+     1.6089870144096414,
+     1.6505369724436008,
+     1.7015126159235874,
+     1.7624847965629444,
+     1.8341507162205961,
+     1.9173470597584525,
+     2.013066063510276,
+     2.1224749463295205,
+     2.246939228954589
+    ],
+    "interest": [
+     1.165,
+     1.165,
+     1.145743215386214,
+     1.0785212150674526,
+     1.1063725966034494,
+     1.140542115967192,
+     1.181412421171364,
+     1.2294508540834261,
+     1.285218253520482,
+     1.3493797261159215,
+     1.422717671158741
+    ],
+    "income_pretax": [
+     15.700000000000003,
+     15.2393851461865,
+     13.775932046648881,
+     14.295854217917874,
+     14.818773788849196,
+     15.439421869776856,
+     16.164679565515872,
+     17.002762735248467,
+     17.96337364261485,
+     19.057883584925264,
+     20.299551192051187
+    ],
+    "tax": [
+     -10.166,
+     3.200270880699165,
+     2.892945729796265,
+     3.0021293857627533,
+     3.111942495658331,
+     3.2422785926531397,
+     3.394582708758333,
+     3.570580174402178,
+     3.7723084649491185,
+     4.002155552834306,
+     4.2629057503307495
+    ],
+    "tax_cash": [
+     -10.166,
+     1.3322676295501878e-15,
+     8.881784197001252e-16,
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     0.0,
+     0.0,
+     1.70542398551359,
+     4.2629057503307495
+    ],
+    "nol": [
+     135.637,
+     120.39761485381351,
+     106.62168280716463,
+     92.32582858924675,
+     77.50705480039755,
+     62.0676329306207,
+     45.90295336510482,
+     28.900190629856354,
+     10.936816987241503,
+     0.0,
+     0.0
+    ],
+    "fcf": [
+     38.15800000000001,
+     21.939252977423042,
+     20.4621309884437,
+     20.43853903361157,
+     20.139227709885382,
+     19.558713980241127,
+     18.70589094089369,
+     17.691857717030963,
+     16.745090541846956,
+     14.48348630696109,
+     12.114790055093406
+    ],
+    "fcfe": [
+     38.15800000000001,
+     21.848258471587084,
+     20.144485398954618,
+     20.57014577640613,
+     20.300689687651392,
+     19.75183932800848,
+     18.932887999418067,
+     17.955376630250697,
+     17.048274152694937,
+     14.830031703923082,
+     12.509022434754511
+    ],
+    "fcff": [
+     39.07835000000001,
+     22.85960297742304,
+     21.36726812859881,
+     21.290570793514856,
+     21.01326206120211,
+     20.45974225185521,
+     19.639206753619064,
+     18.66312389175687,
+     17.76041296212814,
+     15.54949629059267,
+     13.238737015308812
+    ],
+    "debt": [
+     5.505,
+     5.414005494164041,
+     5.096359904674958,
+     5.227966647469518,
+     5.389428625235529,
+     5.582553973002883,
+     5.8095510315272625,
+     6.073069944746997,
+     6.376253555594976,
+     6.7227989525569685,
+     7.117031332218073
+    ],
+    "cash": [
+     7.180259157996494,
+     29.028517629583575,
+     49.17300302853819,
+     69.74314880494433,
+     90.04383849259571,
+     109.7956778206042,
+     128.72856582002225,
+     146.68394245027295,
+     163.7322166029679,
+     178.56224830689098,
+     191.0712707416455
+    ],
+    "cashBS": [
+     7.180259157996494,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shares": [
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012,
+     25.231012
+    ],
+    "equity": [
+     202.6207391729133,
+     201.98889830012197,
+     202.99467044217315,
+     203.68009660776698,
+     204.7067498359149,
+     206.38975428322507,
+     209.06793745480354,
+     213.00406455544535,
+     218.2594460023511,
+     226.2833608893342,
+     237.46846917330188
+    ],
+    "DDM": [
+     8.030622757934296,
+     8.005580525272709,
+     8.045443061981548,
+     8.072609081544847,
+     8.113299214312724,
+     8.180003017050012,
+     8.286149499465322,
+     8.442153035932341,
+     8.650443589117673,
+     8.968461546026539,
+     9.41176949911093
+    ],
+    "dividend": [
+     1.5123452043857777,
+     0.8659287416448886,
+     0.7984018000924663,
+     0.8152723234567891,
+     0.8045927641606841,
+     0.7828397579933963,
+     0.7503816334999986,
+     0.7116391776219954,
+     0.6756872912071437,
+     0.5877699913076448,
+     0.4957796554000494
+    ],
+    "value_per_share": [
+     8.315203461950308,
+     8.005580525272707,
+     8.045443061981546,
+     8.072609081544845,
+     8.113299214312724,
+     8.180003017050012,
+     8.286149499465322,
+     8.442153035932343,
+     8.650443589117675,
+     8.96846154602654,
+     9.411769499110932
+    ],
+    "noa": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_dates": [
+     "2025-12-31",
+     "2026-12-31",
+     "2027-12-31",
+     "2028-12-30",
+     "2029-12-30",
+     "2030-12-30",
+     "2031-12-30",
+     "2032-12-29",
+     "2033-12-29",
+     "2034-12-29",
+     "2035-12-29"
+    ],
+    "_gt": 0.049710000000000004,
+    "_re": 0.10471,
+    "_reinvest": [
+     1.0,
+     0.02
+    ],
+    "_da_bridge": "growth"
+   },
+   "value_per_share_CAD_at_request_fx_1.4426": 11.995512514209516,
+   "value_per_share_DDM_CAD_at_request_fx_1.4426": 11.995512514209517,
+   "controls_in_memory_not_saved": {
+    "without_csa": {
+     "value_per_share": 8.327598558984208,
+     "value_per_share_DDM": 8.32759855898421,
+     "cash0": 7.493
+    },
+    "inflation_0.0214": {
+     "value_per_share": 8.414249171447993,
+     "value_per_share_DDM": 8.414249171447993,
+     "terminal_capex": 13.265119923991605,
+     "terminal_da": 9.197180177641306,
+     "log": [],
+     "sanity_flags": []
+    }
+   },
+   "value_per_share_CAD_at_finagle_fx": 11.993018491657459,
+   "value_per_share_DDM_CAD_at_finagle_fx": 11.993018491657462
+  }
+ },
+ "prompt_inputs": [
+  {
+   "path": "rates.lam",
+   "value": 1,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.",
+   "date": "2026-12-19",
+   "note": "Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25."
+  },
+  {
+   "path": "baseline.nol",
+   "value": 135.637,
+   "applies_to": [
+    "base",
+    "bull",
+    "bear"
+   ],
+   "quote": "Include baseline.nol = 135.637 only and leave baseline.da to Finagle.",
+   "date": "2026-12-19",
+   "note": "USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.'"
+  }
+ ],
+ "forecaster_block": {
+  "base": {
+   "forecast.sales_growth": {
+    "value": [
+     -0.01780711309923777,
+     0.055989262022869246
+    ],
+    "tag": "C",
+    "cite_id": "C12",
+    "evidence": "Revenue growth FY26E, FY27E off FY25A (base)."
+   },
+   "forecast.ebitda_growth": {
+    "value": [
+     0.021438801301518984,
+     0.03015796827212891
+    ],
+    "tag": "C",
+    "cite_id": "C12_2",
+    "evidence": "Adjusted EBITDA growth FY26E, FY27E off FY25A (base)."
+   },
+   "forecast.margin_path.me": {
+    "value": 0.564198,
+    "tag": "C",
+    "cite_id": "C13",
+    "evidence": "FY27E adjusted EBITDA / FY27E revenue (base)."
+   },
+   "forecast.margin_path.mc": {
+    "value": 0.687025,
+    "tag": "S",
+    "cite_id": "S8",
+    "evidence": "Average of me and FY27E gross margin (base)."
+   },
+   "forecast.margin_path.gsnext": {
+    "value": 0.01888,
+    "tag": "S",
+    "cite_id": "S9",
+    "evidence": "FY2028E line build / FY2027E revenue - 1 (base)."
+   },
+   "forecast.ebitda_basis": {
+    "value": "organic",
+    "tag": "S",
+    "cite_id": "S10",
+    "evidence": "Existing business only; no acquisition in the window."
+   },
+   "forecast.acquisition_disclosure.status": {
+    "value": "none",
+    "tag": "G",
+    "cite_id": "G6",
+    "evidence": "Acquisition opportunity ultimately did not materialize."
+   }
+  },
+  "bull": {
+   "forecast.sales_growth": {
+    "value": [
+     -0.0019585243227261406,
+     0.09431404220954653
+    ],
+    "tag": "C",
+    "cite_id": "C12_5",
+    "evidence": "Revenue growth FY26E, FY27E off FY25A (bull)."
+   },
+   "forecast.ebitda_growth": {
+    "value": [
+     0.04462039045729793,
+     0.0967239609592816
+    ],
+    "tag": "C",
+    "cite_id": "C12_6",
+    "evidence": "Adjusted EBITDA growth FY26E, FY27E off FY25A (bull)."
+   },
+   "forecast.margin_path.me": {
+    "value": 0.58336,
+    "tag": "C",
+    "cite_id": "C13_3",
+    "evidence": "FY27E adjusted EBITDA / FY27E revenue (bull)."
+   },
+   "forecast.margin_path.mc": {
+    "value": 0.696606,
+    "tag": "S",
+    "cite_id": "S8_3",
+    "evidence": "Average of me and FY27E gross margin (bull)."
+   },
+   "forecast.margin_path.gsnext": {
+    "value": 0.01888,
+    "tag": "S",
+    "cite_id": "S9",
+    "evidence": "FY2028E line build / FY2027E revenue - 1 (bull)."
+   },
+   "forecast.ebitda_basis": {
+    "value": "organic",
+    "tag": "S",
+    "cite_id": "S10",
+    "evidence": "Existing business only; no acquisition in the window."
+   },
+   "forecast.acquisition_disclosure.status": {
+    "value": "none",
+    "tag": "G",
+    "cite_id": "G6",
+    "evidence": "Acquisition opportunity ultimately did not materialize."
+   }
+  },
+  "bear": {
+   "forecast.sales_growth": {
+    "value": [
+     -0.039829598796204846,
+     0.02388132874100668
+    ],
+    "tag": "C",
+    "cite_id": "C12_3",
+    "evidence": "Revenue growth FY26E, FY27E off FY25A (bear)."
+   },
+   "forecast.ebitda_growth": {
+    "value": [
+     -0.01652942885303532,
+     -0.058671087392039856
+    ],
+    "tag": "C",
+    "cite_id": "C12_4",
+    "evidence": "Adjusted EBITDA growth FY26E, FY27E off FY25A (bear)."
+   },
+   "forecast.margin_path.me": {
+    "value": 0.523692,
+    "tag": "C",
+    "cite_id": "C13_2",
+    "evidence": "FY27E adjusted EBITDA / FY27E revenue (bear)."
+   },
+   "forecast.margin_path.mc": {
+    "value": 0.659568,
+    "tag": "S",
+    "cite_id": "S8_2",
+    "evidence": "Average of me and FY27E gross margin (bear)."
+   },
+   "forecast.margin_path.gsnext": {
+    "value": 0.01888,
+    "tag": "S",
+    "cite_id": "S9",
+    "evidence": "FY2028E line build / FY2027E revenue - 1 (bear)."
+   },
+   "forecast.ebitda_basis": {
+    "value": "organic",
+    "tag": "S",
+    "cite_id": "S10",
+    "evidence": "Existing business only; no acquisition in the window."
+   },
+   "forecast.acquisition_disclosure.status": {
+    "value": "none",
+    "tag": "G",
+    "cite_id": "G6",
+    "evidence": "Acquisition opportunity ultimately did not materialize."
+   }
+  }
+ },
+ "cash_share_adjustments": {
+  "base": [
+   {
+    "kind": "cash",
+    "name": "Piclidenoson (CF-101) development and regulatory milestones payable to Can-Fite",
+    "when": {
+     "value": "2027-12-31",
+     "tag": "S",
+     "citation": {
+      "id": "S13",
+      "text": "No payment date given; placed at FY2027 year-end.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 18
+     }
+    },
+    "probability": {
+     "value": 0.5,
+     "tag": "S",
+     "citation": {
+      "id": "S12",
+      "text": "Contingent on clinical and regulatory milestones; probability assumed.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 18
+     }
+    },
+    "amount": {
+     "value": -0.693193,
+     "tag": "G",
+     "citation": {
+      "id": "A27",
+      "text": "CDN$1.0 million converted at C1 = -0.693 USD.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 18
+     }
+    }
+   }
+  ]
+ },
+ "forecast_commit": "uncommitted (refreshed CPH forecast 19 December 2026 in output/CPH/2026-12-19; forecaster main bbab102; forecasts/CPH v01 last changed ce35e23)",
+ "post_finagle": null
+}
