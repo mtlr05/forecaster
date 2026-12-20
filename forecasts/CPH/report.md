@@ -1,436 +1,782 @@
 # Cipher Pharmaceuticals Inc. (TSX: CPH)
-## Company Update: FY2026E–FY2027E Revenue and EBITDA Forecast
 
-*29 October 2026. US$ millions unless stated; fiscal year ends 31 December. Includes a joint Finagle valuation. No rating and no price target. Forecast file: `forecasts/CPH/forecast.json`. Valuation result: `forecasts/CPH/collab/valuation_result_v01.json`. Tags resolve in Appendix B.*
+**Company Update: FY2026E–FY2027E Revenue and EBITDA Forecast**
 
-## 1. Summary
+*19 December 2026 (America/Toronto). US$ millions unless noted; per-share values in US$ unless marked C$; fiscal year ends 31 December. This update includes a valuation but carries no rating or price target. The audit record is `forecast.md` and `forecast.json` in this folder, and the valuation result is `collab/valuation_result_v03.json`. Numbered sources are in Appendix B.*
+
+---
+
+## 1. Estimate comparison
+
+Figure 1 checks the base against the four views. Both explicit years, FY2026E and FY2027E, are shown. FY2025A is the last actual year, the first nine months of 2026 are the reported portion, and the fourth quarter is the remainder. Cipher gives no numeric outlook for revenue or EBITDA, so there is no top-down range and no calibrated top-down [G1].
+
+Revenue Consensus is the base for revenue. The Yahoo consensus of 19 December 2026, from four analysts, is CAD 71.5 for FY2026E and CAD 75.5 for FY2027E, which converts to 49.6 and 52.3 at 1.4426 Canadian dollars per US dollar [E1][C1]. The bottom-up line build is about level with Consensus in FY2026E and about 2% below it in FY2027E [C17]. There is no EBITDA consensus, so the EBITDA base is the bottom-up cost build on the Consensus revenue [C16].
+
+<div class="fig" markdown="1">
+
+**Figure 1 – Estimate comparison, revenue, FY2025A–FY2027E (US$ millions)**
+
+|  | FY2025A | 9M 2026A | Q4 2026E | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|
+| Bottom-up | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | 49.7 [C15] | 51.3 [C15_2] |
+| Top-down | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | n/a (no guidance) | n/a (no guidance) |
+| Calibrated top-down | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | n/a (no guidance range) | n/a (no guidance range) |
+| Consensus | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | 49.6 [E1] | 52.3 [E1_2] |
+| Base | 50.5 [A1_2] | 37.3 [A6] | 12.3 [C4] | 49.6 [E1] | 52.3 [E1_2] |
+| Bottom-up / base | n/a | n/a | n/a | 100.3% | 98.0% |
+| Top-down / base | n/a | n/a | n/a | n/a | n/a |
+| Calibrated top-down / base | n/a | n/a | n/a | n/a | n/a |
+| Consensus / base | n/a | n/a | n/a | 100.0% | 100.0% |
+| Bottom-up / calibrated top-down | n/a | n/a | n/a | n/a | n/a |
+| Bottom-up / Consensus | n/a | n/a | n/a | 100.3% | 98.0% |
+
+*Source: views in `forecast.json` [A1_2][A6][C4][C15][E1][G1]. Ratios are the stored ratios, shown as percentages [C17].*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Figure 1 (continued) – Estimate comparison, adjusted EBITDA, FY2025A–FY2027E (US$ millions)**
+
+|  | FY2025A | 9M 2026A | Q4 2026E | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|
+| Bottom-up | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | 28.7 [C16] | 29.5 [C16_2] |
+| Top-down | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | n/a (no guidance) | n/a (no guidance) |
+| Calibrated top-down | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | n/a (no guidance range) | n/a (no guidance range) |
+| Consensus | n/a (reported actual) | n/a (reported actual) | n/a (no remainder view) | n/a (no EBITDA consensus) | n/a (no EBITDA consensus) |
+| Base | 28.1 [A3_2] | 21.8 [A6_2] | 6.9 [C10] | 28.7 [C10_2] | 29.5 [S7] |
+| Bottom-up / base | n/a | n/a | n/a | 100.0% | 100.0% |
+| Top-down / base | n/a | n/a | n/a | n/a | n/a |
+| Calibrated top-down / base | n/a | n/a | n/a | n/a | n/a |
+| Consensus / base | n/a | n/a | n/a | n/a | n/a |
+| Bottom-up / calibrated top-down | n/a | n/a | n/a | n/a | n/a |
+| Bottom-up / Consensus | n/a | n/a | n/a | n/a | n/a |
+
+*Source: views in `forecast.json` [A3_2][A6_2][C10][C16][S7][G1]. Ratios are the stored ratios, shown as percentages [C17_2].*
+
+</div>
+
+---
+
+## 2. Summary
 
 **FORECAST UPDATE**
 
-■ **We forecast FY2026E revenue of $52.0 million, up 3.1%, and FY2027E revenue of $59.7 million, up 15% [E1][C13].** Cipher gave no revenue or profit range for 2026 [G1]. The totals are the Yahoo consensus, converted from Canadian dollars at 1.3622 per U.S. dollar [E1][C3]. A pull on 29 October 2026 matches the 22 October figures, so the path is unchanged [E2]. The product lines, built on their own, land more than 10% short of those totals in the second half of 2026 and again in FY2027E, and are scaled up to consensus.
+■ **We forecast FY2026E revenue of $49.6, down 2%, because Natroba's Medicaid volume loss outweighs growth in Canada and licensing.** The total is the Yahoo revenue consensus converted at the 18 December 2026 spot rate. Nine-month 2026 revenue was $37.3, down 3% from a year earlier, and the fourth quarter adds an estimated $12.3. The views behind the total are in Estimate comparison.
 
-■ **Natroba is still the largest line, at $29.0 million in FY2026E, 3.4% below FY2025A [C6][S1].** U.S. product revenue was $30.0 million in FY2025A, 59% of sales [A2][C16]. The first half of 2026 was down 8.7%, and the second quarter was down 19%, on fewer Medicaid patients [A6][A10]. We treat that loss as ongoing. FY2027E Natroba of $32.7 million is only a low-single-digit recovery before the scale-up to consensus, for the Walmart stocking program and the direct-to-patient effort [S2][G2].
+■ **FY2027E revenue rises 6% to $52.3, led by the Canadian portfolio after its public drug-plan listings.** We hold Natroba flat before the lines are scaled to Consensus, and we grow the Canadian portfolio 10% before scaling, in its first full year of wider public coverage. Licensing eases 5% before scaling. The line builds are in the Forecast section.
 
-■ **The Canadian portfolio is the growth line: $19.3 million in FY2026E and $23.3 million in FY2027E [C6][S4].** It was $16.9 million in FY2025A, 34% of sales [A2][C16]. Epuris volume and mix carried the latest quarter, and management expects public-plan listings after the July letter of intent with the pan-Canadian Pharmaceutical Alliance [G3][A6].
+■ **Adjusted EBITDA is $28.7 in FY2026E, a 57.8% margin, and $29.5 in FY2027E, a 56.4% margin.** There is no EBITDA consensus, so EBITDA is gross profit on the Consensus revenue less cash operating cost at the third-quarter run rate, plus 3% in FY2027E. The margin eases in FY2027E as mix shifts toward the lower-margin Canadian portfolio and costs rise. The cost build is in Base case.
 
-■ **Adjusted EBITDA is $31.1 million in FY2026E (59.7% margin) and $36.5 million in FY2027E (61.1% margin) [C11][S7][C12].** There is no EBITDA consensus [E1]. We hold cash operating cost at the second-quarter run rate of $2.9 million, after stripping stock compensation and a one-time acquisition cost, and we add 3% in FY2027E [C2][S7]. Finagle values the shares at $10.08 in the base case, against a $9.65 price, with $8.92 in the bear case and $11.53 in the bull case [D12].
+■ **The valuation puts the base case at $9.99 a share (C$14.42), about 1% above the $9.85 price (C$14.21).** The valuation starts from the company's FY2025 adjusted EBITDA of $28.1, so its FY2026E and FY2027E EBITDA match the forecast. Tax losses of $135.6 keep cash tax at zero through FY2031E, with a partial $0.2 in FY2032E. Capital expenditure converges to $16.3 by FY2035E. The Valuation section sets out the inputs, the bridge and the year statement.
 
-Figure 1 shows a small revenue step in FY2026E and a wider one in FY2027E, with the margin still rising.
+Figure 2 shows revenue dipping in FY2026E and recovering part of that in FY2027E, with the EBITDA margin staying above 56%.
 
 <div class="fig" markdown="1">
 
-**Figure 1 – Financial summary**
+**Figure 2 – Financial summary, FY2024A–FY2027E (US$ millions)**
 
-| US$M | FY2024A | FY2025A | FY2026E | FY2027E |
+| US$ | FY2024A | FY2025A | FY2026E | FY2027E |
 |---|---:|---:|---:|---:|
-| Revenue | 33.4 | 50.5 | 52.0 | 59.7 |
-| Growth | — | 51.2% | 3.1% | 14.8% |
-| Gross margin | 72.2% | 80.1% | 81.2% | 80.8% |
-| Adj. EBITDA | 15.7 | 28.1 | 31.1 | 36.5 |
-| EBITDA growth | — | 78.9% | 10.7% | 17.4% |
-| EBITDA margin | 47.0% | 55.6% | 59.7% | 61.1% |
+| Revenue | 33.4 [A1] | 50.5 [A1_2] | 49.6 [E1] | 52.3 [E1_2] |
+| Growth | — | +51.2% [C2_4] | −1.8% [C12] | +5.6% [C12] |
+| Gross margin | 72.2% [C8] | 80.1% [C8_2] | 81.4% [C9] | 81.0% [C9_2] |
+| Adjusted EBITDA | 15.7 [A3] | 28.1 [A3_2] | 28.7 [C10_2] | 29.5 [S7] |
+| EBITDA growth | — | +78.9% [C2_5] | +2.1% [C12_2] | +3.0% [C12_2] |
+| EBITDA margin | 47.0% [C11] | 55.6% [C11] | 57.8% [C11] | 56.4% [C11_2] |
 
-*Source: 2025 annual report and Q2 2026 report [A1][A3][A4][A5]; consensus [E1]; our estimates [C9][C10][C11][C12][C13][S7]. May not sum due to rounding.*
+*Source: annual report and Q3 2026 report [A1][A3][A6]; Consensus [E1]; our estimates [C9][C10_2][S7][C11][C12]. May not sum due to rounding.*
 
 </div>
 
-## 2. Business Description and Reporting Lines
+---
 
-Cipher is a specialty pharmaceutical company. It acquires products, takes them through development and approval, and sells them in Canada, the United States and South America [D11]. It reports one segment and breaks revenue into geography and type [A2]. We use three lines that add to the total: Natroba in the United States, the Canadian product portfolio, and U.S. licensing.
+## 3. Business Description and Reporting Lines
 
-- **Natroba (U.S. product).** Spinosad, and its authorized generic, for head lice and scabies. Cipher bought the product from ParaPRO in July 2024 and sells it through its own U.S. channel [D13][A2]. Revenue is product sales, not a royalty.
-- **Canadian product portfolio.** Epuris (isotretinoin) is the lead product, with Actikerall, Brinavess, Aggrastat, Vaniqa and Durela [A2]. Cipher sells these itself in Canada. Epuris is priced in Canadian dollars [S3].
-- **U.S. licensing.** Royalties and product shipments on Absorica and Lipofen. Cipher keeps half of licensing revenue on the products covered by the Galephar agreement and pays the other half to Galephar, which reduces reported licensing revenue [D2].
+Cipher is a specialty pharmaceutical company that acquires or licenses approved or near-approval products and sells them in Canada and the United States [D1]. It reports one segment and discloses revenue by geography and type [A2]. We use three lines that add to total revenue: Natroba in the United States, the Canadian product portfolio, and U.S. licensing.
 
-Figure 2 shows that Natroba was more than half of FY2025A revenue.
+Natroba (U.S. product) is spinosad, with its authorized generic, for head lice and scabies. Cipher sells it through its own U.S. sales force, so the revenue is product sales [A2][A25]. It was 59.4% of FY2025A revenue [A2][C18]. The Canadian product portfolio is led by Epuris (isotretinoin), with Actikerall, Brinavess, Aggrastat, Vaniqa and Durela, sold directly in Canada [A2]. It was 33.5% of FY2025A revenue [A2][C18]. U.S. licensing is royalties and product supply on Absorica and Lipofen, earned from partners [A2][G4]. It was 7.0% of FY2025A revenue [A2][C18].
+
+Two products are not yet in revenue. Health Canada approved Natroba for head lice and scabies on 10 December 2026, and Cipher plans to use its existing Canadian infrastructure to sell it [G5]. No launch date or amount was given, so no Natroba Canada revenue is in FY2026E, FY2027E or the FY2028E growth build; when launched it will sit in the Canadian portfolio line [G5][S9]. Piclidenoson (CF-101), licensed from Can-Fite for Canada, is in a Phase III psoriasis study whose interim enrolment was completed in July 2026 [D2]. Cipher owes up to CDN$1.0 in milestones on it, which is on the balance-sheet schedule in the Valuation section [A27].
+
+---
+
+## 4. Management
+
+Craig Mull has been interim chief executive officer since 29 July 2019 and is also chair of the board [D13]. Before Cipher he was director of corporate development, vice president and chief operating officer of CML Healthcare from 1989 to 2004, and earlier a sales and marketing manager at Baxter [D13]. He founded The Typhon Group, a real estate developer [D13]. He controls 10,471,099 shares, 41.4% of the shares outstanding as of March 2026 [D13]. He takes no cash salary as interim chief executive and is paid in shares, plus directors' fees as chair [D2]. The interim title has lasted more than seven years, which is a governance point rather than a forecast input [D13].
+
+The capital-allocation record is the Natroba purchase, rapid debt repayment and buybacks. Cipher drew $40.0 on its revolver for Natroba in July 2024 and had repaid all of it by 30 March 2026 [D2][A23]. It spent $2.1 on share repurchases in the first nine months of 2026 [A21]. A new issuer bid approved on 1 May 2026 allows purchases of up to 1,490,343 shares through 4 May 2027 [D2]. In the second quarter of 2026 the company stopped an acquisition process that did not materialize [G6]. The record on a further large deal is still open.
+
+---
+
+## 5. Key Developments
+
+Figure 3 lists the events since the Natroba purchase. The ones that move the forecast are the Medicaid-driven Natroba decline, the Epuris public listings, and the higher third-quarter cost base.
 
 <div class="fig" markdown="1">
 
-**Figure 2 – Revenue by line, FY2025A**
+**Figure 3 – Recent events, 26 July 2024–19 December 2026**
 
-| Line | US$M | Share |
-|---|---:|---:|
-| Natroba (U.S. product) | 30.0 | 59.4% |
-| Canadian product portfolio | 16.9 | 33.5% |
-| Licensing (U.S.) | 3.6 | 7.0% |
-| **Total** | **50.5** | **100%** |
+| Date | Event | Forecast relevance |
+|---|---|---|
+| 26 Jul 2024 | Natroba acquired from ParaPRO; $40.0 drawn on the revolver [D2] | Natroba became the largest line [A2] |
+| 30 Mar 2026 | Final $5.0 of the revolver repaid; balance nil since [A23] | Debt-free balance sheet [A23] |
+| 1 May 2026 | New issuer bid, up to 1,490,343 shares to 4 May 2027 [D2] | Buybacks are not modelled [D14] |
+| 6 Jul 2026 | Letter of intent with the pan-Canadian Pharmaceutical Alliance for Epuris [S2] | Led to the public listings [S2] |
+| Jul 2026 | Can-Fite completed interim enrolment in the Piclidenoson Phase III study [D2] | Milestones of CDN$1.0 on the schedule [A27] |
+| 12 Aug 2026 | Q2 2026: acquisition process did not materialize [G6] | No acquired EBITDA in the window [S10] |
+| 17 Aug–1 Oct 2026 | Epuris listed by public plans in B.C., Quebec and Alberta [S2] | Canadian growth in Q4 2026E and FY2027E [S2][S5] |
+| 1 Sep 2026 | Court confirmed the Sun arbitration award [D2] | Award income excluded from adjusted EBITDA [A24] |
+| 12 Nov 2026 | Q3 2026: revenue $12.7; adjusted EBITDA $7.2; Natroba −12% [A7][A11][A25] | Nine-month base for the forecast [A5][A6] |
+| Oct 2026 | Sun award payment of $5.7 received; cash about $20.0 [A22] | Not in year-0 cash, which is FY2025A [A16] |
+| 10 Dec 2026 | Health Canada approved Natroba for head lice and scabies [G5] | No launch date or amount; no dollars added [G5] |
+| 19 Dec 2026 | Yahoo revenue Consensus pulled; spot USD/CAD 1.4426 [E1][C1] | Revenue base for FY2026E and FY2027E [E1] |
 
-*Source: 2025 annual report, segment note [A2][C16]. May not sum due to rounding.*
-
-</div>
-
-## 3. Management
-
-Craig Mull has been interim chief executive and chair since 29 July 2019, when he replaced Robert Tessarolo [D9][D7]. The company said then that it had started a search for a permanent chief executive [D9]. He is still interim [D2]. Before Cipher he was chief operating officer, vice president and director of corporate development at CML Healthcare from 1989 to 2004, and a sales and marketing manager at Baxter [D7]. He founded Typhon Group, a Toronto-area real estate developer, and holds an HBA from Ivey [D7][D8].
-
-As of 2 May 2025 he controlled 10,384,697 common shares, 40.5% of the 25,622,940 shares then outstanding (derived) [D7][C15]. He takes no cash salary as interim chief executive. He is paid in shares for that role and in cash directors' fees as chair [D2].
-
-The capital-allocation record we can see is the Natroba purchase, the debt paydown, and the buyback. Cipher drew $40 million in July 2024 to fund Natroba and had repaid all of it by 30 June 2026, including $5 million on 30 March 2026 [D2]. The prior normal-course issuer bid bought 532,940 shares for $5.4 million [D3]. A new bid, approved 1 May 2026, allows purchases of up to 1,490,343 shares through 4 May 2027. None were bought in the first half of 2026 [D2]. In the second quarter the company walked away from an acquisition it described as advanced [G5]. The record on a second large deal is still open.
-
-## 4. Key Developments
-
-The items that change the next two years are the Medicaid volume loss, the Epuris public-plan letter, the confirmed Sun award, and a balance sheet with no drawn debt. Figure 3 lists them.
-
-<div class="fig" markdown="1">
-
-**Figure 3 – Key developments**
-
-| Date | Event |
-|---|---|
-| 26 Jul 2024 | Natroba acquired from ParaPRO; $40 million drawn on the credit facility [D13][D2] |
-| 28 Jan 2026 | Health Canada accepted the Natroba new drug submission for review [D2] |
-| 30 Mar 2026 | Final $5 million of the revolver repaid [D2] |
-| 1 May 2026 | New issuer bid: up to 1,490,343 shares through 4 May 2027 [D2] |
-| 6 Jul 2026 | Letter of intent with the pan-Canadian Pharmaceutical Alliance for Epuris [D3][G3] |
-| 12 Aug 2026 | Q2: revenue $12.1 million, down 10%; adjusted EBITDA $6.8 million [D3][A7] |
-| 12 Aug 2026 | Acquisition process abandoned; other targets still being assessed [G5] |
-| 1 Sep 2026 | New York court confirmed the Sun arbitration award [D11] |
-| 21 Sep 2026 | Rajiv De Silva appointed to the board [D10] |
-
-*Source: company filings and releases [D2][D3][D10][D11][D13][G5].*
+*Source: dates and facts as tagged in the table.*
 
 </div>
 
-What matters for the forecast is the Medicaid loss, which we treat as permanent, and the Epuris listings, which we treat as the source of Canadian growth [A10][G3]. The Sun award is not in the numbers. The court confirmed compensatory damages of CAD 4.242 million, a 15% royalty on Absorica LD net sales in Canada from 1 January 2026 through 31 December 2040, and a portion of legal costs, plus 9% interest [D11]. At 30 June 2026 Cipher still carried the award as a contingent asset and recognized nothing [D2]. Absorica LD sales in Canada are not disclosed, so we do not phase the royalty. Health Canada's review of Natroba for Canada is also unweighted: acceptance for review is not an approval [D2].
+The third-quarter Natroba decline of 12% came from fewer Medicaid-covered lives [A25]. Management expects its awareness campaigns and wider retail availability to keep gaining traction [G2]. The Walmart stocking program in the third quarter helped the 14% sequential rise, but management declined to size it [G7]. In Canada, public drug plans in British Columbia, Quebec and Alberta listed Epuris between August and October 2026 [S2][G3].
 
-## 5. Business Drivers by Line
+The catalysts ahead are fourth-quarter and full-year 2026 results in March 2027, the start of U.S. Medicaid work requirements on 1 January 2027, the Piclidenoson interim analysis expected in the first quarter of 2027, and the timing of a Natroba Canada launch [S12][G5]. The Sun award also carries a 15% royalty on Absorica LD sales in Canada, which Cipher has not recognized because it cannot yet estimate it [A26].
 
-**Natroba (59% of FY2025A).** This line is volume. The company attributes the 2026 decline to fewer patients covered by Medicaid, not to a price cut [A10]. Gross margin on the line was 86% for the first half and 84% in the second quarter [A9]. Management said expectations for the product have not changed and that performance should improve as the Walmart stocking program and a direct-to-patient channel take effect [G2]. No dollar cost for those programs was given. We do not rebound the second half to flat. We carry the first-half decline of 8.7% into the second half, and we allow only a low-single-digit recovery in FY2027E before scaling to consensus [S1][S2].
+---
 
-**Canadian portfolio (34%).** The driver is Epuris volume and mix. Market share of Epuris was 47.1% at 30 June 2026, down from 51.3%, but management said share had increased through the year to date [G3]. The second quarter grew 11.8% [S3]. Product-listing agreements were expected within 30 to 60 days of the 12 August call [G3]. We have no later filing that says they are signed. We hold the latest growth rate into the second half and use a 10% step in FY2027E for a first full year of broader public coverage [S3][S4]. The price is in Canadian dollars, and we assume the exchange rate stays at the rate used to convert consensus [S3][C3].
-
-**U.S. licensing (7%).** Shipments to partners move around from quarter to quarter [G4]. The first half was up 2%, so we treat the second-quarter dip as timing and hold the second half flat at last year's second half [S5][A6]. FY2027E is down 10% before scaling, because Absorica's competitive position has already cut volumes and its market share was 3.4% [S6]. The Galephar split is already inside reported licensing revenue [D2].
-
-## 6. Risks
-
-**Medicaid volume.** Natroba's 2026 decline is a coverage loss, not a one-quarter shipment delay [A10]. If the covered population keeps shrinking, the low-single-digit FY2027E recovery does not happen. Natroba is 59% of FY2025A revenue [C16].
-
-**Public-plan timing.** The Canadian step-up depends on provinces listing Epuris. The letter of intent does not force a province to list, and each plan can add conditions [D2]. A delay pushes the FY2027E Canadian number back toward the FY2026E run rate.
-
-**Consensus gap.** The lines do not earn the consensus total on their own commentary. More than 10% of FY2026E second-half revenue, and a larger share of FY2027E, is the scale-up to the Street rather than a driver we can name [E1]. If the Street is high, both years are high.
-
-**Sun award and Natroba in Canada.** The confirmed damages and the Absorica LD royalty are upside we do not model [D11]. So is a Health Canada approval of Natroba, which is only at the review stage [D2]. Either could lift revenue without a change in the U.S. Medicaid trend.
-
-**Industry and regulatory.** Dermatitis and lice products face generic and branded competitors, and Absorica already shows that in a 3.4% share [S6]. Canadian public prices and U.S. Medicaid coverage are set outside the company. A minimum purchase of Natroba active ingredient is about $1.6 million in 2026 and about $2.5 million in 2027 [D2]. That is a cash commitment, not a revenue guarantee.
-
-## 7. Forecast
+## 6. Forecast
 
 ### How the evidence becomes the numbers
 
-Cipher published no range, so there is no placement inside a guide [G1]. Yahoo's revenue consensus is the total for both years [E1]. It was checked again on 29 October 2026 and had not moved [E2]. There is no EBITDA estimate, so EBITDA is built from gross margin and the cash cost of the latest quarter [C2][C11]. Figure 4 maps each piece of evidence to the assumption it sets.
+The base follows reported results through the third quarter of 2026 and anchors the totals to Consensus revenue, as Figure 1 shows. Figure 4 sets out the judgments that move the base-case numbers. Arbitration income and recoveries of 4.5 in the first nine months are excluded from adjusted EBITDA by the company and are not in the run rate [A24]. Acquisition costs of 0.3 over the same period are treated as one-time, and no integration costs remain, because no deal closed [A24][G6]. The incremental margin and next-period growth are judgments on the nine-quarter history and management commentary [S8][S9].
 
 <div class="fig" markdown="1">
 
-**Figure 4 – Evidence → assumption → forecast impact**
+**Figure 4 – Evidence, judgements, and forecast impact**
 
-| Evidence | Assumption | Effect |
+| Development, driver or risk | Judgment | Effect on the base case |
 |---|---|---|
-| No 2026 range [G1] | Totals equal consensus [E1] | FY2026E revenue $52.0 million; FY2027E $59.7 million |
-| Consensus re-pull [E2] | Path unchanged | No revision on 29 October 2026 |
-| Medicaid patient loss [A10] | Second-half Natroba does not rebound [S1] | Natroba FY2026E $29.0 million, below FY2025A |
-| Walmart and direct-to-patient, no dollars [G2] | Low-single-digit Natroba recovery in FY2027E [S2] | Natroba FY2027E $32.7 million after scaling |
-| pCPA letter; listings expected [G3] | Canada holds the latest growth, then steps up [S3][S4] | Canada $19.3 million, then $23.3 million |
-| Partner shipments vary [G4]; Absorica share 3.4% [S6] | Licensing flat, then lower [S5][S6] | Licensing about $3.8 million in both years |
-| Line build short of consensus [E1] | Lines scaled up to the Street | Allocates a total the lines did not earn |
-| Q2 cash cost $2.9 million [C2] | Cost flat in FY2026E, plus 3% in FY2027E [S7] | EBITDA $31.1 million, then $36.5 million |
-| Sun award confirmed, sales not disclosed [D11] | Left out of revenue | Upside not in the path |
-| Deal did not close [G5] | Organic path; no future deal [S10] | No acquired EBITDA in the growth rates |
+| Natroba down 9.8% in 9M 2026 on Medicaid covered lives [A5][A25] | Treat the loss as structural; Q4 at the nine-month rate; FY2027E flat before scaling [S1][S4] | Natroba $27.0 in FY2026E and $27.6 in FY2027E [C6][S4] |
+| Q3 sequential Natroba rise includes unquantified Walmart stocking [G7] | Do not extrapolate the sequential rise [S1][S4] | No rebound in Q4 2026E [S1] |
+| Epuris public listings, Aug–Oct 2026 [S2][G3] | Canada +9% in Q4 and +10% in FY2027E before scaling [S2][S5] | Canada $18.0 in FY2026E and $20.2 in FY2027E [C6_2][S5] |
+| Licensing up 17% in 9M 2026 on partner shipments [A5][G4] | Q4 at the 2026 quarterly average; FY2027E −5% before scaling [S3][S6] | Licensing $4.6 in FY2026E and $4.5 in FY2027E [C6_3][S6] |
+| Yahoo Consensus in CAD; CAD weaker than in FY2025 [E1][C1] | Convert at spot 1.4426 [C1] | Revenue $49.6 in FY2026E and $52.3 in FY2027E [E1] |
+| Q3 cash operating cost $3.1, above the first-half average [C5][A12] | Hold the Q3 run rate; +3% in FY2027E [S7] | Adjusted EBITDA $28.7 and $29.5 [C10_2][S7] |
+| Arbitration recoveries and acquisition costs [A24] | Exclude from the run rate; acquisition costs one-time [A24] | No one-time items in forecast EBITDA [A24] |
+| Natroba Canada approved, no launch date [G5] | No dollars added [S9] | FY2028E growth 1.9% [S9] |
 
-*Source: filings, the Q2 call, consensus and our estimates [G1][G2][G3][G5][A10][E1][E2][S1][S7][S10][D11][C2].*
+*Source: as tagged in the table.*
+
+</div>
+
+### Natroba (U.S. product)
+
+The cause is a change already in the run rate: Natroba revenue fell 9.8% in the first nine months of 2026, and 12% in the third quarter, on lower sales to Medicaid-covered patients [A5][A25]. We treat that loss as structural [S1]. The fourth quarter is set at the fourth quarter of 2025 less the nine-month decline, which gives $6.6 after scaling to Consensus [S1][C14]. We do not extrapolate the third-quarter sequential rise, because the Walmart stocking share of it is undisclosed [G7].
+
+For FY2027E we hold Natroba flat before scaling, which balances continued Medicaid pressure against commercial initiatives that management expects to gain traction [S4][G2]. After scaling to Consensus, FY2026E is $27.0, down 10%, and FY2027E is $27.6, up 2% [C6][S4][C18]. The line gross margin is held at the nine-month 2026 level of 86% [A13].
+
+<div class="fig" markdown="1">
+
+**Natroba (U.S. product), base case (US$ millions)**
+
+|  | FY2024A | FY2025A | 9M 2026A | Q4 2026E | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|---:|
+| Revenue | 11.9 [A2] | 30.0 [A2_2] | 20.3 [A5] | 6.6 [S1] | 27.0 [C6] | 27.6 [S4] |
+| Growth | — | +151.0% [C2] | — | — | −10.1% [C18] | +2.4% [C18] |
+| Share of revenue | 35.8% [C18] | 59.4% [C18] | 54.5% [C18] | — | 54.4% [C18] | 52.7% [C18] |
+| Gross margin used, Q4 2026E and FY2027E | — | — | — | — | 86.0% [A13] | 86.0% [A13] |
+
+*Source: segment notes [A2][A5]; our estimates [S1][S4][C6][C18][A13]. May not sum due to rounding.*
+
+</div>
+
+### Canadian product portfolio
+
+The cause is a dated sequence of events: public drug plans in British Columbia (17 August), Quebec (27 August) and Alberta (1 October 2026) listed Epuris, after a July letter of intent with the pan-Canadian Pharmaceutical Alliance [S2][G3]. Nine-month 2026 revenue rose 6% [A5]. Management expects the wider access to support further growth [G3].
+
+We grow the fourth quarter 9% on the fourth quarter of 2025, about the third-quarter rate, and FY2027E 10% before scaling, for the first full year of wider public coverage [S2][S5]. After scaling, FY2026E is $18.0, up 6%, and FY2027E is $20.2, up 13% [C6_2][S5][C18]. The line gross margin is held at 71% [A13_2]. Natroba Canada, approved on 10 December 2026, would sit in this line but carries no dollars in the forecast [G5].
+
+<div class="fig" markdown="1">
+
+**Canadian product portfolio, base case (US$ millions)**
+
+|  | FY2024A | FY2025A | 9M 2026A | Q4 2026E | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|---:|
+| Revenue | 14.8 [A2_3] | 16.9 [A2_4] | 13.5 [A5_2] | 4.5 [S2] | 18.0 [C6_2] | 20.2 [S5] |
+| Growth | — | +14.3% [C2] | — | — | +6.2% [C18] | +12.6% [C18] |
+| Share of revenue | 44.3% [C18] | 33.5% [C18] | 36.1% [C18] | — | 36.2% [C18] | 38.7% [C18] |
+| Gross margin used, Q4 2026E and FY2027E | — | — | — | — | 71.0% [A13_2] | 71.0% [A13_2] |
+
+*Source: segment notes [A2][A5]; listings [S2][G3]; our estimates [S2][S5][C6_2][C18][A13_2]. May not sum due to rounding.*
+
+</div>
+
+### Licensing (U.S.)
+
+The cause is a change in the run rate: nine-month 2026 licensing revenue rose 17%, mainly on higher product shipments to partners, partly offset by lower royalties [A5][G4]. Shipments vary from period to period [G4].
+
+We set the fourth quarter at the nine-month 2026 quarterly average [S3]. We lower FY2027E 5% before scaling, because the Absorica portfolio faces competition and lower net selling prices [S6]. After scaling, FY2026E is $4.6, up 31%, and FY2027E is $4.5, down 3% [C6_3][S6][C18]. The residual line gross margin is 95.1% [C7].
+
+<div class="fig" markdown="1">
+
+**Licensing (U.S.), base case (US$ millions)**
+
+|  | FY2024A | FY2025A | 9M 2026A | Q4 2026E | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|---:|
+| Revenue | 6.6 [A2_5] | 3.6 [A2_6] | 3.5 [A5_3] | 1.1 [S3] | 4.6 [C6_3] | 4.5 [S6] |
+| Growth | — | −46.3% [C2] | — | — | +30.6% [C18] | −2.8% [C18] |
+| Share of revenue | 19.9% [C18] | 7.0% [C18] | 9.4% [C18] | — | 9.4% [C18] | 8.6% [C18] |
+| Gross margin used, Q4 2026E and FY2027E | — | — | — | — | 95.1% [C7] | 95.1% [C7] |
+
+*Source: segment notes [A2][A5]; licensing commentary [G4]; our estimates [S3][S6][C6_3][C18][C7]. May not sum due to rounding.*
 
 </div>
 
 ### Base case
 
-Gross margin stays at the first-half line rates: 86% for Natroba and 71% for Canada [A9]. Licensing is the residual, 96% [C8]. The group margin moves only with mix. Cash operating cost is second-quarter selling, general and administrative expense of $3.439 million, minus stock compensation of $0.323 million and acquisition costs of $0.259 million, or $2.857 million [C2][A8]. Research and development was nil, and amortization sits below gross profit [A8]. That cost reconciles to reported second-quarter adjusted EBITDA [A7][C2]. No cost was announced for the new U.S. commercial programs, so none is added. Figure 5 is the base path.
+Figure 5 puts the three lines together. The unscaled line build is within 2% of Consensus in both years, so the scaling to Consensus is small: the fourth-quarter lines are scaled by 0.987 and the FY2027E lines by 1.020 [C14][C15].
+
+Natroba Canada falls after the explicit window only if it launches in 2027 or later, and no launch date was given [G5]. It was considered for the FY2028E growth build and did not move next-period growth, which stays 1.9% [S9]. It did not move the incremental margin either [S8].
 
 <div class="fig" markdown="1">
 
-**Figure 5 – Base case by line**
+**Figure 5 – Base case by line, FY2024A–FY2027E (US$ millions)**
 
-| US$M | FY2024A | FY2025A | H1 2026A | H2 2026E | FY2026E | FY2027E |
+|  | FY2024A | FY2025A | 9M 2026A | Q4 2026E | FY2026E | FY2027E |
 |---|---:|---:|---:|---:|---:|---:|
-| Natroba (U.S.) | 12.0 | 30.0 | 13.2 | 15.8 | 29.0 | 32.7 |
-| Canadian portfolio | 14.8 | 16.9 | 9.1 | 10.2 | 19.3 | 23.3 |
-| Licensing (U.S.) | 6.6 | 3.6 | 2.3 | 1.5 | 3.8 | 3.8 |
-| **Revenue** | **33.4** | **50.5** | **24.6** | **27.4** | **52.0** | **59.7** |
-| Growth | — | 51.2% | — | — | 3.1% | 14.8% |
-| Gross margin | 72.2% | 80.1% | 81.4% | — | 81.2% | 80.8% |
-| **Adj. EBITDA** | **15.7** | **28.1** | **14.6** | **16.5** | **31.1** | **36.5** |
-| EBITDA margin | 47.0% | 55.6% | 59.2% | — | 59.7% | 61.1% |
+| Natroba (U.S. product) | 11.9 [A2] | 30.0 [A2_2] | 20.3 [A5] | 6.6 [S1] | 27.0 [C6] | 27.6 [S4] |
+| Canadian product portfolio | 14.8 [A2_3] | 16.9 [A2_4] | 13.5 [A5_2] | 4.5 [S2] | 18.0 [C6_2] | 20.2 [S5] |
+| Licensing (U.S.) | 6.6 [A2_5] | 3.6 [A2_6] | 3.5 [A5_3] | 1.1 [S3] | 4.6 [C6_3] | 4.5 [S6] |
+| **Revenue** | **33.4 [A1]** | **50.5 [A1_2]** | **37.3 [A6]** | **12.3 [C4]** | **49.6 [E1]** | **52.3 [E1_2]** |
+| Growth | — | +51.2% | — | — | −1.8% | +5.6% |
+| Gross margin | 72.2% [C8] | 80.1% [C8_2] | 81.4% [C8_3] | — | 81.4% [C9] | 81.0% [C9_2] |
+| **Adjusted EBITDA** | **15.7 [A3]** | **28.1 [A3_2]** | **21.8 [A6_2]** | **6.9 [C10]** | **28.7 [C10_2]** | **29.5 [S7]** |
+| EBITDA margin | 47.0% | 55.6% | 58.5% | 55.9% | 57.8% | 56.4% |
 
-*Source: annual report and Q2 report [A1][A2][A4][A5][A6][A7]; consensus [E1]; our estimates [S1][S3][S5][C6][C10][C11][C12]. May not sum due to rounding.*
+*Source: segment notes [A2][A5]; reported totals [A1][A3][A6]; Consensus [E1]; our estimates [S1]–[S7][C6][C10]. May not sum due to rounding.*
 
 </div>
 
-## 8. Valuation
-
-Finagle values the shares at $10.08 in the base case [D12]. The bear case is $8.92 and the bull case is $11.53 [D12]. The dividend-discount value equals the free-cash-flow value in each case, $10.08, $8.92 and $11.53 [D12]. No prompt input was stated. The request's `prompt_inputs` list is empty, and `post_finagle` is null, so there is no adjusted value [D12].
-
-Finagle filled these leaves as assumptions: `baseline.nol`, `baseline.noa`, `rates.re`, `rates.gt`, `rates.roict`, `rates.t`, `rates.rd`, `forecast.dwc.mode`, `debt.mode`, `debt.leverage`, `debt.start_year`, `distribution.mode` [D12]. The horizon is 10 years [D12]. There are no sanity flags [D12]. Validation warnings, in the result's own words: for the base case, "average EBITDA growth is 14.1% and there are no acquisitions. If that growth includes acquired EBITDA, use an organic path and book the purchase price with acquisitions, or MnA stays zero" and "forecast evidence mentions acquisitions but the case has none, so MnA stays zero" [D12]. The bear case has only the second of those [D12]. The bull case repeats the second, and says "average EBITDA growth is 25.0% and there are no acquisitions. If that growth includes acquired EBITDA, use an organic path and book the purchase price with acquisitions, or MnA stays zero" [D12]. The acquisition wording is the disclosure that the process did not close [G5]. MnA in the statement is zero [D12].
-
-Fetched market inputs, all from Yahoo on 29 October 2026: price US$9.65, a risk-free rate of 5.045%, and 25.415 million shares [D12]. The unrounded price is 13.5 Canadian dollars times 0.714745 [D12]. Finagle commit `f00ccb27943c7e5d4fd8f4b4d41352060acbe216`. The run was at 5:50 p.m. Toronto time on 29 October 2026 [D12].
-
-**Method.** Finagle discounts free cash flow to equity at the cost of equity. It takes the explicit revenue and EBITDA growth as given for two years (FY2026E and FY2027E), then extends that path for eight further years, through FY2035E, using the ending margin, the incremental margin and the following year's sales growth, fading toward terminal growth [D12]. The terminal value uses the free cash flow of the year after FY2035E [D12]. Terminal growth is Finagle's default, equal to the 10-year yield. We did not set it. Free cash flow to equity is positive in every year of all three cases, so the result has no negative-cash-flow year [D12].
-
-Figure 7 is the inputs behind the three values. The same market inputs and defaults apply to all three cases. The operating leaves differ.
+Figure 6 bridges gross profit to adjusted EBITDA. FY2026E cash operating cost is the nine-month actual plus one quarter at the third-quarter run rate of $3.1 [C5][C10]. FY2027E is four quarters at that run rate plus 3% [S7]. The third-quarter run rate is above the first-half average because selling and marketing rose for Natroba awareness and Epuris coverage [A12][S7]. No launch cost is added for Natroba Canada [S7][G5].
 
 <div class="fig" markdown="1">
 
-**Figure 7 – Valuation inputs**
+**Figure 6 – Cash operating cost and margin bridge, base case, FY2024A–FY2027E (US$ millions)**
 
-| Input | Base | Bear | Bull | Where it came from |
-|---|---:|---:|---:|---|
-| Cost of equity | 10.5% | 10.5% | 10.5% | Finagle default: 5.5 points over the 10-year yield [D12] |
-| Cost of debt | 21.2% | 21.2% | 21.2% | Finagle assumption: year-0 interest divided by year-0 debt [D12] |
-| Tax rate | 21% | 21% | 21% | Finagle assumption: US federal statutory rate [D12] |
-| Terminal growth | 5.0% | 5.0% | 5.0% | Finagle default: the 10-year yield [D12] |
-| Shares (millions) | 25.4 | 25.4 | 25.4 | Yahoo, fetched [D12] |
-| Price (US$) | 9.65 | 9.65 | 9.65 | Yahoo previous close, converted [D12] |
-| Year-0 debt | 5.5 | 5.5 | 5.5 | Yahoo Total Debt [D12] |
-| Year-0 cash | 7.5 | 7.5 | 7.5 | Yahoo [D12] |
-| Ending margin (me) | 61.1% | 56.9% | 63.9% | Forecast file [C14] |
-| Incremental margin (mc) | 70.9% | 68.1% | 72.4% | Forecast judgment [S8] |
-| Next sales growth | 5.0% | 5.0% | 5.0% | Forecast judgment [S9] |
-| Terminal WACC | 10.7% | 10.7% | 10.7% | Finagle output [D12] |
-| Value per share | 10.08 | 8.92 | 11.53 | Finagle output [D12] |
-
-*Source: `valuation_result_v01.json` [D12]; forecast leaves [C14][S8][S9]. Full precision is in Appendix B.*
-
-</div>
-
-The ending margin is FY2027E adjusted EBITDA divided by FY2027E revenue [C14]. The incremental margin is the average of that ending margin and the FY2027E gross margin [S8]. The next sales growth, 5%, is a judgment that coverage gains and the Natroba channel work support mid-single-digit growth after FY2027E, and that the FY2027E growth rate itself is flattered by the scale-up to consensus [S9]. Cost of equity, terminal growth and the 15% terminal return on capital are Finagle defaults, not choices in the forecast file [D12]. Because no debt policy was stated, Finagle set debt to a target of year-0 debt over year-0 EBITDA, 0.21x, from the first forecast year [D12]. The Q2 report shows the revolver at $5.0 million on 31 December 2025 and at zero on 30 June 2026 [D2]. Yahoo's year-0 debt is $5.5 million [D12]. Year-0 interest is $1.2 million, Yahoo's net interest income with the sign flipped, which matches the annual report's interest expense (income) of $1.165 million [D12][D1]. Divided by year-0 debt, that is the 21.2% cost of debt [D12].
-
-Figure 8 splits the equity value into the forecast years and the terminal value. The split is our arithmetic on Finagle's cash flows and is marked derived [C17]. The value per share is Finagle's, not ours [D12].
-
-<div class="fig" markdown="1">
-
-**Figure 8 – Value bridge**
-
-| US$M, except per share | Base | Bear | Bull |
-|---|---:|---:|---:|
-| PV of FY2026E–FY2035E free cash flow to equity (derived) | 119 | 109 | 131 |
-| PV of terminal value (derived) | 129 | 110 | 154 |
-| Terminal share of equity (derived) | 52% | 50% | 54% |
-| Equity value | 249 | 219 | 286 |
-| Firm value | 254 | 225 | 291 |
-| Year-0 debt | 5.5 | 5.5 | 5.5 |
-| Year-0 cash | 7.5 | 7.5 | 7.5 |
-| Value per share (US$) | 10.08 | 8.92 | 11.53 |
-| Price (US$) | 9.65 | 9.65 | 9.65 |
-| Vs. price (derived) | +4.5% | −7.6% | +20% |
-
-*Source: `valuation_result_v01.json` [D12]; bridge split [C17]. May not sum due to rounding. Firm value minus debt plus cash is not equal to equity value; the two are discounted on different rates [D12].*
-
-</div>
-
-About half of base equity value is the terminal value [C17]. Figure 9 is Finagle's base-case statement. The value per share in FY2025A, $10.08, is the result. Later years in that row are Finagle's rolled value, not a second target [D12]. Cash taxes flip from a $10.2 million benefit in FY2025A to an expense from FY2026E, because the model applies the 21% rate after year 0 [D12]. The cash row keeps rising after FY2025A while Finagle's balance-sheet cash goes to zero; the dividend row is the payout [D12].
-
-<div class="fig tight" markdown="1">
-
-**Figure 9 – Finagle valuation table, base case, FY2025A–FY2030E**
-
-CPH.TO. Price US$9.65. Shares 25.4 million. Cost of equity 10.5%. Cost of debt 21.2%. Tax rate 21%. Terminal growth 5.0% [D12].
-
-| US$M | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E |
-|---|---:|---:|---:|---:|---:|---:|
-| Revenue | 50.5 | 52.0 | 59.7 | 62.7 | 65.8 | 69.1 |
-| EBITDA | 25.8 | 28.6 | 33.6 | 35.7 | 37.9 | 40.3 |
-| Stock comp | 1.7 | 1.9 | 2.3 | 2.4 | 2.6 | 2.7 |
-| Interest | 1.2 | 1.2 | 1.3 | 1.5 | 1.6 | 1.7 |
-| Pre-tax income | 15.7 | 18.1 | 21.5 | 22.8 | 24.3 | 25.9 |
-| NOL | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Cash taxes | −10.2 | 3.8 | 4.5 | 4.8 | 5.1 | 5.4 |
-| Capex | 0.2 | 1.1 | 5.7 | 7.5 | 9.3 | 11.3 |
-| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Working capital | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Debt change | 0.0 | 0.6 | 1.1 | 0.5 | 0.5 | 0.5 |
-| FCF | 32.9 | 20.6 | 19.8 | 19.5 | 19.3 | 19.1 |
-| FCFE | 32.9 | 21.2 | 20.9 | 20.0 | 19.8 | 19.6 |
-| FCFF | 33.8 | 21.5 | 20.9 | 20.7 | 20.6 | 20.5 |
-| Firm value | 254 | 260 | 267 | 275 | 283 | 293 |
-| Debt | 5.5 | 6.1 | 7.2 | 7.6 | 8.1 | 8.6 |
-| EV | 254 | 260 | 267 | 275 | 283 | 293 |
-| Equity | 249 | 254 | 260 | 267 | 275 | 285 |
-| Cash | 7.5 | 28.7 | 49.6 | 69.6 | 89.4 | 109 |
-| Dividend per share (US$) | 1.29 | 0.83 | 0.82 | 0.79 | 0.78 | 0.77 |
-| WACC | 10.7% | 10.7% | 10.7% | 10.7% | 10.7% | 10.7% |
-| Value per share (US$) | 10.08 | 9.98 | 10.21 | 10.50 | 10.83 | 11.20 |
-
-*Source: Finagle base-case statement in `valuation_result_v01.json` [D12]. May not sum due to rounding.*
-
-</div>
-
-<div class="fig tight" markdown="1">
-
-**Figure 9 (continued) – Finagle valuation table, base case, FY2031E–FY2035E**
-
-| US$M | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E |
+|  | FY2024A | FY2025A | 9M 2026A | FY2026E | FY2027E |
 |---|---:|---:|---:|---:|---:|
-| Revenue | 72.6 | 76.3 | 80.1 | 84.1 | 88.4 |
-| EBITDA | 42.7 | 45.3 | 48.0 | 50.9 | 53.9 |
-| Stock comp | 2.9 | 3.0 | 3.2 | 3.4 | 3.6 |
-| Interest | 1.8 | 1.9 | 2.0 | 2.2 | 2.3 |
-| Pre-tax income | 27.6 | 29.4 | 31.3 | 33.3 | 35.3 |
-| NOL | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Cash taxes | 5.8 | 6.2 | 6.6 | 7.0 | 7.4 |
-| Capex | 13.3 | 15.5 | 17.8 | 20.2 | 22.7 |
-| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Working capital | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Debt change | 0.5 | 0.6 | 0.6 | 0.6 | 0.6 |
-| FCF | 18.9 | 18.7 | 18.4 | 18.2 | 17.9 |
-| FCFE | 19.4 | 19.2 | 19.0 | 18.8 | 18.6 |
-| FCFF | 20.3 | 20.2 | 20.1 | 19.9 | 19.7 |
-| Firm value | 304 | 317 | 331 | 346 | 364 |
-| Debt | 9.1 | 9.7 | 10.2 | 10.8 | 11.5 |
-| EV | 304 | 317 | 331 | 346 | 364 |
-| Equity | 295 | 307 | 321 | 336 | 352 |
-| Cash | 128 | 148 | 167 | 186 | 204 |
-| Dividend per share (US$) | 0.76 | 0.76 | 0.75 | 0.74 | 0.73 |
-| WACC | 10.7% | 10.7% | 10.7% | 10.7% | 10.7% |
-| Value per share (US$) | 11.62 | 12.09 | 12.61 | 13.20 | 13.86 |
+| Gross profit | 24.1 [C19] | 40.4 [C19] | 30.4 [C19] | 40.3 [C19] | 42.4 [C19] |
+| Cash operating cost | 8.4 [C19] | 12.4 [C19] | 8.6 [C19] | 11.7 [C19] | 12.9 [C19] |
+| **Adjusted EBITDA** | **15.7 [A3]** | **28.1 [A3_2]** | **21.8 [A6_2]** | **28.7 [C10_2]** | **29.5 [S7]** |
+| EBITDA margin | 47.0% [C11] | 55.6% [C11] | 58.5% [C11] | 57.8% [C11] | 56.4% [C11] |
 
-*Source: Finagle base-case statement in `valuation_result_v01.json` [D12]. May not sum due to rounding.*
+*Source: gross profit and cash operating cost (derived) [C19]; adjusted EBITDA [A3][A6_2][C10_2][S7]. May not sum due to rounding.*
 
 </div>
 
+The first explicit year is open, but Cipher gives no guidance range, so there is no stub bridge against guidance [G1]. The printed quarters tie to the reported lines, so there is no quarterly grid [A5][A11].
+
+### Contingent payments
+
+Cipher owes Can-Fite development and regulatory milestones of CDN$1.0 on Piclidenoson, payable when clinical and regulatory milestones are met [A27]. The base-case EBITDA does not include these dollars, because they are outside EBITDA; they are on the balance-sheet schedule in the Valuation section, at a 50% probability and dated 31 December 2027 [S12][S13].
+
+The 15% royalty on Absorica LD sales in Canada, awarded against Sun, is a receipt rather than a payment owed [A26]. Cipher has recognized nothing because it cannot yet estimate the amount [A26]. The base case does not include it, and no line holds it [S6].
+
+---
+
+## 7. Valuation
+
+The valuation puts the base case at $9.99 a share (C$14.42 at 1.4426), against the $9.85 price (C$14.21) on 19 December 2026, about 1% above (derived) [D14][C22]. The present value of the terminal value is 42.2% of base equity value (derived) [C21]. The bull case is $10.76 and the bear case is $8.95 [D14]. The bull and bear builds are in Appendix A.
+
+### Method
+
+The valuation discounts free cash flow to equity at the cost of equity [D14]. It takes the explicit revenue and EBITDA growth for FY2026E–FY2027E as given, two years, and extends them by eight, through FY2035E [D14]. In the extension, revenue grows at the medium-term organic growth forecast in FY2028E and fades toward terminal growth, and EBITDA follows from the starting margin and the incremental margin [D14][S8][S9]. A terminal value is added at the end of FY2035E [D14]. Terminal growth is the valuation's default of 4.97%, equal to the risk-free rate; we do not set it [D14]. Cash stays positive in every year, so no funding plug is needed [D14].
+
+Capital expenditure follows the valuation's convergence method, which bridges capital expenditure from FY2025A to a terminal level set together with terminal depreciation [D14]. Working capital is held at its year-0 share of revenue, the valuation's default [D14]. Year-0 working capital is −4.5, so revenue growth releases cash rather than absorbing it [D14].
+
+### Balance Sheet Adjustments
+
+Year-0 cash of 7.18 is opening FY2025A cash of 7.49 plus the present value of the schedule, −0.31 [D14][A16]. The share count of 25.23 million is unchanged, because no shares are issued [D14][A18]. The bull and bear use the same schedule [D14]. These dollars are outside EBITDA and are not in a later cash-flow year [A27].
+
 <div class="fig" markdown="1">
 
-**Figure 10 – Bull and bear, key rows**
+**Balance Sheet Adjustments (US$ millions unless noted)**
 
-| US$M | Bear FY2025A | Bear FY2027E | Bear FY2035E | Bull FY2025A | Bull FY2027E | Bull FY2035E |
+| Item | Amount | Timing | Probability | Discount | Present value | Shares issued (millions) |
 |---|---:|---:|---:|---:|---:|---:|
-| Revenue | 50.5 | 55.0 | 81.4 | 50.5 | 67.8 | 100 |
-| EBITDA | 25.8 | 28.8 | 46.8 | 25.8 | 39.9 | 63.5 |
-| FCFE | 32.9 | 18.9 | 15.8 | 32.9 | 23.5 | 22.1 |
-| Value per share (US$) | 8.92 | — | — | 11.53 | — | — |
+| Piclidenoson (CF-101) milestones payable to Can-Fite | −0.69 [A27][C1] | 2027-12-31 [S13] | 0.50 [S12] | 0.9023 | −0.31 | 0 |
+| **Total present value / new shares** |  |  |  |  | **−0.31** | **0** |
+| Opening cash / shares (31 Dec 2025) |  |  |  |  | 7.49 [A16] | 25.23 [A18] |
+| **Year-0 cash / shares used** |  |  |  |  | **7.18** | **25.23** |
 
-*Source: Finagle bear and bull statements in `valuation_result_v01.json` [D12]. The value per share is the result for the case, not a figure that changes by year. May not sum due to rounding.*
+*Source: worked schedule in the valuation result [D14]; milestone [A27][S12][S13]. Discount at the 10.47% cost of equity from 19 December 2026. Full precision: present value −0.3127; adjusted cash 7.1803 [D14].*
 
 </div>
 
-Figure 11 is omitted because no sensitivity run was requested.
+### Valuation inputs
+
+Figure 7 shows the three cases. The judgments we set are the incremental margin and the medium-term organic growth forecast. The inflation pass-through, the non-capital losses and the year-0 EBITDA are stated assumptions [P1][P2][P3]. The cost of equity, terminal growth, tax rate, horizon, working-capital treatment and year-0 depreciation are valuation defaults or fetched values [D14].
+
+The incremental margin is halfway between the FY2027E EBITDA margin and the FY2027E gross margin, because an extra dollar of revenue carries its gross margin less some selling cost [S8]. The starting margin is FY2027E adjusted EBITDA divided by FY2027E revenue, 56.4% in the base [C13]. We assume year-0 EBITDA of 28.1, the company's FY2025 adjusted EBITDA, so the valuation applies the forecast EBITDA growth rates to that figure, and the margin at the FY2027E handoff equals the starting margin: 56.4% in the base, 58.3% in the bull and 52.4% in the bear (derived) [P3][A3_2][D14][C24]. Year-0 depreciation and amortization of 7.2 includes 6.9 of intangible amortization and 0.3 of depreciation [A14].
 
 <div class="fig" markdown="1">
 
-**Figure 12 – Scenarios vs. price**
+**Figure 7 – Valuation inputs, three cases**
 
-| | Bear | Base | Bull |
-|---|---:|---:|---:|
-| Value per share (US$) | 8.92 | 10.08 | 11.53 |
-| Price (US$) | 9.65 | 9.65 | 9.65 |
-| Vs. price (derived) | −7.6% | +4.5% | +20% |
+| Input | Bull | Base | Bear | Basis |
+|---|---:|---:|---:|---|
+| Cost of equity | 10.47% | 10.47% | 10.47% | Valuation default [D14] |
+| Cost of debt | 21.16% | 21.16% | 21.16% | Valuation default [D14] |
+| Tax rate | 21.0% | 21.0% | 21.0% | Valuation default [D14] |
+| Terminal growth | 4.97% | 4.97% | 4.97% | Valuation default; not set by us [D14] |
+| Shares (millions, adjusted) | 25.23 | 25.23 | 25.23 | Fetched; no new shares [D14][A18] |
+| Price (US$) | 9.85 | 9.85 | 9.85 | Fetched, 19 Dec 2026 (C$14.21) [D14] |
+| Debt, year 0 | 5.5 | 5.5 | 5.5 | Fetched, FY2025A total debt incl. leases [D14] |
+| Cash, year 0 (adjusted) | 7.18 | 7.18 | 7.18 | Fetched FY2025A cash 7.5 less schedule 0.3 [D14] |
+| Starting margin (forecast file) | 58.3% | 56.4% | 52.4% | Forecast-file input [C13] |
+| Starting margin used at handoff (derived) | 58.3% | 56.4% | 52.4% | Valuation output [C24] |
+| Incremental margin | 69.7% | 68.7% | 66.0% | Judgment [S8] |
+| Medium-term organic growth (next-period growth) | 1.89% | 1.89% | 1.89% | Judgment [S9] |
+| Terminal WACC | 10.64% | 10.64% | 10.64% | Valuation output [D14] |
+| Terminal return on invested capital | 15.0% | 15.0% | 15.0% | Valuation default [D14] |
+| Expected inflation | 2.00% | 2.00% | 2.00% | Valuation default after the breakeven fetch timed out [D14][D12] |
+| Inflation pass-through | 1 | 1 | 1 | Stated assumption, 19 Dec 2026 [P1] |
+| Non-capital losses, year 0 | 135.6 | 135.6 | 135.6 | Stated assumption, 19 Dec 2026 [P2][A19] |
+| Depreciation and amortization, year 0 | 7.2 | 7.2 | 7.2 | Fetched; left to the valuation [D14][A14] |
+| Debt leverage target | 19.6% | 19.6% | 19.6% | Valuation default [D14] |
+| Year-0 EBITDA | 28.1 | 28.1 | 28.1 | Stated assumption, 19 Dec 2026 [P3][A3_2] |
+| Working capital | Held at year-0 share of revenue | Held at year-0 share of revenue | Held at year-0 share of revenue | Valuation default; year-0 balance −4.5 [D14] |
+| Valuation horizon | 10 years | 10 years | 10 years | Valuation default [D14] |
 
-*Source: `valuation_result_v01.json` [D12][C17].*
+*Source: valuation result [D14]; forecast file [C13][S8][S9]; stated assumptions [P1][P2][P3]. May not sum due to rounding.*
 
 </div>
 
-The spread is the consensus range and the cost-inflation cases, run through the same Finagle horizon [E1][S7][D12]. FY2026E barely moves. FY2027E is where the paths separate, and Finagle then carries that gap out to FY2035E [D12].
+*Run record.* We assume an inflation pass-through of 1 for all three cases [P1]. We assume non-capital losses of 135.6, the FY2025 total of recognized and unrecognized losses, for all three cases, and leave year-0 depreciation and amortization to the valuation [P2][A19]. We assume year-0 EBITDA of 28.1, the company's FY2025 adjusted EBITDA, for all three cases [P3][A3_2]. The forecast converts Consensus at the 1.4426 spot rate [C1]. The result carries no validation warnings and no sanity flags in any case [D14]. The fetched breakeven inflation series timed out, so expected inflation is the valuation's 2.00% fallback [D14]. At the 2.14% breakeven rate saved on 18 December 2026, the base value is $10.11 a share, $0.12 higher (derived) [D12][D14][C25].
 
-**Caveats.** This is not a price target. Yahoo's year-0 EBITDA is $25.8 million, rebuilt as operating income plus depreciation and stock compensation [D12]. The forecast grows the filing's adjusted EBITDA of $28.1 million [A4]. The growth rates in the request were computed off $28.1 million. Applied to $25.8 million they produce FY2026E EBITDA of $28.6 million in Figure 9, not the forecast's $31.1 million [D12][C11]. The tax rate is the 21% US statutory assumption [D12]. The annual report computes tax at a Canadian statutory rate of 26.5%, and it recognises a deferred tax asset for non-capital losses of $32.8 million [D1]. Finagle's tax-loss balance is zero because that balance is not in the Yahoo feed [D12]. About half of the base value is terminal [C17]. The cost of debt, 21.2%, is one year of net interest on the year-end debt balance, not the credit-facility margin, and the model keeps a debt target of 0.21x even though the revolver was undrawn at 30 June 2026 [D12][D2]. The Sun damages, the Absorica LD royalty and a Canadian Natroba approval are not in the operating path [D11][D2]. Share count is Yahoo's 25.4 million, not the 25.6 million in the May 2025 circular [D12][D7]. Distribution mode `none` pays each year's free cash flow to equity out as a dividend [D12].
+### Medium-term organic growth
+
+The starting margin, the incremental margin and next-period growth set the extension. Next-period growth is the medium-term organic growth forecast [S9]. In the base it is the FY2028E line build divided by FY2027E revenue, less one: Natroba flat, the Canadian portfolio up 6% as coverage gains mature, and licensing down 5% [S9]. Figure 8 shows that the Canadian portfolio supplies all of the net increase, $1.2, while licensing subtracts $0.2 [S9].
+
+<div class="fig" markdown="1">
+
+**Figure 8 – Medium-term organic growth, base case, FY2027E–FY2028E (US$ millions)**
+
+| Line | FY2027E | FY2028E | Change |
+|---|---:|---:|---:|
+| Natroba (U.S. product) | 27.6 | 27.6 | 0.00 |
+| Canadian product portfolio | 20.2 | 21.4 | 1.21 |
+| Licensing (U.S.) | 4.5 | 4.3 | −0.23 |
+| **Total revenue** | **52.3** | **53.3** | **0.99** |
+| Growth (derived) |  |  | 1.89% [S9] |
+
+*Source: FY2027E lines [S4][S5][S6]; FY2028E line build [S9]. May not sum due to rounding.*
+
+</div>
+
+The bull and bear each carry their own FY2028E line build, shown in Figure 9. Both give the same 1.89% growth, because each applies the same line growth rates to its own FY2027E lines [S9].
+
+<div class="fig" markdown="1">
+
+**Figure 9 – Medium-term organic growth, bull and bear, FY2027E–FY2028E (US$ millions)**
+
+| Line | Bull FY2027E | Bull FY2028E | Bull change | Bear FY2027E | Bear FY2028E | Bear change |
+|---|---:|---:|---:|---:|---:|---:|
+| Natroba (U.S. product) | 29.1 | 29.1 | 0.00 | 26.1 | 26.1 | 0.00 |
+| Canadian product portfolio | 21.3 | 22.6 | 1.28 | 19.2 | 20.3 | 1.15 |
+| Licensing (U.S.) | 4.8 | 4.5 | −0.24 | 4.3 | 4.1 | −0.21 |
+| **Total revenue** | **55.1** | **56.1** | **1.04** | **49.6** | **50.5** | **0.94** |
+| Growth (derived) |  |  | 1.89% [S9] |  |  | 1.89% [S9] |
+
+*Source: bull and bear FY2027E lines and FY2028E builds [S9][S14]. May not sum due to rounding.*
+
+</div>
+
+### Value bridge
+
+Figure 10 splits each case into the present value of forecast cash flows and the present value of the terminal value. The spread comes from the operating cases: the bear uses the low end of Consensus, lower line margins and 8% cost inflation in FY2027E, and the bull uses the high end of Consensus with flat costs [S14][S11][S7].
+
+<div class="fig" markdown="1">
+
+**Figure 10 – Value bridge, three cases (US$ millions unless noted)**
+
+|  | Bull | Base | Bear |
+|---|---:|---:|---:|
+| Present value of explicit-period cash flows (derived) | 149.0 | 138.6 | 124.4 |
+| Terminal value, present (derived) | 115.2 | 106.3 | 94.3 |
+| Terminal share of equity value (derived) | 42.5% | 42.2% | 41.7% |
+| Plus year-0 cash (adjusted) | 7.18 | 7.18 | 7.18 |
+| **Equity value** (derived) | **271.4** | **252.2** | **225.9** |
+| Year-0 debt (for reference) | 5.5 | 5.5 | 5.5 |
+| Firm value (equity plus year-0 debt, derived) | 276.9 | 257.7 | 231.4 |
+| **Value per share (US$)** | **10.76** | **9.99** | **8.95** |
+| Value per share (C$, at 1.4426) | 15.52 | 14.42 | 12.92 |
+| vs. price (derived) | +9.2% | +1.4% | −9.1% |
+
+*Source: valuation result [D14]; present values, shares of value, equity, firm value, C$ values and vs. price (derived) [C21][C22]. Price $9.85 [D14]. May not sum due to rounding.*
+
+</div>
+
+### Base-case year statement
+
+Figure 11 is the base-case statement from FY2025A through FY2035E. The value per share for the case is $9.99 [D14]. Cash taxes are zero from FY2026E through FY2031E as the losses are used, then $0.2 in FY2032E and about $4.7–5.2 after that [D14][P2]. Capital expenditure rises from 0.2 in FY2025A to 16.3 in FY2035E under the convergence method [D14][A20]. In FY2025A the dividend-discount value of $9.71 excludes year-0 cash, which the intrinsic value per share of $9.99 includes; from FY2026E the two match [D14].
+
+<div class="fig year-statement" markdown="1">
+
+**Figure 11 – Base-case year statement, FY2025A–FY2035E (US$ millions unless noted)**
+
+*CPH.TO. Price $9.85. Shares 25.23 million. Cost of equity 10.47%. Cost of debt 21.16%. Tax 21.0%. Terminal growth 4.97%.*
+
+|  | FY2025A | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E | FY2031E | FY2032E | FY2033E | FY2034E | FY2035E |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Revenue | 50.5 | 49.6 | 52.3 | 53.3 | 54.5 | 56.0 | 57.7 | 59.7 | 61.9 | 64.5 | 67.5 |
+| EBITDA | 28.1 | 28.7 | 29.5 | 30.2 | 31.0 | 32.0 | 33.2 | 34.6 | 36.1 | 37.9 | 39.9 |
+| Stock-based compensation | 1.7 | 1.8 | 1.8 | 1.9 | 1.9 | 2.0 | 2.1 | 2.1 | 2.2 | 2.3 | 2.5 |
+| Interest | 1.2 | 1.2 | 1.2 | 1.2 | 1.3 | 1.3 | 1.3 | 1.4 | 1.4 | 1.5 | 1.6 |
+| Depreciation and amortization | 7.2 | 7.5 | 7.9 | 8.2 | 8.6 | 9.0 | 9.4 | 9.8 | 10.3 | 10.8 | 11.3 |
+| Pretax income | 17.9 | 18.2 | 18.6 | 18.9 | 19.3 | 19.8 | 20.5 | 21.2 | 22.2 | 23.3 | 24.6 |
+| Net operating loss | 135.6 | 117.5 | 98.8 | 79.9 | 60.6 | 40.8 | 20.4 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Cash taxes | −10.2 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.2 | 4.7 | 4.9 | 5.2 |
+| Capital expenditure | 0.2 | 0.4 | 0.9 | 1.6 | 2.7 | 4.4 | 6.6 | 9.2 | 11.9 | 14.4 | 16.3 |
+| M&A | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Change in working capital | −5.3 | 0.1 | −0.2 | −0.1 | −0.1 | −0.1 | −0.2 | −0.2 | −0.2 | −0.2 | −0.3 |
+| Change in debt | 0.0 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.2 | 0.3 | 0.3 | 0.4 | 0.4 |
+| Free cash flow, owners' earnings | 40.4 | 25.2 | 25.9 | 25.6 | 25.2 | 24.5 | 23.4 | 21.8 | 16.1 | 15.0 | 14.7 |
+| Free cash flow to equity | 40.4 | 25.3 | 26.1 | 25.7 | 25.4 | 24.7 | 23.6 | 22.1 | 16.4 | 15.3 | 15.1 |
+| Free cash flow per share (derived) | 1.60 | 1.00 | 1.03 | 1.01 | 1.00 | 0.97 | 0.93 | 0.87 | 0.64 | 0.59 | 0.58 |
+| Buybacks | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Dividends (US$ per share) | 1.60 | 1.00 | 1.03 | 1.02 | 1.01 | 0.98 | 0.94 | 0.88 | 0.65 | 0.61 | 0.60 |
+| Free cash flow to the firm | 41.3 | 26.1 | 26.8 | 26.6 | 26.2 | 25.5 | 24.4 | 22.9 | 17.2 | 16.1 | 16.0 |
+| Firm, intrinsic value | 250.5 | 250.9 | 250.7 | 250.8 | 251.2 | 252.3 | 254.7 | 258.9 | 269.2 | 281.7 | 295.7 |
+| Debt, market value | 5.5 | 5.6 | 5.8 | 5.9 | 6.1 | 6.3 | 6.5 | 6.8 | 7.1 | 7.4 | 7.8 |
+| Enterprise value | 250.5 | 250.9 | 250.7 | 250.8 | 251.2 | 252.3 | 254.7 | 258.9 | 269.2 | 281.7 | 295.7 |
+| WACC | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Equity, intrinsic value (derived) | 245.0 | 245.3 | 244.9 | 244.8 | 245.1 | 246.0 | 248.2 | 252.1 | 262.1 | 274.2 | 287.8 |
+| Cash | 7.2 | 32.5 | 58.6 | 84.3 | 109.7 | 134.4 | 158.0 | 180.1 | 196.5 | 211.8 | 226.9 |
+| Cash on the balance sheet | 7.2 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Intrinsic value per share | 9.99 | 9.72 | 9.71 | 9.70 | 9.71 | 9.75 | 9.84 | 9.99 | 10.39 | 10.87 | 11.41 |
+| Intrinsic value per share, dividend-discount model | 9.71 | 9.72 | 9.71 | 9.70 | 9.71 | 9.75 | 9.84 | 9.99 | 10.39 | 10.87 | 11.41 |
+| Shares (millions) | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 | 25.23 |
+| Price | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 | 9.85 |
+| Implied multiple (derived) | 8.6x | 8.6x | 8.4x | 8.2x | 8.0x | 7.7x | 7.4x | 7.1x | 6.7x | 6.4x | n/a |
+
+*Source: valuation result [D14]. Free cash flow per share, equity intrinsic value and implied multiple (derived) [C23]. Buybacks and the yearly WACC are not stored in the result. FY2035E implied multiple is n/a because there is no next year's EBITDA. Enterprise value equals firm value in the result. May not sum due to rounding.*
+
+</div>
+
+### Caveats
+
+Year-0 cash is the FY2025A balance of 7.49, less the milestone schedule [A16][D14]. Cash was 15.3 at 30 September 2026 and about 20.0 after the October receipt of the Sun award, and the revolver has been nil since 30 March 2026 [A17][A22][A23]. Those later balances are not in year-0 cash [D14]. Buybacks are not modelled, and the share count is held at 25.23 million [D14].
+
+The valuation's EBITDA path matches the forecast's adjusted EBITDA: FY2026E EBITDA in the statement is 28.7 and FY2027E is 29.5, the same as the forecast, because year-0 EBITDA is the company's FY2025 adjusted EBITDA of 28.1 [D14][S7][P3][C24]. Year-0 depreciation of 7.2 includes intangible amortization [A14]. Terminal capital expenditure of 16.3 compares with cash capital expenditure of 0.2 in FY2025A and 0.8 in the first nine months of 2026 [D14][A20][A21]. Natroba Canada and the Absorica LD royalty are not in the forecast or the value [G5][A26]. The terminal value is 42.2% of base equity value (derived) [C21]. Expected inflation uses the 2.00% fallback [D14]. This report draws no rating or price target.
+
+---
+
+## 8. Risks
+
+**Natroba volume.** Natroba was 59% of FY2025A revenue, and its decline is a coverage loss [A2][A25][C18]. If Medicaid losses deepen after work requirements start in 2027, FY2027E Natroba falls instead of holding flat. The bear case, with FY2027E revenue at the low end of Consensus, is that downside; its build is in Appendix A [S14].
+
+**Canada and currency.** Canadian growth depends on public listings turning into prescriptions [G3]. The Canadian portfolio is priced in Canadian dollars, so a weaker Canadian dollar lowers its US-dollar value; Consensus was converted at 1.4426 [C1].
+
+**Industry and regulation.** U.S. drug pricing pressure and Medicaid eligibility changes weigh on volumes and net prices [A25]. Licensing depends on partner shipments and on the Absorica franchise, which faces generic competition [G4][S6]. Capital allocation is a further risk: a large acquisition could change the cash position and the share count, and none is modelled [G6][S10].
+
+---
 
 ## Appendix A – Bull and Bear Cases
 
-The bear case uses the low end of the consensus range, the second-quarter line gross margins of 84% and 70%, and an 8% rise in cash operating cost in FY2027E [E1][A9][S7]. The bull case uses the high end of the range, the first-half margins, and no cost inflation in FY2027E. The story is the same three lines. Figure 6 is the result.
+The bull and bear set revenue at the high and low ends of the Yahoo Consensus range [S14][E1]. The bear also uses lower line gross margins, 84% for Natroba and 70% for Canada, and 8% FY2027E cost inflation; the bull keeps base margins and holds FY2027E costs flat [S11][S7]. Figure 12 shows the headline results.
 
 <div class="fig" markdown="1">
 
-**Figure 6 – Bull and bear cases**
+**Figure 12 – Headline scenarios, FY2026E–FY2027E (US$ millions)**
 
-| US$M | Bear FY2026E | Bear FY2027E | Base FY2026E | Base FY2027E | Bull FY2026E | Bull FY2027E |
-|---|---:|---:|---:|---:|---:|---:|
-| Revenue | 51.6 | 55.0 | 52.0 | 59.7 | 52.3 | 67.8 |
-| Gross margin | 80.4% | 79.3% | 81.2% | 80.8% | 81.2% | 80.8% |
-| Adj. EBITDA | 30.3 | 31.3 | 31.1 | 36.5 | 31.3 | 43.4 |
-| EBITDA margin | 58.8% | 56.9% | 59.7% | 61.1% | 59.9% | 63.9% |
+|  | FY2026E | FY2027E |
+|---|---:|---:|
+| Revenue, bear | 48.4 [E1_3] | 49.6 [E1_4] |
+| Revenue, base | 49.6 [E1] | 52.3 [E1_2] |
+| Revenue, bull | 50.4 [E1_5] | 55.1 [E1_6] |
+| Adjusted EBITDA, bear | 27.6 [C10_4] | 26.0 [S7_2] |
+| Adjusted EBITDA, base | 28.7 [C10_2] | 29.5 [S7] |
+| Adjusted EBITDA, bull | 29.3 [C10_6] | 32.1 [S7_3] |
+| EBITDA margin, bear | 57.0% [C11_3] | 52.4% [C11_4] |
+| EBITDA margin, base | 57.8% [C11] | 56.4% [C11_2] |
+| EBITDA margin, bull | 58.2% [C11_5] | 58.3% [C11_6] |
 
-*Source: forecast file scenarios [E1][A9][S7][C11]. May not sum due to rounding.*
+*Source: `forecast.json` scenarios [E1][C10][S7][S14]. May not sum due to rounding.*
 
 </div>
 
-FY2026E barely moves across the range, because the consensus range is tight [E1]. FY2027E is where the cases separate: the Street's high estimate is $67.8 million of revenue against a low of $55.0 million [E1]. We do not have a separate bull story for a Canadian Natroba launch or for the Sun royalty. Both would sit outside Figure 6.
+Figure 13 shows the line builds. In the bear, Natroba is $26.1 in FY2027E against $27.6 in the base; in the bull it is $29.1 [S4].
+
+<div class="fig" markdown="1">
+
+**Figure 13 – Bull and bear line builds, bear case, FY2025A–FY2027E (US$ millions)**
+
+|  | FY2025A | 9M 2026A | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|
+| Natroba (U.S. product) | 30.0 [A2_2] | 20.3 [A5] | 26.4 [C6_4] | 26.1 [S4_2] |
+| Canadian product portfolio | 16.9 [A2_4] | 13.5 [A5_2] | 17.6 [C6_5] | 19.2 [S5_2] |
+| Licensing (U.S.) | 3.6 [A2_6] | 3.5 [A5_3] | 4.5 [C6_6] | 4.3 [S6_2] |
+| **Revenue** | **50.5 [A1_2]** | **37.3 [A6]** | **48.4 [E1_3]** | **49.6 [E1_4]** |
+| **Adjusted EBITDA** | **28.1 [A3_2]** | **21.8 [A6_2]** | **27.6 [C10_4]** | **26.0 [S7_2]** |
+| EBITDA margin | 55.6% | 58.5% | 57.0% | 52.4% |
+
+*Source: bear scenario in `forecast.json` [E1_3][E1_4][S11][S14]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Figure 13 (continued) – Bull and bear line builds, bull case, FY2025A–FY2027E (US$ millions)**
+
+|  | FY2025A | 9M 2026A | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|
+| Natroba (U.S. product) | 30.0 [A2_2] | 20.3 [A5] | 27.4 [C6_7] | 29.1 [S4_3] |
+| Canadian product portfolio | 16.9 [A2_4] | 13.5 [A5_2] | 18.3 [C6_8] | 21.3 [S5_3] |
+| Licensing (U.S.) | 3.6 [A2_6] | 3.5 [A5_3] | 4.7 [C6_9] | 4.8 [S6_3] |
+| **Revenue** | **50.5 [A1_2]** | **37.3 [A6]** | **50.4 [E1_5]** | **55.1 [E1_6]** |
+| **Adjusted EBITDA** | **28.1 [A3_2]** | **21.8 [A6_2]** | **29.3 [C10_6]** | **32.1 [S7_3]** |
+| EBITDA margin | 55.6% | 58.5% | 58.2% | 58.3% |
+
+*Source: bull scenario in `forecast.json` [E1_5][E1_6][S14]. May not sum due to rounding.*
+
+</div>
+
+The cost builds differ from the base in FY2027E, so Figures 14 and 15 show them. The bear's FY2027E cash operating cost is 13.5, against 12.9 in the base, and the bull's is 12.5 [S7][C19].
+
+<div class="fig" markdown="1">
+
+**Figure 14 – Cash operating cost and margin bridge, bear case, FY2024A–FY2027E (US$ millions)**
+
+|  | FY2024A | FY2025A | 9M 2026A | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|
+| Gross profit | 24.1 [C19] | 40.4 [C19] | 30.4 [C19] | 39.3 [C19] | 39.5 [C19] |
+| Cash operating cost | 8.4 [C19] | 12.4 [C19] | 8.6 [C19] | 11.7 [C19] | 13.5 [C19] |
+| **Adjusted EBITDA** | **15.7 [A3]** | **28.1 [A3_2]** | **21.8 [A6_2]** | **27.6 [C10_4]** | **26.0 [S7_2]** |
+| EBITDA margin | 47.0% [C11] | 55.6% [C11] | 58.5% [C11] | 57.0% [C11] | 52.4% [C11] |
+
+*Source: bear scenario [S7_2][S11]; gross profit and cash operating cost (derived) [C19]. May not sum due to rounding.*
+
+</div>
+
+<div class="fig" markdown="1">
+
+**Figure 15 – Cash operating cost and margin bridge, bull case, FY2024A–FY2027E (US$ millions)**
+
+|  | FY2024A | FY2025A | 9M 2026A | FY2026E | FY2027E |
+|---|---:|---:|---:|---:|---:|
+| Gross profit | 24.1 [C19] | 40.4 [C19] | 30.4 [C19] | 41.0 [C19] | 44.6 [C19] |
+| Cash operating cost | 8.4 [C19] | 12.4 [C19] | 8.6 [C19] | 11.7 [C19] | 12.5 [C19] |
+| **Adjusted EBITDA** | **15.7 [A3]** | **28.1 [A3_2]** | **21.8 [A6_2]** | **29.3 [C10_6]** | **32.1 [S7_3]** |
+| EBITDA margin | 47.0% [C11] | 55.6% [C11] | 58.5% [C11] | 58.2% [C11] | 58.3% [C11] |
+
+*Source: bull scenario [S7_3]; gross profit and cash operating cost (derived) [C19]. May not sum due to rounding.*
+
+</div>
+
+---
 
 ## Appendix B – Numbered sources
 
 ### Documents
 
-- **D1.** Cipher Pharmaceuticals, 2025 Annual Report (MD&A and audited financial statements), March 2026: https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
-- **D2.** Cipher Pharmaceuticals, Quarterly Report Q2 2026, filed August 2026: https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf
-- **D3.** Cipher Pharmaceuticals, "Cipher Pharmaceuticals Reports Second Quarter 2026 Results," 12 August 2026: https://www.newswire.ca/news-releases/cipher-pharmaceuticals-reports-second-quarter-2026-results-817186565.html (HTML; no page numbers)
-- **D4.** Q2 2026 earnings call transcript, 12 August 2026, stockanalysis.com: https://stockanalysis.com/quote/tsx/CPH/transcripts/663762-q2-2026/ (HTML; no page numbers)
-- **D5.** Yahoo Finance analysis page for CPH.TO: https://finance.yahoo.com/quote/CPH.TO/analysis/
-- **D6.** Q2 2026 earnings call transcript, 12 August 2026, Alpha Spread: https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026 (HTML; no page numbers)
-- **D7.** Cipher Pharmaceuticals, Management Information Circular, information dated as at 2 May 2025: https://www.cipherpharma.com/wp-content/uploads/2025/05/Cipher-Info-Circular-2024.pdf (page unverified)
-- **D8.** Cipher Pharmaceuticals, board page: https://www.cipherpharma.com/about/board-of-directors/ (HTML; no page numbers)
-- **D9.** Cipher Pharmaceuticals, "Cipher Pharmaceuticals Announces Management Change & Preliminary Q2 Financial Highlights," 29 July 2019: https://www.newswire.ca/news-releases/cipher-pharmaceuticals-announces-management-change-amp-preliminary-q2-financial-highlights-815539042.html (HTML; no page numbers)
-- **D10.** Cipher Pharmaceuticals, press-release index, "Cipher Pharmaceuticals Announces the Appointment of Rajiv De Silva to its Board of Directors," 21 September 2026: https://www.cipherpharma.com/investors/press-releases/ (HTML; no page numbers). The appointment release itself was not opened.
-- **D11.** Cipher Pharmaceuticals, "Cipher Pharmaceuticals Receives Favourable Decision Confirming Arbitration Award," 1 September 2026: https://www.cipherpharma.com/investors/press-releases/cipher-pharmaceuticals-receives-favourable-decision-confirming-arbitration-award/ (HTML; no page numbers)
-- **D12.** Joint-run result `forecasts/CPH/collab/valuation_result_v01.json`, produced 29 October 2026 at 21:50 UTC (5:50 p.m. Toronto) by `templates/run_collaborative.py` against Finagle commit `f00ccb27943c7e5d4fd8f4b4d41352060acbe216`. Request: `forecasts/CPH/collab/valuation_request_v01.json`, forecast commit `4b17df2`. Base value per share 10.079801295361328. Bear 8.91991376114447. Bull 11.531941978440313. Terminal free cash flow to equity 19.38001322901036, 16.444175147925446 and 23.105508770434447. Equity value 248.68587566730142, 219.2072504732775 and 285.592135681883.
-- **D13.** Cipher Pharmaceuticals, "Cipher Pharmaceuticals Acquires Profitable Growth Dermatology Products from ParaPRO for US$89.5 Million," 29 July 2024, listed on the press-release index: https://www.cipherpharma.com/investors/press-releases/ (HTML; no page numbers). The acquisition release itself was not opened. The $40 million draw is from D2.
+- **D1** Cipher Pharmaceuticals, 2025 Annual Report (MD&A and audited consolidated financial statements), March 2026. PDF page numbers. (D1) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **D2** Cipher Pharmaceuticals, Quarterly Report Q3 2026 (MD&A and unaudited interim financial statements), filed November 2026. PDF page numbers. (D2) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **D3** Cipher Pharmaceuticals, Q3 2026 results press release, 12 November 2026 (HTML; no page numbers). (D3) https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/
+- **D4** Cipher Pharmaceuticals Q3 2026 earnings call transcript, 13 November 2026, stockanalysis.com (Quartr). Third-party transcript (HTML; no page numbers). (D4) https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/
+- **D5** Cipher Pharmaceuticals press release, 'Cipher Receives Health Canada Approval of Natroba (Spinosad)', 10 December 2026 (HTML; no page numbers). (D5) https://www.cipherpharma.com/press-releases/cipher-receives-health-canada-approval-of-natroba-spinosad/
+- **D6** Yahoo Finance analysis page for CPH.TO, revenue estimates pulled via yfinance on 19 December 2026 (HTML; no page numbers). (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **D7** Bank of Canada Valet API, daily USD/CAD (FXUSDCAD) observations, pulled 19 December 2026. (D7) https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5
+- **D8** Cipher Pharmaceuticals, Quarterly Report Q2 2026, filed August 2026. PDF page numbers. (D8) https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf
+- **D9** Cipher Pharmaceuticals, Quarterly Report Q1 2026, filed May 2026. PDF page numbers. (D9) https://www.cipherpharma.com/wp-content/uploads/2026/05/Cipher-Quarterly-Report-Q1-2026.pdf
+- **D10** Cipher Pharmaceuticals, Quarterly Report Q3 2025, filed November 2025. PDF page numbers. (D10) https://www.cipherpharma.com/wp-content/uploads/2025/11/Cipher-Quarterly-Report-Q3-2025.pdf
+- **D11** Cipher Pharmaceuticals, 2024 Annual Report, March 2025. PDF page numbers. (D11) https://www.cipherpharma.com/wp-content/uploads/2025/03/Cipher-Annual-Report-2024.pdf
+- **D12** FRED series T10YIE, 10-Year Breakeven Inflation Rate, CSV downloaded with curl on 19 December 2026. (D12) https://fred.stlouisfed.org/series/T10YIE
+- **D13** Cipher Pharmaceuticals, Annual Information Form for the year ended 31 December 2025, March 2026. PDF page numbers. (D13) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-AIF-2025.pdf
+- **D14** Valuation result for CPH.TO, collaborative run v03, 19 December 2026, `collab/valuation_result_v03.json` (local file; no URL). Valuation process commit a3e0c74.
+- **D15** Prior valuation result for CPH.TO, v01, 29 October 2026, `forecasts/CPH/collab/valuation_result_v01.json` in the forecaster repository (local file; no URL).
 
 ### Actuals
 
-- **A1.** "Net revenue 50,451 / 33,363" (2025 / 2024, thousands of U.S. dollars). D1, p.8.
-- **A2.** "Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363." D1, p.83.
-- **A3.** "Cost of products sold 10,029 / 9,260" (2025 / 2024). D1, p.9.
-- **A4.** "Adjusted EBITDA 28,057 / 15,684 / 12,719" (2025 / 2024 / 2023). D1, p.14.
-- **A5.** Six months to 30 June 2026: "Net revenue 24,572", "Gross profit 19,996". D2, p.5.
-- **A6.** Six months to 30 June 2026 (2025): Canada product 9,121 (8,743); U.S. product 13,187 (14,444); licensing 2,264 (2,213). D2, p.39.
-- **A7.** "Adjusted EBITDA 6,842 / 7,586 / 14,552 / 13,772" (Q2 2026 / Q2 2025 / year to date 2026 / year to date 2025). D2, p.13.
-- **A8.** Q2 2026: "Share-based compensation 323", "Acquisition, restructuring and other costs 259", "Total selling, general and administrative 3,439". D2, p.10. "Research and development —". D2, p.8.
-- **A9.** Natroba gross margin 86% for the six months and 84% for the three months to 30 June 2026. Canadian portfolio 71% for the six months and 70% for the three months. D2, p.9.
-- **A10.** Natroba decrease "was due to lower sales volumes to Medicaid covered patients in 2026 compared to 2025, arising from a reduction in number of patients covered by Medicaid programs." D2, p.8.
+- **A1** Net revenue 50,451 / 33,363 (2025 / 2024, thousands USD). D1, p.8. (D1, p.8) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A1_2** Net revenue 50,451 / 33,363 (2025 / 2024, thousands USD). D1, p.8. (D1, p.8) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A2** Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83. (D1, p.83) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A2_2** Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83. (D1, p.83) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A2_3** Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83. (D1, p.83) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A2_4** Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83. (D1, p.83) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A2_5** Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83. (D1, p.83) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A2_6** Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83. (D1, p.83) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A3** Adjusted EBITDA 28,057 / 15,684 / 12,719 (2025 / 2024 / 2023). D1, p.14. (D1, p.14) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A3_2** Adjusted EBITDA 28,057 / 15,684 / 12,719 (2025 / 2024 / 2023). D1, p.14. (D1, p.14) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A4** Cost of products sold 10,029 / 9,260 (2025 / 2024); gross profit = net revenue - cost of products sold. D1, p.9. (D1, p.9) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A5** Segment note, nine months ended September 30, 2026 (2025): Canada Product revenue 13,454 (12,716); U.S. Product revenue 20,326 (22,544); Licensing revenue 3,492 (2,973); Total net revenue 37,272 (38,233). D2, p.41. (D2, p.41) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A5_2** Segment note, nine months ended September 30, 2026 (2025): Canada Product revenue 13,454 (12,716); U.S. Product revenue 20,326 (22,544); Licensing revenue 3,492 (2,973); Total net revenue 37,272 (38,233). D2, p.41. (D2, p.41) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A5_3** Segment note, nine months ended September 30, 2026 (2025): Canada Product revenue 13,454 (12,716); U.S. Product revenue 20,326 (22,544); Licensing revenue 3,492 (2,973); Total net revenue 37,272 (38,233). D2, p.41. (D2, p.41) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A6** Key performance measures YTD 2026: Net revenue 37,272; Gross profit 30,353; Adjusted EBITDA 21,789. D2, p.5. (D2, p.5) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A6_2** Key performance measures YTD 2026: Net revenue 37,272; Gross profit 30,353; Adjusted EBITDA 21,789. D2, p.5. (D2, p.5) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A7** Segment note, three months ended September 30, 2026 (2025): Canada Product revenue 4,333 (3,973); U.S. Product revenue 7,139 (8,100); Licensing revenue 1,228 (760). D2, p.41. (D2, p.41) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A8** Segment note Q1 2026 (Q1 2025): Canada Product revenue 4,493 (4,605); U.S. Product revenue 6,898 (6,679); Licensing revenue 1,114 (735). D9, segment note. (D9) https://www.cipherpharma.com/wp-content/uploads/2026/05/Cipher-Quarterly-Report-Q1-2026.pdf
+- **A9** Segment note, three and six months ended June 30, 2026 (2025): Q2 Canada 4,628 (4,138); Q2 U.S. product 6,289 (7,765); Q2 licensing 1,150 (1,478). D8, p.39. (D8, p.39) https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf
+- **A10** Segment note, nine months ended September 30, 2024: Canada Product revenue 10,788; U.S. Product revenue 5,480; Licensing revenue 5,273. Segment note, three months ended September 30, 2024: Canada 3,835; U.S. product 5,480; Licensing 1,055. D10 (Q3 2025 report comparative segment note). (D10) https://www.cipherpharma.com/wp-content/uploads/2025/11/Cipher-Quarterly-Report-Q3-2025.pdf
+- **A11** Quarterly Adjusted EBITDA: Q3 2024 4,086; Q4 2024 4,966; Q1 2025 6,186; Q2 2025 7,586; Q3 2025 7,317; Q4 2025 6,968; Q1 2026 7,710; Q2 2026 6,842; Q3 2026 7,237 (thousands USD). D2 p.5; D10 p.5; D1 p.5. (D2, p.5) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A12** SG&A breakdown Q3 2026: Salaries and benefits 1,294; Share-based compensation 230; Acquisition, restructuring and other costs 12; Professional fees 510; Selling and marketing 940; Recovery of legal costs (2,172); Other general and administrative 358; Total 1,172. Research and development 18. D2, pp.9, 11. (D2, p.11) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A13** Gross margin on Natroba and its authorized generic Spinosad was 86% for the nine months ended September 30, 2026; Gross margin on the Company's Canadian product portfolio was 71% for the nine months ended September 30, 2026. D2, p.10. (D2, p.10) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A13_2** Gross margin on Natroba and its authorized generic Spinosad was 86% for the nine months ended September 30, 2026; Gross margin on the Company's Canadian product portfolio was 71% for the nine months ended September 30, 2026. D2, p.10. (D2, p.10) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A14** Depreciation and amortization for 2025 ... includes $6.9 million for amortization of intangible assets and $0.3 million for depreciation of property and equipment (D&A 7,232). D1, MD&A; cash flow statement D1. (D1) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A15** Depreciation and amortization for the nine months ended September 30, 2026 ... includes $5.2 million for amortization of intangible assets and $0.2 million for depreciation of property and equipment (Q3: $1.7 million and $0.1 million). D2, p.10. (D2, p.10) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A16** Balance sheet at December 31, 2025: Cash and cash equivalents 7,493; Accounts receivable 11,206; Inventory 8,190; Prepaid expenses 1,158; Accounts payable and accrued liabilities 6,391; Income taxes payable 7; Interest payable 6; Contract liabilities 18,349; Long-term debt 5,000; lease obligations 289 current + 216 non-current. D1, p.53. (D1, p.53) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A17** Balance sheet at September 30, 2026: Cash and cash equivalents 15,327; Trade and other receivables 18,453; Inventory 8,231; Prepaid 1,005; Accounts payable and accrued liabilities 6,362; Contract liabilities 14,941; Long-term debt nil; lease obligations 304 + 340; Deferred tax assets 39,292. D2, p.27. (D2, p.27) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A18** As at September 30, 2026, the Company had 25,231,012 common shares issued and outstanding, compared to 25,281,181 common shares as at December 31, 2025. D2, p.18. (D2, p.18) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A19** The Company has available total recognized and unrecognized non-capital losses of $135,637 (2024 $154,382) ... The non-capital losses expire in varying amounts from 2029 to 2040. D1, p.81 (note 17). Statutory rate 26.5%. (D1, p.81) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A20** Cash flow FY2025: Purchase of property and equipment (28); Purchase of intangible assets (173); Payment of lease obligations (306); Purchase of common shares under a common share repurchase plan (5,381). D1, cash flow statement. (D1) https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **A21** Cash flow nine months 2026: Purchase of property and equipment (12); Purchase of intangible assets (817); Payment of lease obligations (254); Repayment of long-term debt (5,000); Purchase of common shares (2,086). D2, p.30. (D2, p.30) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A22** In October 2026, Cipher received payment of $5.7 million in respect of the compensatory damages, attorneys' fees and expenses, and related interest ... total cash balance to approximately $20.0 million following the end of the quarter. D3. (D3) https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/
+- **A23** As of March 30, 2026, the balance on the Company's revolving credit facility had been reduced to $nil and remains $nil as of September 30, 2026. D2, p.7. (D2, p.7) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A24** Adjusted EBITDA reconciliation, nine months 2026: Arbitration related costs and recoveries (4,453); Acquisition, restructuring and other costs 271; Share-based compensation 857. D2, p.15. (D2, p.15) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A25** Product revenue from Natroba ... decreased by $1.0 million or 12% to $7.1 million for the three months ended September 30, 2026 ... due to lower sales volumes to Medicaid covered patients in 2026 ... arising from reductions in the number of covered lives under Medicaid programs. D2, p.9. (D2, p.9) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A26** No amounts have been recognized for the 15% royalty, as the Company requires additional information to reliably estimate the royalty earned to-date. D3. (D3) https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/
+- **A27** The Company has development and regulatory milestone payments of CDN$1.0 million related to its near-term pipeline product, Piclidenoson, that become payable upon achievement of certain clinical trial and regulatory approval metrics. D2, p.18. (D2, p.18) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **A28** FY2025 EBITDA and Adjusted EBITDA reconciliation: net income 27,329; depreciation and amortization 7,232; interest 1,165; income tax recovery (10,166); EBITDA 25,560; unrealized foreign exchange gain (1,685); acquisition, restructuring and other costs 352; fair value adjustment to acquired inventory 777; costs and provisions for arbitration 1,445; gain on disposal of assets (130); share-based compensation 1,738; Adjusted EBITDA 28,057. D1, MD&A p.13.
 
 ### Guidance and management statements
 
-- **G1.** No numeric 2026 outlook. The Q2 release lists focus areas only. D3, 12 August 2026. The Q2 MD&A has no range. D2, pp.1–22.
-- **G2.** "Our expectations for the product have not changed despite market dynamics that may emerge over time. We expect performance of the product to improve in future quarters." Direct-to-patient platform and a Walmart program. D4, 12 August 2026.
-- **G3.** "we believe the Canadian portfolio will continue its growth"; listing agreements "expected to be finalized over the next 30 to 60 days." Epuris share "decreased to 47.1% at June 30, 2026, from 51.3%." D4, 12 August 2026, and D2, p.8.
-- **G4.** Licensing affected by "reduced product shipments to Cipher's distribution partners, which are subject to variability from period to period." D4, 12 August 2026.
-- **G5.** "We ultimately determined that not continuing with the process was the right decision at this time. ... the deal did not materialize. We are currently assessing other opportunities." D6, 12 August 2026.
+- **G1** Business Strategy & Outlook in the Q3 2026 release lists focus areas only (Driving market share growth of Natroba; Acquiring or in-licensing complementary products; Out-licensing; Health Canada approval for Natroba). No numeric revenue or EBITDA outlook. D3; D2 searched. (D3) https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/
+- **G2** Interim CEO: 'The commercial initiatives we put in place this year, including expanded awareness campaigns and broader retail pharmacy availability, are beginning to take effect, and we expect them to continue to gain traction as we work through the impact of lower Medicaid enrollment.' D3, 12 November 2026. (D3) https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/
+- **G3** Interim CEO: 'we expect this expanded coverage to continue contributing to market share growth over time, particularly in key markets where a sizable portion of the patient population has drug coverage through publicly funded drug plans'; 'we expect this expanded access to support further growth of the product.' D4, 13 November 2026. (D4) https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/
+- **G4** Licensing revenue ... increase ... primarily attributable to higher product shipments on which the Company earns revenue from supplying product, partially offset by lower royalty revenue. D2, p.8. (D2, p.8) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **G5** Health Canada has issued a Notice of Compliance (NOC), approving Natroba (Spinosad) topical suspension, for the treatment of two indications: (i) head lice, and (ii) scabies. ... which we intend to leverage in making this highly effective treatment for head lice and scabies available to Canadians. D5, 10 December 2026. No launch date or dollar amount given. (D5) https://www.cipherpharma.com/press-releases/cipher-receives-health-canada-approval-of-natroba-spinosad/
+- **G6** Interim CEO, Q2 2026 call: 'we ultimately determined that not continuing with the process was the right decision at this time ... the deal did not materialize.' Q3 2026 MD&A: acquisition costs related to 'an acquisition opportunity, which ultimately did not materialize.' D2, p.11. (D2, p.11) https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **G7** During Q3 2026, the Company implemented a stocking program to make Natroba and/or its authorized generic Spinosad available at all Walmart pharmacy locations across the U.S. D3. President on the call declined to quantify the stocking share of Q3 sequential growth. D4. (D3) https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/
 
 ### Estimates
 
-- **E1.** Yahoo revenue consensus for CPH.TO, Canadian dollars, pulled via yfinance 22 October 2026: current-year average 70,849,480 (low 70,297,000, high 71,263,950); next-year average 81,352,800 (low 74,944,680, high 92,376,380); year-ago revenue 68,725,360. D5. No EBITDA consensus on that pull.
-- **E2.** Same series, pulled via yfinance 29 October 2026: current-year average 70,849,480 (low 70,297,000, high 71,263,950); next-year average 81,352,800 (low 74,944,680, high 92,376,380). D5. Unchanged from E1.
+- **E1** Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E1_2** Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E1_3** Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E1_4** Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E1_5** Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E1_6** Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E2** Yahoo Finance revenue consensus used in the 29 October 2026 case, CAD: FY2026 avg 70,849,480 (70,297,000-71,263,950); FY2027 avg 81,352,800 (74,944,680-92,376,380). Converted then at 1.3622. (D6) https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **E3** Bank of Canada daily USD/CAD rate 1.4426 on 18 December 2026 (1.4449 on 17 December). D7. (D7) https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5
+
+### Prompt assumptions
+
+- **P1** "Update the forecaster report with the updates to the skill, the report skill and the valuation. Use lam=1." Prompt, 19 December 2026. Inflation pass-through 1 for base, bull and bear.
+- **P2** "Include baseline.nol = 135.637 only and leave baseline.da to the valuation." Confirmation, 19 December 2026. Non-capital losses 135.637 (A19) for all three cases; year-0 depreciation left to the valuation.
+- **P3** "Run v03 (with baseline.ebitda = 28.057)" Prompt, 19 December 2026. Year-0 EBITDA 28.057, the company's FY2025 adjusted EBITDA (A3_2, A28), for base, bull and bear (request `baseline.ebitda`, source prompt).
 
 ### Assumptions
 
-- **S1.** Natroba's second half does not rebound. The Medicaid loss is a change in covered patients [A10]. The first-half rate of decline, rather than the second quarter's 19%, gives some credit to management's expectation of improvement [G2].
-- **S2.** Natroba grows at a low-single-digit rate in FY2027E before scaling. "Growing" does not set a number. The only evidence of improvement is the Walmart and direct-to-patient work, with no dollars attached [G2].
-- **S3.** Canada holds the latest quarter's growth into the second half. That quarter was Epuris volume and mix [G3]. The Canadian-dollar price is translated at the same rate as consensus [C3].
-- **S4.** Canada steps up by a low-double-digit amount in FY2027E for a first full year of public listings. Management said share should "grow meaningfully in time" [G3]. No volume or price was given.
-- **S5.** Licensing's second half is flat. The second-quarter dip is shipment timing [G4]. The first half was up 2% [A6].
-- **S6.** Licensing is lower in FY2027E because Absorica's competitive position has already reduced volumes and share was 3.4% [D2].
-- **S7.** FY2027E cash operating cost rises 3% for wage and price inflation. No cost step was announced for the commercial programs. The bear case uses 8% and the bull case uses zero, as a range around that judgment.
-- **S8.** The incremental margin used after FY2027E is the average of the ending EBITDA margin and the FY2027E gross margin.
-- **S9.** Sales growth in the year after FY2027E is mid-single-digit. FY2027E growth is lifted by the scale-up to consensus. There is no FY2028 evidence.
-- **S10.** The explicit path is organic. The acquisition process did not close [G5], and the growth rates include no acquired EBITDA.
+- **S1** Natroba Q4 2026E unscaled = Q4 2025 7.446 x (1 + nine-month 2026 YoY -9.8%). Why: the Medicaid covered-lives loss is structural (A25) and still drove Q3 (-12% YoY); the 14% sequential Q3 rise includes an unquantified Walmart stocking program (G7), so the nine-month rate is used rather than a rebound. Volume effect.
+- **S1_2** Natroba Q4 2026E unscaled = Q4 2025 7.446 x (1 + nine-month 2026 YoY -9.8%). Why: the Medicaid covered-lives loss is structural (A25) and still drove Q3 (-12% YoY); the 14% sequential Q3 rise includes an unquantified Walmart stocking program (G7), so the nine-month rate is used rather than a rebound. Volume effect.
+- **S1_3** Natroba Q4 2026E unscaled = Q4 2025 7.446 x (1 + nine-month 2026 YoY -9.8%). Why: the Medicaid covered-lives loss is structural (A25) and still drove Q3 (-12% YoY); the 14% sequential Q3 rise includes an unquantified Walmart stocking program (G7), so the nine-month rate is used rather than a rebound. Volume effect.
+- **S2** Canadian portfolio Q4 2026E unscaled = Q4 2025 4.191 x (1 + 9.0%). Why: Q2 and Q3 2026 grew 11.8% and 9.1% YoY, and public listings took effect in B.C. (17 Aug), Quebec (27 Aug) and Alberta (1 Oct 2026) (G3); +9% holds about the Q3 rate into Q4. Volume effect.
+- **S2_2** Canadian portfolio Q4 2026E unscaled = Q4 2025 4.191 x (1 + 9.0%). Why: Q2 and Q3 2026 grew 11.8% and 9.1% YoY, and public listings took effect in B.C. (17 Aug), Quebec (27 Aug) and Alberta (1 Oct 2026) (G3); +9% holds about the Q3 rate into Q4. Volume effect.
+- **S2_3** Canadian portfolio Q4 2026E unscaled = Q4 2025 4.191 x (1 + 9.0%). Why: Q2 and Q3 2026 grew 11.8% and 9.1% YoY, and public listings took effect in B.C. (17 Aug), Quebec (27 Aug) and Alberta (1 Oct 2026) (G3); +9% holds about the Q3 rate into Q4. Volume effect.
+- **S3** Licensing Q4 2026E unscaled = nine-month 2026 quarterly average 3.492 / 3 = 1.164. Why: 2026 licensing is running above 2025 on partner shipments that are variable period to period (G4); the 2026 run rate is the best guide for Q4.
+- **S3_2** Licensing Q4 2026E unscaled = nine-month 2026 quarterly average 3.492 / 3 = 1.164. Why: 2026 licensing is running above 2025 on partner shipments that are variable period to period (G4); the 2026 run rate is the best guide for Q4.
+- **S3_3** Licensing Q4 2026E unscaled = nine-month 2026 quarterly average 3.492 / 3 = 1.164. Why: 2026 licensing is running above 2025 on partner shipments that are variable period to period (G4); the 2026 run rate is the best guide for Q4.
+- **S4** Natroba FY2027E unscaled = FY2026E unscaled x 1.00. Why: Medicaid pressure persists while commercial-channel initiatives gain traction (G2); a flat year balances the two. Q3 sequential improvement is not extrapolated because the Walmart stocking share is undisclosed (G7).
+- **S4_2** Natroba FY2027E unscaled = FY2026E unscaled x 1.00. Why: Medicaid pressure persists while commercial-channel initiatives gain traction (G2); a flat year balances the two. Q3 sequential improvement is not extrapolated because the Walmart stocking share is undisclosed (G7).
+- **S4_3** Natroba FY2027E unscaled = FY2026E unscaled x 1.00. Why: Medicaid pressure persists while commercial-channel initiatives gain traction (G2); a flat year balances the two. Q3 sequential improvement is not extrapolated because the Walmart stocking share is undisclosed (G7).
+- **S5** Canadian portfolio FY2027E unscaled = FY2026E unscaled x 1.10. Why: first full year of public drug plan coverage in B.C., Quebec and Alberta, where management expects expanded access to support further growth and market share gains (G3). Volume effect. Keeps the prior case's +10%.
+- **S5_2** Canadian portfolio FY2027E unscaled = FY2026E unscaled x 1.10. Why: first full year of public drug plan coverage in B.C., Quebec and Alberta, where management expects expanded access to support further growth and market share gains (G3). Volume effect. Keeps the prior case's +10%.
+- **S5_3** Canadian portfolio FY2027E unscaled = FY2026E unscaled x 1.10. Why: first full year of public drug plan coverage in B.C., Quebec and Alberta, where management expects expanded access to support further growth and market share gains (G3). Volume effect. Keeps the prior case's +10%.
+- **S6** Licensing FY2027E unscaled = FY2026E unscaled x 0.95. Why: Absorica portfolio faces a competitive landscape with reduced net selling prices (G4); shipments are lumpy. The Absorica LD Canada 15% royalty is not added: not recognized and not estimable (A26), and the consensus total would include any analyst estimate of it.
+- **S6_2** Licensing FY2027E unscaled = FY2026E unscaled x 0.95. Why: Absorica portfolio faces a competitive landscape with reduced net selling prices (G4); shipments are lumpy. The Absorica LD Canada 15% royalty is not added: not recognized and not estimable (A26), and the consensus total would include any analyst estimate of it.
+- **S6_3** Licensing FY2027E unscaled = FY2026E unscaled x 0.95. Why: Absorica portfolio faces a competitive landscape with reduced net selling prices (G4); shipments are lumpy. The Absorica LD Canada 15% royalty is not added: not recognized and not estimable (A26), and the consensus total would include any analyst estimate of it.
+- **S7** FY2027E cash operating cost = 4 x Q3 2026 cash opex 3.120 x (1 + inflation). Base +3%, bear +8%, bull 0%. Why: Q3 cash opex is above the Q1-Q2 average because selling and marketing rose for Natroba awareness and Epuris coverage (A12); +3% is wage and price inflation on that higher run rate. No cost is added for a Natroba Canada launch; management plans to use the existing Canadian infrastructure (G5).
+- **S7_2** FY2027E cash operating cost = 4 x Q3 2026 cash opex 3.120 x (1 + inflation). Base +3%, bear +8%, bull 0%. Why: Q3 cash opex is above the Q1-Q2 average because selling and marketing rose for Natroba awareness and Epuris coverage (A12); +3% is wage and price inflation on that higher run rate. No cost is added for a Natroba Canada launch; management plans to use the existing Canadian infrastructure (G5).
+- **S7_3** FY2027E cash operating cost = 4 x Q3 2026 cash opex 3.120 x (1 + inflation). Base +3%, bear +8%, bull 0%. Why: Q3 cash opex is above the Q1-Q2 average because selling and marketing rose for Natroba awareness and Epuris coverage (A12); +3% is wage and price inflation on that higher run rate. No cost is added for a Natroba Canada launch; management plans to use the existing Canadian infrastructure (G5).
+- **S8** mc = average of me and the FY2027E gross margin, per scenario. Judgment for the fade margin.
+- **S8_2** mc = average of me and the FY2027E gross margin, per scenario. Judgment for the fade margin.
+- **S8_3** mc = average of me and the FY2027E gross margin, per scenario. Judgment for the fade margin.
+- **S9** gsnext (FY2028E) = FY2027E line build carried one more year on the base-case (scaled) FY2027E lines: Natroba flat (S4), Canada +6% (coverage gains mature after the first full public-listing year), licensing -5% (S6); Natroba Canada not added because no launch date or amount was given (G5). Company gsnext = FY2028E total / FY2027E revenue - 1.
+- **S9_2** gsnext (FY2028E) = FY2027E line build carried one more year on the base-case (scaled) FY2027E lines: Natroba flat (S4), Canada +6% (coverage gains mature after the first full public-listing year), licensing -5% (S6); Natroba Canada not added because no launch date or amount was given (G5). Company gsnext = FY2028E total / FY2027E revenue - 1.
+- **S10** ebitda_basis = organic. No acquisition has closed; the Q2 2026 process did not materialize (G6) and no deal is in the window.
+- **S11** Bear uses Q3 2025 line gross margins for Natroba and Canada (84% and 70%, prior case A9 basis) instead of nine-month 2026 86% and 71%; base and bull hold nine-month 2026 margins.
+- **S11_2** Bear uses Q3 2025 line gross margins for Natroba and Canada (84% and 70%, prior case A9 basis) instead of nine-month 2026 86% and 71%; base and bull hold nine-month 2026 margins.
+- **S12** Piclidenoson milestone probability 0.5: payable only if clinical and regulatory milestones are met; interim analysis results expected Q1 2027; no source states a probability.
+- **S13** Piclidenoson milestone date 2027-12-31: the filing gives no payment date; a source that gives only a year-equivalent window (results in Q1 2027, submissions later) is placed at the FY2027 year-end.
+- **S14** Bear/bull revenue totals = Yahoo consensus low/high for each year (E1), converted at C1. Scenario levers: consensus range position, line gross margins (bear), FY2027 cash-opex inflation.
 
 ### Calculations
 
-- **C2.** Cash operating cost = 3.439 − 0.323 − 0.259 = 2.857. Check: Q2 gross profit 9.699 − 2.857 = 6.842, equal to reported Q2 adjusted EBITDA [A7][A8].
-- **C3.** Exchange rate = Yahoo year-ago revenue in Canadian dollars, 68.725, divided by FY2025A revenue in U.S. dollars, 50.451 = 1.3622 Canadian dollars per U.S. dollar [E1][A1].
-- **C6.** Each line's FY2026E is the first-half actual plus the scaled second half [A6][S1][S3][S5].
-- **C8.** Licensing gross margin is the residual of first-half gross profit after Natroba at 86% and Canada at 71% [A5][A6][A9].
-- **C9.** Gross margin = (revenue − cost of products sold) / revenue. FY2025A 80.1%; FY2024A 72.2% [A1][A3].
-- **C10.** Forecast gross margin is the mix of the line margins on the forecast revenue [A9][C8].
-- **C11.** FY2026E adjusted EBITDA is the first-half actual plus second-half gross profit minus two quarters of cash operating cost. FY2027E subtracts four quarters grown by S7 [A7][C2][S7].
-- **C12.** EBITDA margin = adjusted EBITDA / revenue.
-- **C13.** Growth rates from FY2025A revenue and adjusted EBITDA to the forecast years [A1][A4][E1][C11][S7]. FY2026E revenue growth 52.010 / 50.451 − 1 = 3.1%. FY2027E 59.721 / 52.010 − 1 = 14.8%. EBITDA 31.064 / 28.057 − 1 = 10.7%, then 36.484 / 31.064 − 1 = 17.4%.
-- **C14.** Ending margin = FY2027E adjusted EBITDA / FY2027E revenue. Base 36.484 / 59.721 = 61.1%. Bear 31.295 / 55.017 = 56.9%. Bull 43.366 / 67.813 = 63.9%.
-- **C15.** Ownership = 10,384,697 / 25,622,940 = 40.5% (derived) [D7].
-- **C16.** Line share of FY2025A = line revenue / 50.451. Natroba 29.990 / 50.451 = 59.4%. Canada 16.907 / 50.451 = 33.5%. Licensing 3.554 / 50.451 = 7.0% [A2].
-- **C17.** Present value of the terminal free cash flow = terminal FCFE / (cost of equity − terminal growth) / (1 + cost of equity)^10 (derived) [D12]. Base 19.38001322901036 / (0.10545 − 0.05045) / (1.10545)^10 = 129.30054023654424. Explicit-period present value = equity − that amount = 119.38533543075718. Terminal share = 129.30054023654424 / 248.68587566730142 = 52.0%. Bear terminal present value 109.71306909059788 (50.0%). Bull 154.1564874674724 (54.0%). Vs. price = value per share / 9.649060517549515 − 1. Base +4.5%, bear −7.6%, bull +19.5%.
+- **C1** FX = Bank of Canada USD/CAD 1.4426 on 18 December 2026 (E3). Yahoo shows the consensus in CAD; spot is used because the estimates are current CAD figures. The prior case used Yahoo's FY25 implied rate 1.3622. (D7) Inputs: E3, E1. https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5
+- **C2** YoY = current / prior - 1. (D1, p.8) Inputs: A1, A2, A3. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C2_2** YoY = current / prior - 1. (D1, p.8) Inputs: A1, A2, A3. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C2_3** YoY = current / prior - 1. (D1, p.8) Inputs: A1, A2, A3. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C2_4** YoY = current / prior - 1. (D1, p.8) Inputs: A1, A2, A3. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C2_5** YoY = current / prior - 1. (D1, p.8) Inputs: A1, A2, A3. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C3** Consensus in USD = CAD consensus (E1) / FX (C1). (D6) Inputs: E1, C1. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C4** Q4 2026E revenue = FY2026E consensus in USD (C3) - nine-month 2026 revenue (A6). (D6) Inputs: C3, A6. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C4_2** Q4 2026E revenue = FY2026E consensus in USD (C3) - nine-month 2026 revenue (A6). (D6) Inputs: C3, A6. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C4_3** Q4 2026E revenue = FY2026E consensus in USD (C3) - nine-month 2026 revenue (A6). (D6) Inputs: C3, A6. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C5** Q3 2026 cash operating cost = Q3 gross profit (12.700 - 2.343 = 10.357) - Q3 adjusted EBITDA 7.237 = 3.120. Equivalent: SG&A 1.172 + legal-cost recovery 2.172 - SBC 0.230 - acquisition costs 0.012 + R&D 0.018 = 3.120 (A12). (D2, p.11) Inputs: A12, A6. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_2** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_3** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_4** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_5** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_6** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_7** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_8** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C6_9** Line FY26E = 9MA (A5) + scaled Q4E. (D2, p.41) Inputs: A5. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C7** Licensing gross margin = (9M gross profit 30.353 - 20.326 x 86% - 13.454 x 71%) / 3.492 = 0.9508. Residual; uses rounded A13 margins. (D2, p.10) Inputs: A6, A5, A13. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C8** Gross margin = gross profit / net revenue. (D1, p.9) Inputs: A1, A4, A6. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C8_2** Gross margin = gross profit / net revenue. (D1, p.9) Inputs: A1, A4, A6. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C8_3** Gross margin = gross profit / net revenue. (D1, p.9) Inputs: A1, A4, A6. https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf
+- **C9** Forecast gross margin = sum of line revenue x line margin / revenue. (D2, p.10) Inputs: A13, C7. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C9_2** Forecast gross margin = sum of line revenue x line margin / revenue. (D2, p.10) Inputs: A13, C7. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C9_3** Forecast gross margin = sum of line revenue x line margin / revenue. (D2, p.10) Inputs: A13, C7. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C9_4** Forecast gross margin = sum of line revenue x line margin / revenue. (D2, p.10) Inputs: A13, C7. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C9_5** Forecast gross margin = sum of line revenue x line margin / revenue. (D2, p.10) Inputs: A13, C7. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C10** Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E. (D2, p.11) Inputs: C5, A6, C9. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C10_2** Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E. (D2, p.11) Inputs: C5, A6, C9. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C10_3** Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E. (D2, p.11) Inputs: C5, A6, C9. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C10_4** Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E. (D2, p.11) Inputs: C5, A6, C9. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C10_5** Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E. (D2, p.11) Inputs: C5, A6, C9. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C10_6** Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E. (D2, p.11) Inputs: C5, A6, C9. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C11** Adjusted EBITDA margin = adjusted EBITDA / revenue. (D2, p.5) Inputs: C10, C3. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C11_2** Adjusted EBITDA margin = adjusted EBITDA / revenue. (D2, p.5) Inputs: C10, C3. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C11_3** Adjusted EBITDA margin = adjusted EBITDA / revenue. (D2, p.5) Inputs: C10, C3. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C11_4** Adjusted EBITDA margin = adjusted EBITDA / revenue. (D2, p.5) Inputs: C10, C3. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C11_5** Adjusted EBITDA margin = adjusted EBITDA / revenue. (D2, p.5) Inputs: C10, C3. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C11_6** Adjusted EBITDA margin = adjusted EBITDA / revenue. (D2, p.5) Inputs: C10, C3. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C12** Growth rates from A1, A3, C3, C10. (D6) Inputs: A1, A3, C3, C10, S7. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C12_2** Growth rates from A1, A3, C3, C10. (D6) Inputs: A1, A3, C3, C10, S7. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C12_3** Growth rates from A1, A3, C3, C10. (D6) Inputs: A1, A3, C3, C10, S7. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C12_4** Growth rates from A1, A3, C3, C10. (D6) Inputs: A1, A3, C3, C10, S7. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C12_5** Growth rates from A1, A3, C3, C10. (D6) Inputs: A1, A3, C3, C10, S7. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C12_6** Growth rates from A1, A3, C3, C10. (D6) Inputs: A1, A3, C3, C10, S7. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C13** me = FY27E adjusted EBITDA / FY27E revenue. (D2, p.5) Inputs: S7, E1. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C13_2** me = FY27E adjusted EBITDA / FY27E revenue. (D2, p.5) Inputs: S7, E1. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C13_3** me = FY27E adjusted EBITDA / FY27E revenue. (D2, p.5) Inputs: S7, E1. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C14** Scale factors: Q4 = Q4E total (C4) / sum of unscaled Q4 lines; FY27 = FY27E consensus USD / sum of unscaled FY27 lines. (D6) Inputs: C4, S1, S2, S3, S4, S5, S6, C3. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C14_2** Scale factors: Q4 = Q4E total (C4) / sum of unscaled Q4 lines; FY27 = FY27E consensus USD / sum of unscaled FY27 lines. (D6) Inputs: C4, S1, S2, S3, S4, S5, S6, C3. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C15** Unscaled bottom-up revenue: FY26E = 9MA + unscaled Q4 lines; FY27E = sum of unscaled FY27 lines. (D2, p.41) Inputs: A5, S1, S2, S3, S4, S5, S6. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C15_2** Unscaled bottom-up revenue: FY26E = 9MA + unscaled Q4 lines; FY27E = sum of unscaled FY27 lines. (D2, p.41) Inputs: A5, S1, S2, S3, S4, S5, S6. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C16** Unscaled bottom-up EBITDA = revenue x line margins - cash opex on the unscaled revenue. (D2, p.11) Inputs: C15, C5, S7, A13. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C16_2** Unscaled bottom-up EBITDA = revenue x line margins - cash opex on the unscaled revenue. (D2, p.11) Inputs: C15, C5, S7, A13. https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf
+- **C17** Views ratios = view / base. (D6) Inputs: C15, C3, C16. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C17_2** Views ratios = view / base. (D6) Inputs: C15, C3, C16. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C17_3** Views ratios = view / base. (D6) Inputs: C15, C3, C16. https://finance.yahoo.com/quote/CPH.TO/analysis/
+- **C18** Line growth = line revenue current / prior − 1; line share = line revenue / total revenue. Inputs: A2, A5, C6, S4, S5, S6.
+- **C19** Gross profit = revenue × gross margin; cash operating cost = gross profit − adjusted EBITDA. Inputs: A1, A3, A6, C8, C9, C10.
+- **C21** Present value of explicit-period cash flows = sum of free cash flow to equity for FY2026E–FY2035E discounted at the 10.47% cost of equity; terminal value at FY2035E = terminal free cash flow to equity 15.83 / (10.471% − 4.971%), discounted 10 years; equity value = year-0 cash + both present values. Inputs: D14.
+- **C22** vs. price = value per share / 9.8523 − 1; C$ value = US$ value × 1.4426. Inputs: D14, C1.
+- **C23** Free cash flow per share = owners' earnings / shares; equity intrinsic value = enterprise value − debt; implied multiple, FY2025A = (shares × price + debt − cash) / FY2026E EBITDA, later years = (shares × price + debt) / next year's EBITDA. Inputs: D14.
+- **C24** Starting margin used at handoff = FY2027E EBITDA in the valuation statement / FY2027E revenue: base 29.523 / 52.327 = 56.4%; bull 32.144 / 55.101 = 58.3%; bear 25.974 / 49.598 = 52.4%. These equal the forecast-file starting margins (C13). Year-0 EBITDA 28.057 is the company's FY2025 adjusted EBITDA (P3, A3_2); company GAAP EBITDA was 25.560 (A28). Inputs: D14, A28.
+- **C25** Inflation sensitivity = 10.1124 − 9.9941 = +0.12 per share (base); bull 10.8859, bear 9.0581. Inputs: D14, D12.
 
 ### Not verified
 
-- E1 and E2 are yfinance pulls of Yahoo's page. Analyst names and the date of each estimate are not shown.
-- D4 and D6 are third-party transcripts, not the company webcast.
-- D7 page numbers were not recovered from the text extract. The record date and the share figures are from that circular.
-- D10 and D13: only the press-release index headline was used. The appointment release and the ParaPRO release were not opened.
-- D12's price is Yahoo's previous close of 13.5 Canadian dollars times Yahoo's Canadian-dollar exchange rate of 0.714745. The live quote earlier on 29 October was also 13.5, after a print near 13.77. We use the figure Finagle stored.
+Entries whose source page or link status was not verified when the forecast was built:
+
+- **D14** Valuation defaults filled by the valuation process: baseline.noa, debt.leverage (0.19621), debt.mode, debt.start_year, distribution.mode, forecast.dwc.mode (revenue), rates.gt, rates.inflation, rates.rd, rates.re, rates.roict, rates.t. Fetched market inputs: price C$14.21 previous close × 0.693337 = $9.85; shares 25,231,012; risk-free rate 4.971% (^TNX, 19 December 2026). At the valuation process's own exchange rate of 1.4423, the base, bull and bear values are C$14.41, C$15.52 and C$12.91. Version of the valuation process: commit a3e0c74, 11 December 2026.
+
+---
 
 ## Appendix C – Method
 
-We forecast only years the company has not reported. Year 0 is FY2025. The explicit window is FY2026 and FY2027, which is where the consensus and the call commentary stop. Lines are the revenue breakdown the company already reports. With no guidance range, the revenue total is consensus and the lines are scaled to it. EBITDA is built from the latest quarter's cash operating cost because no EBITDA estimate exists. Bear and bull move the same three levers: where revenue sits in the consensus range, which gross margin we use, and FY2027 cost inflation. The joint run copies those operating leaves into Finagle and adds nothing the request did not state. Finagle supplies the market price, the share count, the risk-free rate, the cost of equity, terminal growth, and the unstated horizon, tax rate, cost of debt, tax losses, non-operating assets, working capital and payout. The value per share comes only from Finagle.
+The forecast builds each line from its recent run rate and management commentary, then scales the lines so total revenue equals Consensus, because Cipher gives no guidance [G1][E1]. Bottom-up, top-down, calibrated top-down and Consensus are recorded, and revenue and EBITDA each have their own base [C15][C16]. Here revenue uses Consensus and EBITDA uses the bottom-up cost build on that revenue, because there is no EBITDA consensus.
+
+The history window covers nine reported quarters, from the third quarter of 2024 to the third quarter of 2026, drawn from the financial reports and the third-quarter 2026 call transcript [A5][A11][D4]. Reported results frame the forecast and check one-time items, the cost base and the inputs past the explicit years. A year with a calibrated top-down would use that total; with none, a year with Consensus uses Consensus, and otherwise bottom-up. M&A-related costs are one-time unless the company says they continue [A24]. The explicit window is FY2026E–FY2027E, kept from the prior case; Consensus covers only those two years [E1]. Natroba Canada is unlaunched, has no launch date, and is not added on top of the explicit totals [G5]. Milestone payments the company owes are a schedule that the valuation discounts at the cost of equity and deducts from year-0 cash [A27][D14].

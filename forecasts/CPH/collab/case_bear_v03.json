@@ -1,0 +1,292 @@
+{
+ "path": "ebitda",
+ "ticker": "CPH.TO",
+ "year": 10,
+ "market": {
+  "shares": {
+   "value": 25.231012,
+   "source": "yahoo",
+   "evidence": "info.sharesOutstanding",
+   "as_of": "2026-12-19"
+  },
+  "price": {
+   "value": 9.852319100499153,
+   "source": "yahoo",
+   "evidence": "info.previousClose 14.21 CAD x CADUSD=X 0.693337 on 2026-12-19",
+   "as_of": "2026-12-19",
+   "currency": "USD",
+   "note": "Converted from the CAD listing price to the reporting currency."
+  }
+ },
+ "rates": {
+  "risk_free": {
+   "value": 0.049710000000000004,
+   "source": "yahoo",
+   "evidence": "^TNX info.previousClose 4.971 on 2026-12-19, percent divided by 100",
+   "as_of": "2026-12-19"
+  },
+  "re": {
+   "value": 0.10471,
+   "source": "assumption",
+   "evidence": "0.055 plus the 10-year yield.",
+   "derived_from": [
+    "rates.risk_free"
+   ]
+  },
+  "gt": {
+   "value": 0.049710000000000004,
+   "source": "assumption",
+   "evidence": "Terminal growth equals the 10-year yield.",
+   "derived_from": [
+    "rates.risk_free"
+   ]
+  },
+  "roict": {
+   "value": 0.15,
+   "source": "assumption",
+   "evidence": "Terminal ROIC of 15 percent."
+  },
+  "inflation": {
+   "value": 0.02,
+   "source": "assumption",
+   "evidence": "Expected inflation could not be loaded; 2 percent, the common central-bank target."
+  },
+  "lam": {
+   "value": 1,
+   "source": "prompt",
+   "evidence": "David 2026-12-19: \"Update the forecaster report with the updates to the skill, the report skill and the Finagle valuation. Use lam=1.\" Inflation pass-through 1 (Bradley-Jarrell rate), stated for the CPH update. Finagle's default is 0.25. [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]"
+  },
+  "t": {
+   "value": 0.21,
+   "source": "assumption",
+   "evidence": "US federal statutory tax rate. No marginal rate was stated."
+  },
+  "rd": {
+   "value": 0.21162579473206178,
+   "source": "assumption",
+   "evidence": "Year-0 interest divided by year-0 debt.",
+   "derived_from": [
+    "baseline.interest",
+    "baseline.debt"
+   ]
+  }
+ },
+ "baseline": {
+  "date": {
+   "value": "2025-12-31",
+   "source": "yahoo",
+   "evidence": "annual statement column",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year"
+  },
+  "revenue": {
+   "value": 50.451,
+   "source": "yahoo",
+   "evidence": "Operating Revenue",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "ebitda": {
+   "value": 28.057,
+   "source": "prompt",
+   "evidence": "David 2026-12-19: \"Run v03 (with baseline.ebitda = 28.057)\" [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "capex": {
+   "value": 0.201,
+   "source": "yahoo",
+   "evidence": "Capital Expenditure",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Positive cash outflow."
+  },
+  "da": {
+   "value": 7.232,
+   "source": "yahoo",
+   "evidence": "Depreciation And Amortization",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "tax": {
+   "value": -10.166,
+   "source": "yahoo",
+   "evidence": "Tax Provision",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "interest": {
+   "value": 1.165,
+   "source": "yahoo",
+   "evidence": "Net Interest Income",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Interest Expense was blank. Net interest income, with the sign flipped so an expense is positive."
+  },
+  "sbc": {
+   "value": 1.738,
+   "source": "yahoo",
+   "evidence": "Stock Based Compensation",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "debt": {
+   "value": 5.505,
+   "source": "yahoo",
+   "evidence": "Total Debt",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Yahoo Total Debt can include lease liabilities."
+  },
+  "cash": {
+   "value": 7.180259157996494,
+   "source": "yahoo",
+   "evidence": "Cash Cash Equivalents And Short Term Investments",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Year-0 cash after cash_share_adjustments PV (opening 7.493000 -0.312741)."
+  },
+  "gross_margin": {
+   "value": 0.8012130582149015,
+   "source": "yahoo",
+   "evidence": "Gross Profit / Operating Revenue",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "note": "Gross profit divided by revenue."
+  },
+  "wc": {
+   "value": -4.488,
+   "source": "yahoo",
+   "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Non-cash working capital: current assets minus cash and short-term investments, minus current liabilities net of current debt."
+  },
+  "dwc": {
+   "value": -5.261,
+   "source": "yahoo",
+   "evidence": "Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0) minus Current Assets - (Cash Cash Equivalents And Short Term Investments) - (Current Liabilities - 0)",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD",
+   "note": "Year-0 working capital minus the prior annual column at 2024-12-31."
+  },
+  "ebitda_definition": {
+   "value": "before_sbc",
+   "source": "yahoo",
+   "evidence": "rebuilt as Operating Income + D&A + Stock Based Compensation"
+  },
+  "nol": {
+   "value": 135.637,
+   "source": "prompt",
+   "evidence": "David 2026-12-19: \"Include baseline.nol = 135.637 only and leave baseline.da to Finagle.\" USD millions. Total recognized and unrecognized non-capital losses of $135,637 thousand at 31 December 2025, FY2025 annual report Note 17, p.81 [A19]. baseline.da is left to Finagle, as confirmed. Forecast revenue uses 1.4426 spot FX, confirmed the same day: 'Run v02 now on this forecast using 1.4426 spot FX.' [quote relayed by the Forecaster; recorded as relayed provenance, not a first-hand statement from David in this run]",
+   "period_end": "2025-12-31",
+   "basis": "fiscal_year",
+   "currency": "USD"
+  },
+  "noa": {
+   "value": 0,
+   "source": "assumption",
+   "evidence": "No non-operating assets were stated."
+  }
+ },
+ "forecast": {
+  "margin_path": {
+   "me": {
+    "value": 0.523692,
+    "source": "assumption",
+    "evidence": "Forecaster [C] cite: C13_2 FY27E adjusted EBITDA / FY27E revenue (bear)."
+   },
+   "mc": {
+    "value": 0.659568,
+    "source": "assumption",
+    "evidence": "Forecaster [S] cite: S8_2 Average of me and FY27E gross margin (bear)."
+   },
+   "gsnext": {
+    "value": 0.01888,
+    "source": "assumption",
+    "evidence": "Forecaster [S] cite: S9 FY2028E line build / FY2027E revenue - 1 (bear)."
+   }
+  },
+  "dwc": {
+   "mode": {
+    "value": "revenue",
+    "source": "assumption",
+    "evidence": "Working capital held at its year-0 share of revenue.",
+    "derived_from": [
+     "baseline.wc"
+    ]
+   }
+  },
+  "sales_growth": {
+   "value": [
+    -0.039829598796204846,
+    0.02388132874100668
+   ],
+   "source": "assumption",
+   "evidence": "Forecaster [C] cite: C12_3 Revenue growth FY26E, FY27E off FY25A (bear)."
+  },
+  "ebitda_growth": {
+   "value": [
+    -0.01652942885303532,
+    -0.058671087392039856
+   ],
+   "source": "assumption",
+   "evidence": "Forecaster [C] cite: C12_4 Adjusted EBITDA growth FY26E, FY27E off FY25A (bear)."
+  },
+  "ebitda_basis": {
+   "value": "organic",
+   "source": "assumption",
+   "evidence": "Forecaster [S] cite: S10 Existing business only; no acquisition in the window."
+  },
+  "acquisition_disclosure": {
+   "status": {
+    "value": "none",
+    "source": "assumption",
+    "evidence": "Forecaster [G] cite: G6 Acquisition opportunity ultimately did not materialize."
+   }
+  }
+ },
+ "debt": {
+  "start_year": {
+   "value": 1,
+   "source": "assumption",
+   "evidence": "The target applies from the first forecast year."
+  },
+  "mode": {
+   "value": "target",
+   "source": "assumption",
+   "evidence": "No debt policy was stated, so the target leverage is the year-0 Debt/EBITDA.",
+   "derived_from": [
+    "baseline.debt",
+    "baseline.ebitda"
+   ]
+  },
+  "leverage": {
+   "value": 0.19620771999857434,
+   "source": "assumption",
+   "evidence": "Year-0 debt divided by year-0 EBITDA.",
+   "derived_from": [
+    "baseline.debt",
+    "baseline.ebitda"
+   ]
+  }
+ },
+ "distribution": {
+  "mode": {
+   "value": "none",
+   "source": "assumption",
+   "evidence": "No distribution was stated."
+  }
+ }
+}

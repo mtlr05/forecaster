@@ -1,1968 +1,3516 @@
 {
-  "ticker": "CPH",
-  "company": "Cipher Pharmaceuticals Inc. (TSX: CPH)",
-  "units": "USD millions",
-  "currency_note": "Cipher reports in USD. Yahoo consensus is shown in CAD and converted at C3.",
-  "baseline_period": "FY25A",
-  "explicit_periods": [
-    "FY26E",
-    "FY27E"
-  ],
-  "as_of": "2026-10-22",
-  "lines": [
-    {
-      "name": "Natroba (U.S. product)",
-      "periods": {
-        "FY24A": {
-          "value": 11.95,
-          "tag": "A",
-          "citation": {
-            "id": "A2",
-            "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "FY25A": {
-          "value": 29.99,
-          "tag": "A",
-          "citation": {
-            "id": "A2",
-            "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "YoY": {
-          "value": 1.509623,
-          "tag": "C",
-          "citation": {
-            "id": "C1",
-            "text": "FY25A / FY24A - 1 (A2).",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "H1A": {
-          "value": 13.187,
-          "tag": "A",
-          "citation": {
-            "id": "A6",
-            "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 39
-          }
-        },
-        "H2E": {
-          "value": 15.789061,
-          "tag": "S",
-          "citation": {
-            "id": "S1",
-            "text": "Unscaled H2 driver x scale C5. See source list.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 8
-          }
-        },
-        "FY26E": {
-          "value": 28.976061,
-          "tag": "C",
-          "citation": {
-            "id": "C6",
-            "text": "H1A (A6) + H2E.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 39
-          }
-        },
-        "FY27E": {
-          "value": 32.688657,
-          "tag": "S",
-          "citation": {
-            "id": "S2",
-            "text": "Unscaled FY27 driver x scale C7. See source list.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 8
-          }
-        }
-      },
-      "gross_margin": {
-        "value": 0.86,
-        "tag": "A",
-        "citation": {
-          "id": "A9",
-          "text": "Line gross margin used for H2 and FY27.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 9
-        }
-      }
+ "ticker": "CPH",
+ "company": "Cipher Pharmaceuticals Inc. (TSX: CPH)",
+ "units": "USD millions",
+ "currency_note": "Cipher reports in USD. Yahoo consensus is shown in CAD and converted at C1 (1.4426).",
+ "baseline_period": "FY25A",
+ "explicit_periods": [
+  "FY26E",
+  "FY27E"
+ ],
+ "stub_of": {
+  "9MA": "FY26E",
+  "Q4E": "FY26E"
+ },
+ "as_of": "2026-12-19",
+ "lines": [
+  {
+   "name": "Natroba (U.S. product)",
+   "pattern": "mature or declining (Medicaid volume loss; commercial channels offsetting)",
+   "periods": {
+    "FY24A": {
+     "value": 11.95,
+     "tag": "A",
+     "citation": {
+      "id": "A2",
+      "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
     },
-    {
-      "name": "Canadian product portfolio",
-      "periods": {
-        "FY24A": {
-          "value": 14.79,
-          "tag": "A",
-          "citation": {
-            "id": "A2",
-            "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "FY25A": {
-          "value": 16.907,
-          "tag": "A",
-          "citation": {
-            "id": "A2",
-            "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "YoY": {
-          "value": 0.143137,
-          "tag": "C",
-          "citation": {
-            "id": "C1",
-            "text": "FY25A / FY24A - 1 (A2).",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "H1A": {
-          "value": 9.121,
-          "tag": "A",
-          "citation": {
-            "id": "A6",
-            "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 39
-          }
-        },
-        "H2E": {
-          "value": 10.157456,
-          "tag": "S",
-          "citation": {
-            "id": "S3",
-            "text": "Unscaled H2 driver x scale C5. See source list.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 8
-          }
-        },
-        "FY26E": {
-          "value": 19.278456,
-          "tag": "C",
-          "citation": {
-            "id": "C6",
-            "text": "H1A (A6) + H2E.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 39
-          }
-        },
-        "FY27E": {
-          "value": 23.27136,
-          "tag": "S",
-          "citation": {
-            "id": "S4",
-            "text": "Unscaled FY27 driver x scale C7. See source list.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 8
-          }
-        }
-      },
-      "gross_margin": {
-        "value": 0.71,
-        "tag": "A",
-        "citation": {
-          "id": "A9",
-          "text": "Line gross margin used for H2 and FY27.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 9
-        }
-      }
+    "FY25A": {
+     "value": 29.99,
+     "tag": "A",
+     "citation": {
+      "id": "A2_2",
+      "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
     },
-    {
-      "name": "Licensing (U.S.)",
-      "periods": {
-        "FY24A": {
-          "value": 6.623,
-          "tag": "A",
-          "citation": {
-            "id": "A2",
-            "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "FY25A": {
-          "value": 3.554,
-          "tag": "A",
-          "citation": {
-            "id": "A2",
-            "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "YoY": {
-          "value": -0.463385,
-          "tag": "C",
-          "citation": {
-            "id": "C1",
-            "text": "FY25A / FY24A - 1 (A2).",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-            "page": 83
-          }
-        },
-        "H1A": {
-          "value": 2.264,
-          "tag": "A",
-          "citation": {
-            "id": "A6",
-            "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 39
-          }
-        },
-        "H2E": {
-          "value": 1.491791,
-          "tag": "S",
-          "citation": {
-            "id": "S5",
-            "text": "Unscaled H2 driver x scale C5. See source list.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 8
-          }
-        },
-        "FY26E": {
-          "value": 3.755791,
-          "tag": "C",
-          "citation": {
-            "id": "C6",
-            "text": "H1A (A6) + H2E.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 39
-          }
-        },
-        "FY27E": {
-          "value": 3.760734,
-          "tag": "S",
-          "citation": {
-            "id": "S6",
-            "text": "Unscaled FY27 driver x scale C7. See source list.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 8
-          }
-        }
-      },
-      "gross_margin": {
-        "value": 0.962575,
-        "tag": "C",
-        "citation": {
-          "id": "C8",
-          "text": "Line gross margin used for H2 and FY27.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 9
-        }
-      }
+    "YoY": {
+     "value": 1.509623,
+     "tag": "C",
+     "citation": {
+      "id": "C2",
+      "text": "FY25A / FY24A - 1 (A2).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "9MA": {
+     "value": 20.326,
+     "tag": "A",
+     "citation": {
+      "id": "A5",
+      "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "Q4E": {
+     "value": 6.624418,
+     "tag": "S",
+     "citation": {
+      "id": "S1",
+      "text": "Unscaled Q4 driver (S1) x Q4 scale.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "FY26E": {
+     "value": 26.950418,
+     "tag": "C",
+     "citation": {
+      "id": "C6",
+      "text": "9MA (A5) + Q4E.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "FY27E": {
+     "value": 27.587727,
+     "tag": "S",
+     "citation": {
+      "id": "S4",
+      "text": "Unscaled FY27 driver (S4) x FY27 scale.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
     }
-  ],
-  "totals": {
+   },
+   "gross_margin": {
+    "value": 0.86,
+    "tag": "A",
+    "citation": {
+     "id": "A13",
+     "text": "Line gross margin used for Q4 2026E and FY2027E.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 10
+    }
+   }
+  },
+  {
+   "name": "Canadian product portfolio",
+   "pattern": "ramping (Epuris public drug plan coverage)",
+   "periods": {
+    "FY24A": {
+     "value": 14.79,
+     "tag": "A",
+     "citation": {
+      "id": "A2_3",
+      "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "FY25A": {
+     "value": 16.907,
+     "tag": "A",
+     "citation": {
+      "id": "A2_4",
+      "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "YoY": {
+     "value": 0.143137,
+     "tag": "C",
+     "citation": {
+      "id": "C2_2",
+      "text": "FY25A / FY24A - 1 (A2).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "9MA": {
+     "value": 13.454,
+     "tag": "A",
+     "citation": {
+      "id": "A5_2",
+      "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "Q4E": {
+     "value": 4.507627,
+     "tag": "S",
+     "citation": {
+      "id": "S2",
+      "text": "Unscaled Q4 driver (S2) x Q4 scale.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "FY26E": {
+     "value": 17.961627,
+     "tag": "C",
+     "citation": {
+      "id": "C6_2",
+      "text": "9MA (A5) + Q4E.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "FY27E": {
+     "value": 20.226407,
+     "tag": "S",
+     "citation": {
+      "id": "S5",
+      "text": "Unscaled FY27 driver (S5) x FY27 scale.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    }
+   },
+   "gross_margin": {
+    "value": 0.71,
+    "tag": "A",
+    "citation": {
+     "id": "A13_2",
+     "text": "Line gross margin used for Q4 2026E and FY2027E.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 10
+    }
+   }
+  },
+  {
+   "name": "Licensing (U.S.)",
+   "pattern": "mature or declining (Absorica competition; lumpy shipments)",
+   "periods": {
+    "FY24A": {
+     "value": 6.623,
+     "tag": "A",
+     "citation": {
+      "id": "A2_5",
+      "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "FY25A": {
+     "value": 3.554,
+     "tag": "A",
+     "citation": {
+      "id": "A2_6",
+      "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "YoY": {
+     "value": -0.463385,
+     "tag": "C",
+     "citation": {
+      "id": "C2_3",
+      "text": "FY25A / FY24A - 1 (A2).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+      "page": 83
+     }
+    },
+    "9MA": {
+     "value": 3.492,
+     "tag": "A",
+     "citation": {
+      "id": "A5_3",
+      "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "Q4E": {
+     "value": 1.148568,
+     "tag": "S",
+     "citation": {
+      "id": "S3",
+      "text": "Unscaled Q4 driver (S3) x Q4 scale.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "FY26E": {
+     "value": 4.640568,
+     "tag": "C",
+     "citation": {
+      "id": "C6_3",
+      "text": "9MA (A5) + Q4E.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "FY27E": {
+     "value": 4.512893,
+     "tag": "S",
+     "citation": {
+      "id": "S6",
+      "text": "Unscaled FY27 driver (S6) x FY27 scale.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    }
+   },
+   "gross_margin": {
+    "value": 0.95083,
+    "tag": "C",
+    "citation": {
+     "id": "C7",
+     "text": "Line gross margin used for Q4 2026E and FY2027E.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 10
+    }
+   }
+  }
+ ],
+ "totals": {
+  "revenue": {
+   "FY24A": {
+    "value": 33.363,
+    "tag": "A",
+    "citation": {
+     "id": "A1",
+     "text": "Net revenue 2024.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 8
+    }
+   },
+   "FY25A": {
+    "value": 50.451,
+    "tag": "A",
+    "citation": {
+     "id": "A1_2",
+     "text": "Net revenue 2025.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 8
+    }
+   },
+   "YoY": {
+    "value": 0.512184,
+    "tag": "C",
+    "citation": {
+     "id": "C2_4",
+     "text": "FY25A / FY24A - 1 (A1).",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 8
+    }
+   },
+   "9MA": {
+    "value": 37.272,
+    "tag": "A",
+    "citation": {
+     "id": "A6",
+     "text": "Net revenue nine months ended September 30, 2026.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   },
+   "Q4E": {
+    "value": 12.280613,
+    "tag": "C",
+    "citation": {
+     "id": "C4",
+     "text": "FY2026E consensus (USD, C3) - 9MA (A6).",
+     "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+     "page_status": "unverified"
+    }
+   },
+   "FY26E": {
+    "value": 49.552613,
+    "tag": "E",
+    "citation": {
+     "id": "E1",
+     "text": "Yahoo revenue consensus FY2026 (avg), CAD, 4 analysts, 19 December 2026, converted at C1.",
+     "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+     "page_status": "unverified"
+    }
+   },
+   "FY27E": {
+    "value": 52.327028,
+    "tag": "E",
+    "citation": {
+     "id": "E1_2",
+     "text": "Yahoo revenue consensus FY2027 (avg), CAD, 4 analysts, 19 December 2026, converted at C1.",
+     "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+     "page_status": "unverified"
+    }
+   }
+  },
+  "gross_margin": {
+   "FY24A": {
+    "value": 0.722447,
+    "tag": "C",
+    "citation": {
+     "id": "C8",
+     "text": "(A1 - A4) / A1.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 9
+    }
+   },
+   "FY25A": {
+    "value": 0.801213,
+    "tag": "C",
+    "citation": {
+     "id": "C8_2",
+     "text": "(A1 - A4) / A1.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 9
+    }
+   },
+   "9MA": {
+    "value": 0.814365,
+    "tag": "C",
+    "citation": {
+     "id": "C8_3",
+     "text": "A6 gross profit / A6 net revenue.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   },
+   "FY26E": {
+    "value": 0.814135,
+    "tag": "C",
+    "citation": {
+     "id": "C9",
+     "text": "(9M gross profit + Q4E line gross profit) / FY26E revenue.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 10
+    }
+   },
+   "FY27E": {
+    "value": 0.809853,
+    "tag": "C",
+    "citation": {
+     "id": "C9_2",
+     "text": "Sum of FY27E line revenue x line margin / FY27E revenue.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 10
+    }
+   }
+  },
+  "ebitda": {
+   "FY24A": {
+    "value": 15.684,
+    "tag": "A",
+    "citation": {
+     "id": "A3",
+     "text": "Adjusted EBITDA 2024.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 14
+    }
+   },
+   "FY25A": {
+    "value": 28.057,
+    "tag": "A",
+    "citation": {
+     "id": "A3_2",
+     "text": "Adjusted EBITDA 2025.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 14
+    }
+   },
+   "YoY": {
+    "value": 0.788893,
+    "tag": "C",
+    "citation": {
+     "id": "C2_5",
+     "text": "FY25A / FY24A - 1 (A3).",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 14
+    }
+   },
+   "9MA": {
+    "value": 21.789,
+    "tag": "A",
+    "citation": {
+     "id": "A6_2",
+     "text": "Adjusted EBITDA nine months ended September 30, 2026.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   },
+   "Q4E": {
+    "value": 6.869508,
+    "tag": "C",
+    "citation": {
+     "id": "C10",
+     "text": "Q4E gross profit - Q3 2026 cash opex (C5).",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 11
+    }
+   },
+   "FY26E": {
+    "value": 28.658508,
+    "tag": "C",
+    "citation": {
+     "id": "C10_2",
+     "text": "9MA adjusted EBITDA (A6) + Q4E.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   },
+   "FY27E": {
+    "value": 29.522791,
+    "tag": "S",
+    "citation": {
+     "id": "S7",
+     "text": "FY27E gross profit - 4 x Q3 cash opex x (1 + inflation).",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 11
+    }
+   }
+  },
+  "ebitda_margin": {
+   "FY26E": {
+    "value": 0.578345,
+    "tag": "C",
+    "citation": {
+     "id": "C11",
+     "text": "FY26E adjusted EBITDA / revenue.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   },
+   "FY27E": {
+    "value": 0.564198,
+    "tag": "C",
+    "citation": {
+     "id": "C11_2",
+     "text": "FY27E adjusted EBITDA / revenue.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   }
+  }
+ },
+ "organic": {
+  "revenue": {
+   "FY25A": {
+    "value": 50.451,
+    "tag": "A",
+    "citation": {
+     "id": "A1_2",
+     "text": "Organic = total; no deal in the window.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 8
+    }
+   },
+   "FY26E": {
+    "value": 49.552613,
+    "tag": "E",
+    "citation": {
+     "id": "E1",
+     "text": "Organic = total.",
+     "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+     "page_status": "unverified"
+    }
+   },
+   "FY27E": {
+    "value": 52.327028,
+    "tag": "E",
+    "citation": {
+     "id": "E1_2",
+     "text": "Organic = total.",
+     "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+     "page_status": "unverified"
+    }
+   }
+  },
+  "ebitda": {
+   "FY25A": {
+    "value": 28.057,
+    "tag": "A",
+    "citation": {
+     "id": "A3_2",
+     "text": "Organic = total.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+     "page": 14
+    }
+   },
+   "FY26E": {
+    "value": 28.658508,
+    "tag": "C",
+    "citation": {
+     "id": "C10_2",
+     "text": "Organic = total.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 5
+    }
+   },
+   "FY27E": {
+    "value": 29.522791,
+    "tag": "S",
+    "citation": {
+     "id": "S7",
+     "text": "Organic = total.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 11
+    }
+   }
+  }
+ },
+ "finagle": {
+  "sales_growth": {
+   "value": [
+    -0.01780711309923777,
+    0.055989262022869246
+   ],
+   "tag": "C",
+   "citation": {
+    "id": "C12",
+    "text": "Revenue growth FY26E, FY27E off FY25A (base).",
+    "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+    "page_status": "unverified"
+   }
+  },
+  "ebitda_growth": {
+   "value": [
+    0.021438801301518984,
+    0.03015796827212891
+   ],
+   "tag": "C",
+   "citation": {
+    "id": "C12_2",
+    "text": "Adjusted EBITDA growth FY26E, FY27E off FY25A (base).",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 5
+   }
+  },
+  "me": {
+   "value": 0.564198,
+   "tag": "C",
+   "citation": {
+    "id": "C13",
+    "text": "FY27E adjusted EBITDA / FY27E revenue (base).",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 5
+   }
+  },
+  "mc": {
+   "value": 0.687025,
+   "tag": "S",
+   "citation": {
+    "id": "S8",
+    "text": "Average of me and FY27E gross margin (base).",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 10
+   }
+  },
+  "gsnext": {
+   "value": 0.01888,
+   "tag": "S",
+   "citation": {
+    "id": "S9",
+    "text": "FY2028E line build / FY2027E revenue - 1 (base).",
+    "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/",
+    "page_status": "unverified"
+   }
+  },
+  "ebitda_basis": {
+   "value": "organic",
+   "tag": "S",
+   "citation": {
+    "id": "S10",
+    "text": "Existing business only; no acquisition in the window.",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 11
+   }
+  },
+  "acquisition_disclosure": {
+   "status": {
+    "value": "none",
+    "tag": "G",
+    "citation": {
+     "id": "G6",
+     "text": "Acquisition opportunity ultimately did not materialize.",
+     "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+     "page": 11
+    }
+   }
+  }
+ },
+ "views": {
+  "used": {
+   "revenue": "consensus",
+   "ebitda": "bottom_up"
+  },
+  "revenue": {
+   "FY26E": {
+    "bottom_up": {
+     "value": 49.717612,
+     "tag": "C",
+     "citation": {
+      "id": "C15",
+      "text": "Sum of unscaled lines, FY26E.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "top_down": {
+     "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+    },
+    "calibrated_top_down": {
+     "absent": "No guidance range, so no C."
+    },
+    "consensus": {
+     "value": 49.552613,
+     "tag": "E",
+     "citation": {
+      "id": "E1",
+      "text": "Yahoo revenue consensus mean FY26E, CAD converted at C1.",
+      "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+      "page_status": "unverified"
+     },
+     "analysts": 4,
+     "as_of": "2026-12-19"
+    }
+   },
+   "FY27E": {
+    "bottom_up": {
+     "value": 51.287031,
+     "tag": "C",
+     "citation": {
+      "id": "C15_2",
+      "text": "Sum of unscaled lines, FY27E.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 41
+     }
+    },
+    "top_down": {
+     "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+    },
+    "calibrated_top_down": {
+     "absent": "No guidance range, so no C."
+    },
+    "consensus": {
+     "value": 52.327028,
+     "tag": "E",
+     "citation": {
+      "id": "E1_2",
+      "text": "Yahoo revenue consensus mean FY27E, CAD converted at C1.",
+      "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+      "page_status": "unverified"
+     },
+     "analysts": 4,
+     "as_of": "2026-12-19"
+    }
+   }
+  },
+  "ebitda": {
+   "FY26E": {
+    "bottom_up": {
+     "value": 28.658508,
+     "tag": "C",
+     "citation": {
+      "id": "C16",
+      "text": "Cost build on the Consensus revenue base, FY26E (2e: no EBITDA Consensus). Unscaled-revenue cost build: 28.793.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 11
+     }
+    },
+    "top_down": {
+     "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+    },
+    "calibrated_top_down": {
+     "absent": "No guidance range, so no C."
+    },
+    "consensus": {
+     "absent": "Yahoo publishes revenue and EPS estimates only; no EBITDA consensus."
+    }
+   },
+   "FY27E": {
+    "bottom_up": {
+     "value": 29.522791,
+     "tag": "C",
+     "citation": {
+      "id": "C16_2",
+      "text": "Cost build on the Consensus revenue base, FY27E (2e: no EBITDA Consensus). Unscaled-revenue cost build: 28.681.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 11
+     }
+    },
+    "top_down": {
+     "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+    },
+    "calibrated_top_down": {
+     "absent": "No guidance range, so no C."
+    },
+    "consensus": {
+     "absent": "Yahoo publishes revenue and EPS estimates only; no EBITDA consensus."
+    }
+   }
+  },
+  "ratios": {
+   "FY26E": {
     "revenue": {
+     "bottom_up_over_base": {
+      "value": 1.00333,
+      "tag": "C",
+      "citation": {
+       "id": "C17",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "top_down_over_base": {
+      "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+     },
+     "calibrated_top_down_over_base": {
+      "absent": "No guidance range."
+     },
+     "consensus_over_base": {
+      "value": 1.0,
+      "tag": "C",
+      "citation": {
+       "id": "C17_2",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "bottom_up_over_calibrated_top_down": {
+      "absent": "No calibrated top-down."
+     },
+     "bottom_up_over_consensus": {
+      "value": 1.00333,
+      "tag": "C",
+      "citation": {
+       "id": "C17",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     }
+    },
+    "ebitda": {
+     "bottom_up_over_base": {
+      "value": 1.0,
+      "tag": "C",
+      "citation": {
+       "id": "C17_2",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "top_down_over_base": {
+      "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+     },
+     "calibrated_top_down_over_base": {
+      "absent": "No guidance range."
+     },
+     "consensus_over_base": {
+      "absent": "No EBITDA consensus."
+     },
+     "bottom_up_over_calibrated_top_down": {
+      "absent": "No calibrated top-down."
+     },
+     "bottom_up_over_consensus": {
+      "absent": "No EBITDA consensus."
+     }
+    }
+   },
+   "FY27E": {
+    "revenue": {
+     "bottom_up_over_base": {
+      "value": 0.980125,
+      "tag": "C",
+      "citation": {
+       "id": "C17_3",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "top_down_over_base": {
+      "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+     },
+     "calibrated_top_down_over_base": {
+      "absent": "No guidance range."
+     },
+     "consensus_over_base": {
+      "value": 1.0,
+      "tag": "C",
+      "citation": {
+       "id": "C17_2",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "bottom_up_over_calibrated_top_down": {
+      "absent": "No calibrated top-down."
+     },
+     "bottom_up_over_consensus": {
+      "value": 0.980125,
+      "tag": "C",
+      "citation": {
+       "id": "C17_3",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     }
+    },
+    "ebitda": {
+     "bottom_up_over_base": {
+      "value": 1.0,
+      "tag": "C",
+      "citation": {
+       "id": "C17_2",
+       "text": "View / base.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "top_down_over_base": {
+      "absent": "No revenue or EBITDA guidance range; Cipher gives no numeric outlook (G1)."
+     },
+     "calibrated_top_down_over_base": {
+      "absent": "No guidance range."
+     },
+     "consensus_over_base": {
+      "absent": "No EBITDA consensus."
+     },
+     "bottom_up_over_calibrated_top_down": {
+      "absent": "No calibrated top-down."
+     },
+     "bottom_up_over_consensus": {
+      "absent": "No EBITDA consensus."
+     }
+    }
+   }
+  }
+ },
+ "cash_share_adjustments": {
+  "base": [
+   {
+    "kind": "cash",
+    "name": "Piclidenoson (CF-101) development and regulatory milestones payable to Can-Fite",
+    "when": {
+     "value": "2027-12-31",
+     "tag": "S",
+     "citation": {
+      "id": "S13",
+      "text": "No payment date given; placed at FY2027 year-end.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 18
+     }
+    },
+    "probability": {
+     "value": 0.5,
+     "tag": "S",
+     "citation": {
+      "id": "S12",
+      "text": "Contingent on clinical and regulatory milestones; probability assumed.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 18
+     }
+    },
+    "amount": {
+     "value": -0.693193,
+     "tag": "G",
+     "citation": {
+      "id": "A27",
+      "text": "CDN$1.0 million converted at C1 = -0.693 USD.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 18
+     }
+    }
+   }
+  ]
+ },
+ "bridge": {
+  "fx_cad_per_usd": {
+   "value": 1.4426,
+   "tag": "C",
+   "citation": {
+    "id": "C1",
+    "text": "Bank of Canada USD/CAD 18 December 2026.",
+    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5",
+    "page_status": "unverified"
+   }
+  },
+  "q3_cash_opex": {
+   "value": 3.12,
+   "tag": "C",
+   "citation": {
+    "id": "C5",
+    "text": "Q3 2026 cash operating cost.",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 11
+   }
+  },
+  "licensing_gross_margin": {
+   "value": 0.95083,
+   "tag": "C",
+   "citation": {
+    "id": "C7",
+    "text": "Residual licensing gross margin, nine months 2026.",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 10
+   }
+  },
+  "q4_scale": {
+   "value": 0.986742,
+   "tag": "C",
+   "citation": {
+    "id": "C14",
+    "text": "Base Q4 2026E scale.",
+    "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+    "page_status": "unverified"
+   }
+  },
+  "fy27_scale": {
+   "value": 1.020278,
+   "tag": "C",
+   "citation": {
+    "id": "C14_2",
+    "text": "Base FY2027E scale.",
+    "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+    "page_status": "unverified"
+   }
+  },
+  "unscaled_fy26_revenue": {
+   "value": 49.717612,
+   "tag": "C",
+   "citation": {
+    "id": "C15",
+    "text": "Bottom-up FY26E revenue.",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 41
+   }
+  },
+  "unscaled_fy27_revenue": {
+   "value": 51.287031,
+   "tag": "C",
+   "citation": {
+    "id": "C15_2",
+    "text": "Bottom-up FY27E revenue.",
+    "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+    "page": 41
+   }
+  },
+  "fy28_build_revenue": {
+   "value": 53.314967,
+   "tag": "S",
+   "citation": {
+    "id": "S9_2",
+    "text": "FY2028E line build for gsnext.",
+    "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/",
+    "page_status": "unverified"
+   }
+  }
+ },
+ "scenarios": {
+  "bear": {
+   "description": "Revenue at the consensus low; bear line margins 84%/70% and FY27 opex +8%.",
+   "lines": [
+    {
+     "name": "Natroba (U.S. product)",
+     "pattern": "mature or declining (Medicaid volume loss; commercial channels offsetting)",
+     "periods": {
       "FY24A": {
-        "value": 33.363,
-        "tag": "A",
-        "citation": {
-          "id": "A1",
-          "text": "Net revenue 2024, 2025 annual report.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 8
-        }
+       "value": 11.95,
+       "tag": "A",
+       "citation": {
+        "id": "A2",
+        "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
       },
       "FY25A": {
-        "value": 50.451,
-        "tag": "A",
-        "citation": {
-          "id": "A1",
-          "text": "Net revenue 2025, 2025 annual report.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 8
-        }
+       "value": 29.99,
+       "tag": "A",
+       "citation": {
+        "id": "A2_2",
+        "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
       },
       "YoY": {
-        "value": 0.512184,
-        "tag": "C",
-        "citation": {
-          "id": "C1",
-          "text": "A1 FY25 / FY24 - 1.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 8
-        }
+       "value": 1.509623,
+       "tag": "C",
+       "citation": {
+        "id": "C2",
+        "text": "FY25A / FY24A - 1 (A2).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
       },
-      "H1A": {
-        "value": 24.572,
-        "tag": "A",
-        "citation": {
-          "id": "A5",
-          "text": "Net revenue YTD Q2 2026.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 5
-        }
+      "9MA": {
+       "value": 20.326,
+       "tag": "A",
+       "citation": {
+        "id": "A5",
+        "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
       },
-      "H2E": {
-        "value": 27.438308,
-        "tag": "C",
-        "citation": {
-          "id": "C4",
-          "text": "E1 FY26 consensus (USD) - A5.",
-          "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-        }
+      "Q4E": {
+       "value": 6.025092,
+       "tag": "S",
+       "citation": {
+        "id": "S1_2",
+        "text": "Unscaled Q4 driver (S1) x Q4 scale (bear).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
       },
       "FY26E": {
-        "value": 52.010308,
-        "tag": "E",
-        "citation": {
-          "id": "E1",
-          "text": "Mean FY26 revenue consensus, Yahoo/yfinance 2026-10-22, CAD converted at C3.",
-          "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-        }
+       "value": 26.351092,
+       "tag": "C",
+       "citation": {
+        "id": "C6_4",
+        "text": "9MA (A5) + Q4E.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
       },
       "FY27E": {
-        "value": 59.720751,
-        "tag": "E",
-        "citation": {
-          "id": "E1",
-          "text": "Mean FY27 revenue consensus, Yahoo/yfinance 2026-10-22, CAD converted at C3.",
-          "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-        }
+       "value": 26.149149,
+       "tag": "S",
+       "citation": {
+        "id": "S4_2",
+        "text": "Unscaled FY27 driver (S4) x FY27 scale (bear).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
       }
+     },
+     "gross_margin": {
+      "value": 0.84,
+      "tag": "S",
+      "citation": {
+       "id": "S11",
+       "text": "Line gross margin used for Q4 2026E and FY2027E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
+    },
+    {
+     "name": "Canadian product portfolio",
+     "pattern": "ramping (Epuris public drug plan coverage)",
+     "periods": {
+      "FY24A": {
+       "value": 14.79,
+       "tag": "A",
+       "citation": {
+        "id": "A2_3",
+        "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "FY25A": {
+       "value": 16.907,
+       "tag": "A",
+       "citation": {
+        "id": "A2_4",
+        "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "YoY": {
+       "value": 0.143137,
+       "tag": "C",
+       "citation": {
+        "id": "C2_2",
+        "text": "FY25A / FY24A - 1 (A2).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "9MA": {
+       "value": 13.454,
+       "tag": "A",
+       "citation": {
+        "id": "A5_2",
+        "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "Q4E": {
+       "value": 4.099811,
+       "tag": "S",
+       "citation": {
+        "id": "S2_2",
+        "text": "Unscaled Q4 driver (S2) x Q4 scale (bear).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY26E": {
+       "value": 17.553811,
+       "tag": "C",
+       "citation": {
+        "id": "C6_5",
+        "text": "9MA (A5) + Q4E.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY27E": {
+       "value": 19.17169,
+       "tag": "S",
+       "citation": {
+        "id": "S5_2",
+        "text": "Unscaled FY27 driver (S5) x FY27 scale (bear).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      }
+     },
+     "gross_margin": {
+      "value": 0.7,
+      "tag": "S",
+      "citation": {
+       "id": "S11_2",
+       "text": "Line gross margin used for Q4 2026E and FY2027E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
+    },
+    {
+     "name": "Licensing (U.S.)",
+     "pattern": "mature or declining (Absorica competition; lumpy shipments)",
+     "periods": {
+      "FY24A": {
+       "value": 6.623,
+       "tag": "A",
+       "citation": {
+        "id": "A2_5",
+        "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "FY25A": {
+       "value": 3.554,
+       "tag": "A",
+       "citation": {
+        "id": "A2_6",
+        "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "YoY": {
+       "value": -0.463385,
+       "tag": "C",
+       "citation": {
+        "id": "C2_3",
+        "text": "FY25A / FY24A - 1 (A2).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "9MA": {
+       "value": 3.492,
+       "tag": "A",
+       "citation": {
+        "id": "A5_3",
+        "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "Q4E": {
+       "value": 1.044654,
+       "tag": "S",
+       "citation": {
+        "id": "S3_2",
+        "text": "Unscaled Q4 driver (S3) x Q4 scale (bear).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY26E": {
+       "value": 4.536654,
+       "tag": "C",
+       "citation": {
+        "id": "C6_6",
+        "text": "9MA (A5) + Q4E.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY27E": {
+       "value": 4.277566,
+       "tag": "S",
+       "citation": {
+        "id": "S6_2",
+        "text": "Unscaled FY27 driver (S6) x FY27 scale (bear).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      }
+     },
+     "gross_margin": {
+      "value": 0.95083,
+      "tag": "C",
+      "citation": {
+       "id": "C7",
+       "text": "Line gross margin used for Q4 2026E and FY2027E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
+    }
+   ],
+   "totals": {
+    "revenue": {
+     "FY24A": {
+      "value": 33.363,
+      "tag": "A",
+      "citation": {
+       "id": "A1",
+       "text": "Net revenue 2024.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
+      }
+     },
+     "FY25A": {
+      "value": 50.451,
+      "tag": "A",
+      "citation": {
+       "id": "A1_2",
+       "text": "Net revenue 2025.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
+      }
+     },
+     "YoY": {
+      "value": 0.512184,
+      "tag": "C",
+      "citation": {
+       "id": "C2_4",
+       "text": "FY25A / FY24A - 1 (A1).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
+      }
+     },
+     "9MA": {
+      "value": 37.272,
+      "tag": "A",
+      "citation": {
+       "id": "A6",
+       "text": "Net revenue nine months ended September 30, 2026.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "Q4E": {
+      "value": 11.169557,
+      "tag": "C",
+      "citation": {
+       "id": "C4_2",
+       "text": "FY2026E consensus (USD, C3) - 9MA (A6).",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "FY26E": {
+      "value": 48.441557,
+      "tag": "E",
+      "citation": {
+       "id": "E1_3",
+       "text": "Yahoo revenue consensus FY2026 (low), CAD, 4 analysts, 19 December 2026, converted at C1.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "FY27E": {
+      "value": 49.598406,
+      "tag": "E",
+      "citation": {
+       "id": "E1_4",
+       "text": "Yahoo revenue consensus FY2027 (low), CAD, 4 analysts, 19 December 2026, converted at C1.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     }
     },
     "gross_margin": {
-      "FY25A": {
-        "value": 0.801213,
-        "tag": "C",
-        "citation": {
-          "id": "C9",
-          "text": "(A1 revenue - A3 cost of products sold) / revenue.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 9
-        }
-      },
-      "H1A": {
-        "value": 0.813772,
-        "tag": "A",
-        "citation": {
-          "id": "A5",
-          "text": "Gross profit 19,996 / net revenue 24,572, YTD Q2 2026.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 5
-        }
-      },
-      "FY26E": {
-        "value": 0.811807,
-        "tag": "C",
-        "citation": {
-          "id": "C10",
-          "text": "(A5 H1 gross profit + sum of H2 line revenue x line margin) / FY26 revenue.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 9
-        }
-      },
-      "FY27E": {
-        "value": 0.808009,
-        "tag": "C",
-        "citation": {
-          "id": "C10",
-          "text": "Sum of FY27 line revenue x line margin / FY27 revenue.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 9
-        }
+     "FY24A": {
+      "value": 0.722447,
+      "tag": "C",
+      "citation": {
+       "id": "C8",
+       "text": "(A1 - A4) / A1.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 9
       }
+     },
+     "FY25A": {
+      "value": 0.801213,
+      "tag": "C",
+      "citation": {
+       "id": "C8_2",
+       "text": "(A1 - A4) / A1.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 9
+      }
+     },
+     "9MA": {
+      "value": 0.814365,
+      "tag": "C",
+      "citation": {
+       "id": "C8_3",
+       "text": "A6 gross profit / A6 net revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY26E": {
+      "value": 0.810817,
+      "tag": "C",
+      "citation": {
+       "id": "C9_3",
+       "text": "(9M gross profit + Q4E line gross profit) / FY26E revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     },
+     "FY27E": {
+      "value": 0.795443,
+      "tag": "C",
+      "citation": {
+       "id": "C9_4",
+       "text": "Sum of FY27E line revenue x line margin / FY27E revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
     },
     "ebitda": {
-      "FY24A": {
-        "value": 15.684,
-        "tag": "A",
-        "citation": {
-          "id": "A4",
-          "text": "Adjusted EBITDA 2024 reconciliation.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 14
-        }
-      },
-      "FY25A": {
-        "value": 28.057,
-        "tag": "A",
-        "citation": {
-          "id": "A4",
-          "text": "Adjusted EBITDA 2025 reconciliation.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 14
-        }
-      },
-      "YoY": {
-        "value": 0.788893,
-        "tag": "C",
-        "citation": {
-          "id": "C1",
-          "text": "A4 FY25/FY24 - 1.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 14
-        }
-      },
-      "H1A": {
-        "value": 14.552,
-        "tag": "A",
-        "citation": {
-          "id": "A7",
-          "text": "Adjusted EBITDA six months ended June 30, 2026.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 13
-        }
-      },
-      "H2E": {
-        "value": 16.512347,
-        "tag": "C",
-        "citation": {
-          "id": "C11",
-          "text": "H2 gross profit (C10 inputs) - 2 x Q2 cash opex C2.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 10
-        }
-      },
-      "FY26E": {
-        "value": 31.064347,
-        "tag": "C",
-        "citation": {
-          "id": "C11",
-          "text": "A7 + H2E. No EBITDA guidance or EBITDA consensus.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 13
-        }
-      },
-      "FY27E": {
-        "value": 36.48406,
-        "tag": "S",
-        "citation": {
-          "id": "S7",
-          "text": "FY27 gross profit - 4 x C2 x (1 + inflation S7).",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 10
-        }
+     "FY24A": {
+      "value": 15.684,
+      "tag": "A",
+      "citation": {
+       "id": "A3",
+       "text": "Adjusted EBITDA 2024.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
       }
+     },
+     "FY25A": {
+      "value": 28.057,
+      "tag": "A",
+      "citation": {
+       "id": "A3_2",
+       "text": "Adjusted EBITDA 2025.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
+      }
+     },
+     "YoY": {
+      "value": 0.788893,
+      "tag": "C",
+      "citation": {
+       "id": "C2_5",
+       "text": "FY25A / FY24A - 1 (A3).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
+      }
+     },
+     "9MA": {
+      "value": 21.789,
+      "tag": "A",
+      "citation": {
+       "id": "A6_2",
+       "text": "Adjusted EBITDA nine months ended September 30, 2026.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "Q4E": {
+      "value": 5.804234,
+      "tag": "C",
+      "citation": {
+       "id": "C10_3",
+       "text": "Q4E gross profit - Q3 2026 cash opex (C5).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
+      }
+     },
+     "FY26E": {
+      "value": 27.593234,
+      "tag": "C",
+      "citation": {
+       "id": "C10_4",
+       "text": "9MA adjusted EBITDA (A6) + Q4E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY27E": {
+      "value": 25.974309,
+      "tag": "S",
+      "citation": {
+       "id": "S7_2",
+       "text": "FY27E gross profit - 4 x Q3 cash opex x (1 + inflation).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
+      }
+     }
     },
     "ebitda_margin": {
-      "FY25A": {
-        "value": 0.556124,
-        "tag": "C",
-        "citation": {
-          "id": "C12",
-          "text": "A4 / A1.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 14
-        }
-      },
-      "H1A": {
-        "value": 0.592219,
-        "tag": "C",
-        "citation": {
-          "id": "C12",
-          "text": "A7 / A5.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 13
-        }
-      },
-      "FY26E": {
-        "value": 0.597273,
-        "tag": "C",
-        "citation": {
-          "id": "C12",
-          "text": "C11 / E1.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 13
-        }
-      },
-      "FY27E": {
-        "value": 0.610911,
-        "tag": "C",
-        "citation": {
-          "id": "C12",
-          "text": "S7 / E1.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 13
-        }
+     "FY26E": {
+      "value": 0.569619,
+      "tag": "C",
+      "citation": {
+       "id": "C11_3",
+       "text": "FY26E adjusted EBITDA / revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
       }
+     },
+     "FY27E": {
+      "value": 0.523692,
+      "tag": "C",
+      "citation": {
+       "id": "C11_4",
+       "text": "FY27E adjusted EBITDA / revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     }
     }
-  },
-  "organic": {
+   },
+   "organic": {
     "revenue": {
-      "FY25A": {
-        "value": 50.451,
-        "tag": "A",
-        "citation": {
-          "id": "A1",
-          "text": "Organic = total; no deal in the window.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 8
-        }
-      },
-      "FY26E": {
-        "value": 52.010308,
-        "tag": "E",
-        "citation": {
-          "id": "E1",
-          "text": "Organic = total.",
-          "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-        }
-      },
-      "FY27E": {
-        "value": 59.720751,
-        "tag": "E",
-        "citation": {
-          "id": "E1",
-          "text": "Organic = total.",
-          "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-        }
+     "FY25A": {
+      "value": 50.451,
+      "tag": "A",
+      "citation": {
+       "id": "A1_2",
+       "text": "Organic = total; no deal in the window.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
       }
+     },
+     "FY26E": {
+      "value": 48.441557,
+      "tag": "E",
+      "citation": {
+       "id": "E1_3",
+       "text": "Organic = total.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "FY27E": {
+      "value": 49.598406,
+      "tag": "E",
+      "citation": {
+       "id": "E1_4",
+       "text": "Organic = total.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     }
     },
     "ebitda": {
-      "FY25A": {
-        "value": 28.057,
-        "tag": "A",
-        "citation": {
-          "id": "A4",
-          "text": "Organic = total.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-          "page": 14
-        }
-      },
-      "FY26E": {
-        "value": 31.064347,
-        "tag": "C",
-        "citation": {
-          "id": "C11",
-          "text": "Organic = total.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 13
-        }
-      },
-      "FY27E": {
-        "value": 36.48406,
-        "tag": "S",
-        "citation": {
-          "id": "S7",
-          "text": "Organic = total.",
-          "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-          "page": 10
-        }
+     "FY25A": {
+      "value": 28.057,
+      "tag": "A",
+      "citation": {
+       "id": "A3_2",
+       "text": "Organic = total.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
       }
+     },
+     "FY26E": {
+      "value": 27.593234,
+      "tag": "C",
+      "citation": {
+       "id": "C10_4",
+       "text": "Organic = total.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY27E": {
+      "value": 25.974309,
+      "tag": "S",
+      "citation": {
+       "id": "S7_2",
+       "text": "Organic = total.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
+      }
+     }
     }
-  },
-  "finagle": {
-    "note": "Operating-path leaves for the collaborative run. ebitda_basis and acquisition status are the forecast's; price, shares, rates and year-0 statements are Finagle's unless a prompt input states them.",
-    "ebitda_growth": {
-      "value": [
-        0.107187,
-        0.174467
-      ],
-      "tag": "C",
-      "citation": {
-        "id": "C13",
-        "text": "Organic adjusted EBITDA growth FY26, FY27 (A4, C11, S7).",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 13
-      }
-    },
+   },
+   "finagle": {
     "sales_growth": {
-      "value": [
-        0.030907,
-        0.148248
-      ],
-      "tag": "C",
-      "citation": {
-        "id": "C13",
-        "text": "Organic revenue growth FY26, FY27 (A1, E1).",
-        "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-      }
+     "value": [
+      -0.039829598796204846,
+      0.02388132874100668
+     ],
+     "tag": "C",
+     "citation": {
+      "id": "C12_3",
+      "text": "Revenue growth FY26E, FY27E off FY25A (bear).",
+      "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+      "page_status": "unverified"
+     }
+    },
+    "ebitda_growth": {
+     "value": [
+      -0.01652942885303532,
+      -0.058671087392039856
+     ],
+     "tag": "C",
+     "citation": {
+      "id": "C12_4",
+      "text": "Adjusted EBITDA growth FY26E, FY27E off FY25A (bear).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 5
+     }
     },
     "me": {
-      "value": 0.610911,
-      "tag": "C",
-      "citation": {
-        "id": "C14",
-        "text": "FY27 EBITDA / FY27 revenue.",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 13
-      }
+     "value": 0.523692,
+     "tag": "C",
+     "citation": {
+      "id": "C13_2",
+      "text": "FY27E adjusted EBITDA / FY27E revenue (bear).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 5
+     }
     },
     "mc": {
-      "value": 0.70946,
-      "tag": "S",
-      "citation": {
-        "id": "S8",
-        "text": "Average of me and FY27 gross margin.",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 9
-      }
+     "value": 0.659568,
+     "tag": "S",
+     "citation": {
+      "id": "S8_2",
+      "text": "Average of me and FY27E gross margin (bear).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 10
+     }
     },
     "gsnext": {
-      "value": 0.05,
-      "tag": "S",
-      "citation": {
-        "id": "S9",
-        "text": "First growth after FY27; see S9.",
-        "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/663762-q2-2026/"
-      }
+     "value": 0.01888,
+     "tag": "S",
+     "citation": {
+      "id": "S9",
+      "text": "FY2028E line build / FY2027E revenue - 1 (bear).",
+      "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/",
+      "page_status": "unverified"
+     }
     },
     "ebitda_basis": {
-      "value": "organic",
-      "tag": "S",
-      "citation": {
-        "id": "S10",
-        "text": "The explicit path is the existing business. The Q2 acquisition process did not close, so no acquired EBITDA is in the growth rates.",
-        "url": "https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026",
-        "page_status": "unverified"
-      }
+     "value": "organic",
+     "tag": "S",
+     "citation": {
+      "id": "S10",
+      "text": "Existing business only; no acquisition in the window.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 11
+     }
     },
     "acquisition_disclosure": {
-      "status": {
-        "value": "none",
-        "tag": "G",
-        "citation": {
-          "id": "G5",
-          "text": "We ultimately determined that not continuing with the process was the right decision at this time. Cipher -- and therefore, the deal did not materialize.",
-          "url": "https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026",
-          "page_status": "unverified"
-        }
+     "status": {
+      "value": "none",
+      "tag": "G",
+      "citation": {
+       "id": "G6",
+       "text": "Acquisition opportunity ultimately did not materialize.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
       }
+     }
     }
+   }
   },
-  "bridge": {
-    "fx_cad_per_usd": {
-      "value": 1.36222,
-      "tag": "C",
-      "citation": {
-        "id": "C3",
-        "text": "Yahoo FY25 'year ago revenue' CAD 68.725 / reported FY25 USD 50.451 (A1).",
-        "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-      }
-    },
-    "q2_cash_opex": {
-      "value": 2.857,
-      "tag": "C",
-      "citation": {
+  "bull": {
+   "description": "Revenue at the consensus high; base line margins and FY27 opex flat.",
+   "lines": [
+    {
+     "name": "Natroba (U.S. product)",
+     "pattern": "mature or declining (Medicaid volume loss; commercial channels offsetting)",
+     "periods": {
+      "FY24A": {
+       "value": 11.95,
+       "tag": "A",
+       "citation": {
+        "id": "A2",
+        "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "FY25A": {
+       "value": 29.99,
+       "tag": "A",
+       "citation": {
+        "id": "A2_2",
+        "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "YoY": {
+       "value": 1.509623,
+       "tag": "C",
+       "citation": {
         "id": "C2",
-        "text": "Q2 SG&A 3.439 - SBC 0.323 - acquisition/restructuring 0.259 (A8); R&D nil. Check: Q2 GP 9.699 - 2.857 = 6.842 = reported Q2 adjusted EBITDA.",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 10
+        "text": "FY25A / FY24A - 1 (A2).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "9MA": {
+       "value": 20.326,
+       "tag": "A",
+       "citation": {
+        "id": "A5",
+        "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "Q4E": {
+       "value": 7.055727,
+       "tag": "S",
+       "citation": {
+        "id": "S1_3",
+        "text": "Unscaled Q4 driver (S1) x Q4 scale (bull).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY26E": {
+       "value": 27.381727,
+       "tag": "C",
+       "citation": {
+        "id": "C6_7",
+        "text": "9MA (A5) + Q4E.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY27E": {
+       "value": 29.050271,
+       "tag": "S",
+       "citation": {
+        "id": "S4_3",
+        "text": "Unscaled FY27 driver (S4) x FY27 scale (bull).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
       }
+     },
+     "gross_margin": {
+      "value": 0.86,
+      "tag": "A",
+      "citation": {
+       "id": "A13",
+       "text": "Line gross margin used for Q4 2026E and FY2027E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
     },
-    "scale_h2": {
-      "value": 1.112446,
+    {
+     "name": "Canadian product portfolio",
+     "pattern": "ramping (Epuris public drug plan coverage)",
+     "periods": {
+      "FY24A": {
+       "value": 14.79,
+       "tag": "A",
+       "citation": {
+        "id": "A2_3",
+        "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "FY25A": {
+       "value": 16.907,
+       "tag": "A",
+       "citation": {
+        "id": "A2_4",
+        "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "YoY": {
+       "value": 0.143137,
+       "tag": "C",
+       "citation": {
+        "id": "C2_2",
+        "text": "FY25A / FY24A - 1 (A2).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "9MA": {
+       "value": 13.454,
+       "tag": "A",
+       "citation": {
+        "id": "A5_2",
+        "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "Q4E": {
+       "value": 4.801113,
+       "tag": "S",
+       "citation": {
+        "id": "S2_3",
+        "text": "Unscaled Q4 driver (S2) x Q4 scale (bull).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY26E": {
+       "value": 18.255113,
+       "tag": "C",
+       "citation": {
+        "id": "C6_8",
+        "text": "9MA (A5) + Q4E.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY27E": {
+       "value": 21.298697,
+       "tag": "S",
+       "citation": {
+        "id": "S5_3",
+        "text": "Unscaled FY27 driver (S5) x FY27 scale (bull).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      }
+     },
+     "gross_margin": {
+      "value": 0.71,
+      "tag": "A",
+      "citation": {
+       "id": "A13_2",
+       "text": "Line gross margin used for Q4 2026E and FY2027E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
+    },
+    {
+     "name": "Licensing (U.S.)",
+     "pattern": "mature or declining (Absorica competition; lumpy shipments)",
+     "periods": {
+      "FY24A": {
+       "value": 6.623,
+       "tag": "A",
+       "citation": {
+        "id": "A2_5",
+        "text": "FY2024 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "FY25A": {
+       "value": 3.554,
+       "tag": "A",
+       "citation": {
+        "id": "A2_6",
+        "text": "FY2025 line revenue, segment note 19, 2025 annual report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "YoY": {
+       "value": -0.463385,
+       "tag": "C",
+       "citation": {
+        "id": "C2_3",
+        "text": "FY25A / FY24A - 1 (A2).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+        "page": 83
+       }
+      },
+      "9MA": {
+       "value": 3.492,
+       "tag": "A",
+       "citation": {
+        "id": "A5_3",
+        "text": "Nine months ended September 30, 2026, segment note 15, Q3 2026 report.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "Q4E": {
+       "value": 1.22335,
+       "tag": "S",
+       "citation": {
+        "id": "S3_3",
+        "text": "Unscaled Q4 driver (S3) x Q4 scale (bull).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY26E": {
+       "value": 4.71535,
+       "tag": "C",
+       "citation": {
+        "id": "C6_9",
+        "text": "9MA (A5) + Q4E.",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      },
+      "FY27E": {
+       "value": 4.752141,
+       "tag": "S",
+       "citation": {
+        "id": "S6_3",
+        "text": "Unscaled FY27 driver (S6) x FY27 scale (bull).",
+        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+        "page": 41
+       }
+      }
+     },
+     "gross_margin": {
+      "value": 0.95083,
       "tag": "C",
       "citation": {
-        "id": "C5",
-        "text": "Consensus H2 / unscaled H2 line build.",
-        "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+       "id": "C7",
+       "text": "Line gross margin used for Q4 2026E and FY2027E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
       }
-    },
-    "scale_fy27": {
-      "value": 1.159111,
+     }
+    }
+   ],
+   "totals": {
+    "revenue": {
+     "FY24A": {
+      "value": 33.363,
+      "tag": "A",
+      "citation": {
+       "id": "A1",
+       "text": "Net revenue 2024.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
+      }
+     },
+     "FY25A": {
+      "value": 50.451,
+      "tag": "A",
+      "citation": {
+       "id": "A1_2",
+       "text": "Net revenue 2025.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
+      }
+     },
+     "YoY": {
+      "value": 0.512184,
       "tag": "C",
       "citation": {
-        "id": "C7",
-        "text": "FY27 consensus / unscaled FY27 line build.",
-        "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+       "id": "C2_4",
+       "text": "FY25A / FY24A - 1 (A1).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
       }
-    },
-    "licensing_gm": {
-      "value": 0.962575,
+     },
+     "9MA": {
+      "value": 37.272,
+      "tag": "A",
+      "citation": {
+       "id": "A6",
+       "text": "Net revenue nine months ended September 30, 2026.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "Q4E": {
+      "value": 13.08019,
       "tag": "C",
       "citation": {
-        "id": "C8",
-        "text": "(H1 gross profit A5 - Natroba and Canada line GP at A9 margins) / H1 licensing revenue A6.",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 9
+       "id": "C4_3",
+       "text": "FY2026E consensus (USD, C3) - 9MA (A6).",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
       }
+     },
+     "FY26E": {
+      "value": 50.35219,
+      "tag": "E",
+      "citation": {
+       "id": "E1_5",
+       "text": "Yahoo revenue consensus FY2026 (high), CAD, 4 analysts, 19 December 2026, converted at C1.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "FY27E": {
+      "value": 55.101109,
+      "tag": "E",
+      "citation": {
+       "id": "E1_6",
+       "text": "Yahoo revenue consensus FY2027 (high), CAD, 4 analysts, 19 December 2026, converted at C1.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     }
     },
-    "unscaled_h2": {
-      "value": 24.664835,
+    "gross_margin": {
+     "FY24A": {
+      "value": 0.722447,
+      "tag": "C",
+      "citation": {
+       "id": "C8",
+       "text": "(A1 - A4) / A1.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 9
+      }
+     },
+     "FY25A": {
+      "value": 0.801213,
+      "tag": "C",
+      "citation": {
+       "id": "C8_2",
+       "text": "(A1 - A4) / A1.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 9
+      }
+     },
+     "9MA": {
+      "value": 0.814365,
+      "tag": "C",
+      "citation": {
+       "id": "C8_3",
+       "text": "A6 gross profit / A6 net revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY26E": {
+      "value": 0.814124,
+      "tag": "C",
+      "citation": {
+       "id": "C9_5",
+       "text": "(9M gross profit + Q4E line gross profit) / FY26E revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     },
+     "FY27E": {
+      "value": 0.809853,
+      "tag": "C",
+      "citation": {
+       "id": "C9_2",
+       "text": "Sum of FY27E line revenue x line margin / FY27E revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 10
+      }
+     }
+    },
+    "ebitda": {
+     "FY24A": {
+      "value": 15.684,
+      "tag": "A",
+      "citation": {
+       "id": "A3",
+       "text": "Adjusted EBITDA 2024.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
+      }
+     },
+     "FY25A": {
+      "value": 28.057,
+      "tag": "A",
+      "citation": {
+       "id": "A3_2",
+       "text": "Adjusted EBITDA 2025.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
+      }
+     },
+     "YoY": {
+      "value": 0.788893,
+      "tag": "C",
+      "citation": {
+       "id": "C2_5",
+       "text": "FY25A / FY24A - 1 (A3).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
+      }
+     },
+     "9MA": {
+      "value": 21.789,
+      "tag": "A",
+      "citation": {
+       "id": "A6_2",
+       "text": "Adjusted EBITDA nine months ended September 30, 2026.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "Q4E": {
+      "value": 7.519914,
+      "tag": "C",
+      "citation": {
+       "id": "C10_5",
+       "text": "Q4E gross profit - Q3 2026 cash opex (C5).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
+      }
+     },
+     "FY26E": {
+      "value": 29.308914,
+      "tag": "C",
+      "citation": {
+       "id": "C10_6",
+       "text": "9MA adjusted EBITDA (A6) + Q4E.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY27E": {
+      "value": 32.143789,
       "tag": "S",
       "citation": {
-        "id": "S1",
-        "text": "Sum of S1, S3, S5 drivers (diagnostic only).",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 8
+       "id": "S7_3",
+       "text": "FY27E gross profit - 4 x Q3 cash opex x (1 + inflation).",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
       }
+     }
     },
-    "unscaled_fy27": {
-      "value": 51.522912,
+    "ebitda_margin": {
+     "FY26E": {
+      "value": 0.582078,
+      "tag": "C",
+      "citation": {
+       "id": "C11_5",
+       "text": "FY26E adjusted EBITDA / revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY27E": {
+      "value": 0.58336,
+      "tag": "C",
+      "citation": {
+       "id": "C11_6",
+       "text": "FY27E adjusted EBITDA / revenue.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     }
+    }
+   },
+   "organic": {
+    "revenue": {
+     "FY25A": {
+      "value": 50.451,
+      "tag": "A",
+      "citation": {
+       "id": "A1_2",
+       "text": "Organic = total; no deal in the window.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 8
+      }
+     },
+     "FY26E": {
+      "value": 50.35219,
+      "tag": "E",
+      "citation": {
+       "id": "E1_5",
+       "text": "Organic = total.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     },
+     "FY27E": {
+      "value": 55.101109,
+      "tag": "E",
+      "citation": {
+       "id": "E1_6",
+       "text": "Organic = total.",
+       "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+       "page_status": "unverified"
+      }
+     }
+    },
+    "ebitda": {
+     "FY25A": {
+      "value": 28.057,
+      "tag": "A",
+      "citation": {
+       "id": "A3_2",
+       "text": "Organic = total.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+       "page": 14
+      }
+     },
+     "FY26E": {
+      "value": 29.308914,
+      "tag": "C",
+      "citation": {
+       "id": "C10_6",
+       "text": "Organic = total.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 5
+      }
+     },
+     "FY27E": {
+      "value": 32.143789,
       "tag": "S",
       "citation": {
-        "id": "S2",
-        "text": "Sum of S2, S4, S6 drivers (diagnostic only).",
-        "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-        "page": 8
+       "id": "S7_3",
+       "text": "Organic = total.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
       }
+     }
     }
-  },
-  "scenarios": {
-    "bear": {
-      "lines": [
-        {
-          "name": "Natroba (U.S. product)",
-          "periods": {
-            "FY24A": {
-              "value": 11.95,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "FY25A": {
-              "value": 29.99,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "YoY": {
-              "value": 1.509623,
-              "tag": "C",
-              "citation": {
-                "id": "C1",
-                "text": "FY25A / FY24A - 1 (A2).",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "H1A": {
-              "value": 13.187,
-              "tag": "A",
-              "citation": {
-                "id": "A6",
-                "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "H2E": {
-              "value": 15.555678,
-              "tag": "S",
-              "citation": {
-                "id": "S1",
-                "text": "Unscaled H2 driver x scale C5. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            },
-            "FY26E": {
-              "value": 28.742678,
-              "tag": "C",
-              "citation": {
-                "id": "C6",
-                "text": "H1A (A6) + H2E.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "FY27E": {
-              "value": 30.113788,
-              "tag": "S",
-              "citation": {
-                "id": "S2",
-                "text": "Unscaled FY27 driver x scale C7. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            }
-          },
-          "gross_margin": {
-            "value": 0.84,
-            "tag": "A",
-            "citation": {
-              "id": "A9",
-              "text": "Line gross margin used for H2 and FY27.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        },
-        {
-          "name": "Canadian product portfolio",
-          "periods": {
-            "FY24A": {
-              "value": 14.79,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "FY25A": {
-              "value": 16.907,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "YoY": {
-              "value": 0.143137,
-              "tag": "C",
-              "citation": {
-                "id": "C1",
-                "text": "FY25A / FY24A - 1 (A2).",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "H1A": {
-              "value": 9.121,
-              "tag": "A",
-              "citation": {
-                "id": "A6",
-                "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "H2E": {
-              "value": 10.007316,
-              "tag": "S",
-              "citation": {
-                "id": "S3",
-                "text": "Unscaled H2 driver x scale C5. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            },
-            "FY26E": {
-              "value": 19.128316,
-              "tag": "C",
-              "citation": {
-                "id": "C6",
-                "text": "H1A (A6) + H2E.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "FY27E": {
-              "value": 21.438286,
-              "tag": "S",
-              "citation": {
-                "id": "S4",
-                "text": "Unscaled FY27 driver x scale C7. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            }
-          },
-          "gross_margin": {
-            "value": 0.7,
-            "tag": "A",
-            "citation": {
-              "id": "A9",
-              "text": "Line gross margin used for H2 and FY27.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        },
-        {
-          "name": "Licensing (U.S.)",
-          "periods": {
-            "FY24A": {
-              "value": 6.623,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "FY25A": {
-              "value": 3.554,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "YoY": {
-              "value": -0.463385,
-              "tag": "C",
-              "citation": {
-                "id": "C1",
-                "text": "FY25A / FY24A - 1 (A2).",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "H1A": {
-              "value": 2.264,
-              "tag": "A",
-              "citation": {
-                "id": "A6",
-                "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "H2E": {
-              "value": 1.46974,
-              "tag": "S",
-              "citation": {
-                "id": "S5",
-                "text": "Unscaled H2 driver x scale C5. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            },
-            "FY26E": {
-              "value": 3.73374,
-              "tag": "C",
-              "citation": {
-                "id": "C6",
-                "text": "H1A (A6) + H2E.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "FY27E": {
-              "value": 3.464503,
-              "tag": "S",
-              "citation": {
-                "id": "S6",
-                "text": "Unscaled FY27 driver x scale C7. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            }
-          },
-          "gross_margin": {
-            "value": 0.962575,
-            "tag": "C",
-            "citation": {
-              "id": "C8",
-              "text": "Line gross margin used for H2 and FY27.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        }
-      ],
-      "totals": {
-        "revenue": {
-          "FY24A": {
-            "value": 33.363,
-            "tag": "A",
-            "citation": {
-              "id": "A1",
-              "text": "Net revenue 2024, 2025 annual report.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "FY25A": {
-            "value": 50.451,
-            "tag": "A",
-            "citation": {
-              "id": "A1",
-              "text": "Net revenue 2025, 2025 annual report.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "YoY": {
-            "value": 0.512184,
-            "tag": "C",
-            "citation": {
-              "id": "C1",
-              "text": "A1 FY25 / FY24 - 1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "H1A": {
-            "value": 24.572,
-            "tag": "A",
-            "citation": {
-              "id": "A5",
-              "text": "Net revenue YTD Q2 2026.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 5
-            }
-          },
-          "H2E": {
-            "value": 27.032734,
-            "tag": "C",
-            "citation": {
-              "id": "C4",
-              "text": "E1 FY26 consensus (USD) - A5.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          },
-          "FY26E": {
-            "value": 51.604734,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "Low FY26 revenue consensus, Yahoo/yfinance 2026-10-22, CAD converted at C3.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          },
-          "FY27E": {
-            "value": 55.016577,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "Low FY27 revenue consensus, Yahoo/yfinance 2026-10-22, CAD converted at C3.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          }
-        },
-        "gross_margin": {
-          "FY25A": {
-            "value": 0.801213,
-            "tag": "C",
-            "citation": {
-              "id": "C9",
-              "text": "(A1 revenue - A3 cost of products sold) / revenue.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 9
-            }
-          },
-          "H1A": {
-            "value": 0.813772,
-            "tag": "A",
-            "citation": {
-              "id": "A5",
-              "text": "Gross profit 19,996 / net revenue 24,572, YTD Q2 2026.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 5
-            }
-          },
-          "FY26E": {
-            "value": 0.803853,
-            "tag": "C",
-            "citation": {
-              "id": "C10",
-              "text": "(A5 H1 gross profit + sum of H2 line revenue x line margin) / FY26 revenue.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          },
-          "FY27E": {
-            "value": 0.793165,
-            "tag": "C",
-            "citation": {
-              "id": "C10",
-              "text": "Sum of FY27 line revenue x line margin / FY27 revenue.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        },
-        "ebitda": {
-          "FY24A": {
-            "value": 15.684,
-            "tag": "A",
-            "citation": {
-              "id": "A4",
-              "text": "Adjusted EBITDA 2024 reconciliation.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "FY25A": {
-            "value": 28.057,
-            "tag": "A",
-            "citation": {
-              "id": "A4",
-              "text": "Adjusted EBITDA 2025 reconciliation.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "YoY": {
-            "value": 0.788893,
-            "tag": "C",
-            "citation": {
-              "id": "C1",
-              "text": "A4 FY25/FY24 - 1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "H1A": {
-            "value": 14.552,
-            "tag": "A",
-            "citation": {
-              "id": "A7",
-              "text": "Adjusted EBITDA six months ended June 30, 2026.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "H2E": {
-            "value": 15.772626,
-            "tag": "C",
-            "citation": {
-              "id": "C11",
-              "text": "H2 gross profit (C10 inputs) - 2 x Q2 cash opex C2.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 10
-            }
-          },
-          "FY26E": {
-            "value": 30.324626,
-            "tag": "C",
-            "citation": {
-              "id": "C11",
-              "text": "A7 + H2E. No EBITDA guidance or EBITDA consensus.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY27E": {
-            "value": 31.294986,
-            "tag": "S",
-            "citation": {
-              "id": "S7",
-              "text": "FY27 gross profit - 4 x C2 x (1 + inflation S7).",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 10
-            }
-          }
-        },
-        "ebitda_margin": {
-          "FY25A": {
-            "value": 0.556124,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "A4 / A1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "H1A": {
-            "value": 0.592219,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "A7 / A5.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY26E": {
-            "value": 0.587633,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "C11 / E1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY27E": {
-            "value": 0.568828,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "S7 / E1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          }
-        }
-      },
-      "organic": {
-        "revenue": {
-          "FY25A": {
-            "value": 50.451,
-            "tag": "A",
-            "citation": {
-              "id": "A1",
-              "text": "Organic = total; no deal in the window.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "FY26E": {
-            "value": 51.604734,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "Organic = total.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          },
-          "FY27E": {
-            "value": 55.016577,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "Organic = total.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          }
-        },
-        "ebitda": {
-          "FY25A": {
-            "value": 28.057,
-            "tag": "A",
-            "citation": {
-              "id": "A4",
-              "text": "Organic = total.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "FY26E": {
-            "value": 30.324626,
-            "tag": "C",
-            "citation": {
-              "id": "C11",
-              "text": "Organic = total.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY27E": {
-            "value": 31.294986,
-            "tag": "S",
-            "citation": {
-              "id": "S7",
-              "text": "Organic = total.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 10
-            }
-          }
-        }
-      },
-      "finagle": {
-        "note": "Operating-path leaves for the collaborative run. ebitda_basis and acquisition status are the forecast's; price, shares, rates and year-0 statements are Finagle's unless a prompt input states them.",
-        "ebitda_growth": {
-          "value": [
-            0.080822,
-            0.031999
-          ],
-          "tag": "C",
-          "citation": {
-            "id": "C13",
-            "text": "Organic adjusted EBITDA growth FY26, FY27 (A4, C11, S7).",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 13
-          }
-        },
-        "sales_growth": {
-          "value": [
-            0.022868,
-            0.066115
-          ],
-          "tag": "C",
-          "citation": {
-            "id": "C13",
-            "text": "Organic revenue growth FY26, FY27 (A1, E1).",
-            "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-          }
-        },
-        "me": {
-          "value": 0.568828,
-          "tag": "C",
-          "citation": {
-            "id": "C14",
-            "text": "FY27 EBITDA / FY27 revenue.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 13
-          }
-        },
-        "mc": {
-          "value": 0.680997,
-          "tag": "S",
-          "citation": {
-            "id": "S8",
-            "text": "Average of me and FY27 gross margin.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 9
-          }
-        },
-        "gsnext": {
-          "value": 0.05,
-          "tag": "S",
-          "citation": {
-            "id": "S9",
-            "text": "First growth after FY27; see S9.",
-            "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/663762-q2-2026/"
-          }
-        },
-        "ebitda_basis": {
-          "value": "organic",
-          "tag": "S",
-          "citation": {
-            "id": "S10",
-            "text": "The explicit path is the existing business. The Q2 acquisition process did not close, so no acquired EBITDA is in the growth rates.",
-            "url": "https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026",
-            "page_status": "unverified"
-          }
-        },
-        "acquisition_disclosure": {
-          "status": {
-            "value": "none",
-            "tag": "G",
-            "citation": {
-              "id": "G5",
-              "text": "We ultimately determined that not continuing with the process was the right decision at this time. Cipher -- and therefore, the deal did not materialize.",
-              "url": "https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026",
-              "page_status": "unverified"
-            }
-          }
-        }
-      }
+   },
+   "finagle": {
+    "sales_growth": {
+     "value": [
+      -0.0019585243227261406,
+      0.09431404220954653
+     ],
+     "tag": "C",
+     "citation": {
+      "id": "C12_5",
+      "text": "Revenue growth FY26E, FY27E off FY25A (bull).",
+      "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+      "page_status": "unverified"
+     }
     },
-    "bull": {
-      "lines": [
-        {
-          "name": "Natroba (U.S. product)",
-          "periods": {
-            "FY24A": {
-              "value": 11.95,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "FY25A": {
-              "value": 29.99,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "YoY": {
-              "value": 1.509623,
-              "tag": "C",
-              "citation": {
-                "id": "C1",
-                "text": "FY25A / FY24A - 1 (A2).",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "H1A": {
-              "value": 13.187,
-              "tag": "A",
-              "citation": {
-                "id": "A6",
-                "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "H2E": {
-              "value": 15.964144,
-              "tag": "S",
-              "citation": {
-                "id": "S1",
-                "text": "Unscaled H2 driver x scale C5. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            },
-            "FY26E": {
-              "value": 29.151144,
-              "tag": "C",
-              "citation": {
-                "id": "C6",
-                "text": "H1A (A6) + H2E.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "FY27E": {
-              "value": 37.118081,
-              "tag": "S",
-              "citation": {
-                "id": "S2",
-                "text": "Unscaled FY27 driver x scale C7. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            }
-          },
-          "gross_margin": {
-            "value": 0.86,
-            "tag": "A",
-            "citation": {
-              "id": "A9",
-              "text": "Line gross margin used for H2 and FY27.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        },
-        {
-          "name": "Canadian product portfolio",
-          "periods": {
-            "FY24A": {
-              "value": 14.79,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "FY25A": {
-              "value": 16.907,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "YoY": {
-              "value": 0.143137,
-              "tag": "C",
-              "citation": {
-                "id": "C1",
-                "text": "FY25A / FY24A - 1 (A2).",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "H1A": {
-              "value": 9.121,
-              "tag": "A",
-              "citation": {
-                "id": "A6",
-                "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "H2E": {
-              "value": 10.270091,
-              "tag": "S",
-              "citation": {
-                "id": "S3",
-                "text": "Unscaled H2 driver x scale C5. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            },
-            "FY26E": {
-              "value": 19.391091,
-              "tag": "C",
-              "citation": {
-                "id": "C6",
-                "text": "H1A (A6) + H2E.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "FY27E": {
-              "value": 26.424708,
-              "tag": "S",
-              "citation": {
-                "id": "S4",
-                "text": "Unscaled FY27 driver x scale C7. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            }
-          },
-          "gross_margin": {
-            "value": 0.71,
-            "tag": "A",
-            "citation": {
-              "id": "A9",
-              "text": "Line gross margin used for H2 and FY27.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        },
-        {
-          "name": "Licensing (U.S.)",
-          "periods": {
-            "FY24A": {
-              "value": 6.623,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2024 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "FY25A": {
-              "value": 3.554,
-              "tag": "A",
-              "citation": {
-                "id": "A2",
-                "text": "FY2025 column, segment note (Note 19), 2025 annual report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "YoY": {
-              "value": -0.463385,
-              "tag": "C",
-              "citation": {
-                "id": "C1",
-                "text": "FY25A / FY24A - 1 (A2).",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-                "page": 83
-              }
-            },
-            "H1A": {
-              "value": 2.264,
-              "tag": "A",
-              "citation": {
-                "id": "A6",
-                "text": "Six months ended June 30, 2026, segment note (Note 15), Q2 2026 report.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "H2E": {
-              "value": 1.508333,
-              "tag": "S",
-              "citation": {
-                "id": "S5",
-                "text": "Unscaled H2 driver x scale C5. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            },
-            "FY26E": {
-              "value": 3.772333,
-              "tag": "C",
-              "citation": {
-                "id": "C6",
-                "text": "H1A (A6) + H2E.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 39
-              }
-            },
-            "FY27E": {
-              "value": 4.270326,
-              "tag": "S",
-              "citation": {
-                "id": "S6",
-                "text": "Unscaled FY27 driver x scale C7. See source list.",
-                "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-                "page": 8
-              }
-            }
-          },
-          "gross_margin": {
-            "value": 0.962575,
-            "tag": "C",
-            "citation": {
-              "id": "C8",
-              "text": "Line gross margin used for H2 and FY27.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        }
-      ],
-      "totals": {
-        "revenue": {
-          "FY24A": {
-            "value": 33.363,
-            "tag": "A",
-            "citation": {
-              "id": "A1",
-              "text": "Net revenue 2024, 2025 annual report.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "FY25A": {
-            "value": 50.451,
-            "tag": "A",
-            "citation": {
-              "id": "A1",
-              "text": "Net revenue 2025, 2025 annual report.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "YoY": {
-            "value": 0.512184,
-            "tag": "C",
-            "citation": {
-              "id": "C1",
-              "text": "A1 FY25 / FY24 - 1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "H1A": {
-            "value": 24.572,
-            "tag": "A",
-            "citation": {
-              "id": "A5",
-              "text": "Net revenue YTD Q2 2026.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 5
-            }
-          },
-          "H2E": {
-            "value": 27.742568,
-            "tag": "C",
-            "citation": {
-              "id": "C4",
-              "text": "E1 FY26 consensus (USD) - A5.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          },
-          "FY26E": {
-            "value": 52.314568,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "High FY26 revenue consensus, Yahoo/yfinance 2026-10-22, CAD converted at C3.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          },
-          "FY27E": {
-            "value": 67.813115,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "High FY27 revenue consensus, Yahoo/yfinance 2026-10-22, CAD converted at C3.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          }
-        },
-        "gross_margin": {
-          "FY25A": {
-            "value": 0.801213,
-            "tag": "C",
-            "citation": {
-              "id": "C9",
-              "text": "(A1 revenue - A3 cost of products sold) / revenue.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 9
-            }
-          },
-          "H1A": {
-            "value": 0.813772,
-            "tag": "A",
-            "citation": {
-              "id": "A5",
-              "text": "Gross profit 19,996 / net revenue 24,572, YTD Q2 2026.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 5
-            }
-          },
-          "FY26E": {
-            "value": 0.811797,
-            "tag": "C",
-            "citation": {
-              "id": "C10",
-              "text": "(A5 H1 gross profit + sum of H2 line revenue x line margin) / FY26 revenue.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          },
-          "FY27E": {
-            "value": 0.808009,
-            "tag": "C",
-            "citation": {
-              "id": "C10",
-              "text": "Sum of FY27 line revenue x line margin / FY27 revenue.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 9
-            }
-          }
-        },
-        "ebitda": {
-          "FY24A": {
-            "value": 15.684,
-            "tag": "A",
-            "citation": {
-              "id": "A4",
-              "text": "Adjusted EBITDA 2024 reconciliation.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "FY25A": {
-            "value": 28.057,
-            "tag": "A",
-            "citation": {
-              "id": "A4",
-              "text": "Adjusted EBITDA 2025 reconciliation.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "YoY": {
-            "value": 0.788893,
-            "tag": "C",
-            "citation": {
-              "id": "C1",
-              "text": "A4 FY25/FY24 - 1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "H1A": {
-            "value": 14.552,
-            "tag": "A",
-            "citation": {
-              "id": "A7",
-              "text": "Adjusted EBITDA six months ended June 30, 2026.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "H2E": {
-            "value": 16.758812,
-            "tag": "C",
-            "citation": {
-              "id": "C11",
-              "text": "H2 gross profit (C10 inputs) - 2 x Q2 cash opex C2.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 10
-            }
-          },
-          "FY26E": {
-            "value": 31.310812,
-            "tag": "C",
-            "citation": {
-              "id": "C11",
-              "text": "A7 + H2E. No EBITDA guidance or EBITDA consensus.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY27E": {
-            "value": 43.365602,
-            "tag": "S",
-            "citation": {
-              "id": "S7",
-              "text": "FY27 gross profit - 4 x C2 x (1 + inflation S7).",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 10
-            }
-          }
-        },
-        "ebitda_margin": {
-          "FY25A": {
-            "value": 0.556124,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "A4 / A1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "H1A": {
-            "value": 0.592219,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "A7 / A5.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY26E": {
-            "value": 0.59851,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "C11 / E1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY27E": {
-            "value": 0.639487,
-            "tag": "C",
-            "citation": {
-              "id": "C12",
-              "text": "S7 / E1.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          }
-        }
-      },
-      "organic": {
-        "revenue": {
-          "FY25A": {
-            "value": 50.451,
-            "tag": "A",
-            "citation": {
-              "id": "A1",
-              "text": "Organic = total; no deal in the window.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 8
-            }
-          },
-          "FY26E": {
-            "value": 52.314568,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "Organic = total.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          },
-          "FY27E": {
-            "value": 67.813115,
-            "tag": "E",
-            "citation": {
-              "id": "E1",
-              "text": "Organic = total.",
-              "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-            }
-          }
-        },
-        "ebitda": {
-          "FY25A": {
-            "value": 28.057,
-            "tag": "A",
-            "citation": {
-              "id": "A4",
-              "text": "Organic = total.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
-              "page": 14
-            }
-          },
-          "FY26E": {
-            "value": 31.310812,
-            "tag": "C",
-            "citation": {
-              "id": "C11",
-              "text": "Organic = total.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 13
-            }
-          },
-          "FY27E": {
-            "value": 43.365602,
-            "tag": "S",
-            "citation": {
-              "id": "S7",
-              "text": "Organic = total.",
-              "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-              "page": 10
-            }
-          }
-        }
-      },
-      "finagle": {
-        "note": "Operating-path leaves for the collaborative run. ebitda_basis and acquisition status are the forecast's; price, shares, rates and year-0 statements are Finagle's unless a prompt input states them.",
-        "ebitda_growth": {
-          "value": [
-            0.115972,
-            0.385004
-          ],
-          "tag": "C",
-          "citation": {
-            "id": "C13",
-            "text": "Organic adjusted EBITDA growth FY26, FY27 (A4, C11, S7).",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 13
-          }
-        },
-        "sales_growth": {
-          "value": [
-            0.036938,
-            0.296257
-          ],
-          "tag": "C",
-          "citation": {
-            "id": "C13",
-            "text": "Organic revenue growth FY26, FY27 (A1, E1).",
-            "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
-          }
-        },
-        "me": {
-          "value": 0.639487,
-          "tag": "C",
-          "citation": {
-            "id": "C14",
-            "text": "FY27 EBITDA / FY27 revenue.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 13
-          }
-        },
-        "mc": {
-          "value": 0.723748,
-          "tag": "S",
-          "citation": {
-            "id": "S8",
-            "text": "Average of me and FY27 gross margin.",
-            "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
-            "page": 9
-          }
-        },
-        "gsnext": {
-          "value": 0.05,
-          "tag": "S",
-          "citation": {
-            "id": "S9",
-            "text": "First growth after FY27; see S9.",
-            "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/663762-q2-2026/"
-          }
-        },
-        "ebitda_basis": {
-          "value": "organic",
-          "tag": "S",
-          "citation": {
-            "id": "S10",
-            "text": "The explicit path is the existing business. The Q2 acquisition process did not close, so no acquired EBITDA is in the growth rates.",
-            "url": "https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026",
-            "page_status": "unverified"
-          }
-        },
-        "acquisition_disclosure": {
-          "status": {
-            "value": "none",
-            "tag": "G",
-            "citation": {
-              "id": "G5",
-              "text": "We ultimately determined that not continuing with the process was the right decision at this time. Cipher -- and therefore, the deal did not materialize.",
-              "url": "https://www.alphaspread.com/security/tsx/cph/investor-relations/earnings-call/q2-2026",
-              "page_status": "unverified"
-            }
-          }
-        }
+    "ebitda_growth": {
+     "value": [
+      0.04462039045729793,
+      0.0967239609592816
+     ],
+     "tag": "C",
+     "citation": {
+      "id": "C12_6",
+      "text": "Adjusted EBITDA growth FY26E, FY27E off FY25A (bull).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 5
+     }
+    },
+    "me": {
+     "value": 0.58336,
+     "tag": "C",
+     "citation": {
+      "id": "C13_3",
+      "text": "FY27E adjusted EBITDA / FY27E revenue (bull).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 5
+     }
+    },
+    "mc": {
+     "value": 0.696606,
+     "tag": "S",
+     "citation": {
+      "id": "S8_3",
+      "text": "Average of me and FY27E gross margin (bull).",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 10
+     }
+    },
+    "gsnext": {
+     "value": 0.01888,
+     "tag": "S",
+     "citation": {
+      "id": "S9",
+      "text": "FY2028E line build / FY2027E revenue - 1 (bull).",
+      "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/",
+      "page_status": "unverified"
+     }
+    },
+    "ebitda_basis": {
+     "value": "organic",
+     "tag": "S",
+     "citation": {
+      "id": "S10",
+      "text": "Existing business only; no acquisition in the window.",
+      "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+      "page": 11
+     }
+    },
+    "acquisition_disclosure": {
+     "status": {
+      "value": "none",
+      "tag": "G",
+      "citation": {
+       "id": "G6",
+       "text": "Acquisition opportunity ultimately did not materialize.",
+       "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+       "page": 11
       }
+     }
     }
+   }
   }
+ },
+ "sources": [
+  {
+   "id": "D1",
+   "text": "Cipher Pharmaceuticals, 2025 Annual Report (MD&A and audited consolidated financial statements), March 2026. PDF page numbers.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf"
+  },
+  {
+   "id": "D2",
+   "text": "Cipher Pharmaceuticals, Quarterly Report Q3 2026 (MD&A and unaudited interim financial statements), filed November 2026. PDF page numbers.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf"
+  },
+  {
+   "id": "D3",
+   "text": "Cipher Pharmaceuticals, Q3 2026 results press release, 12 November 2026 (HTML; no page numbers).",
+   "document": "D3",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/"
+  },
+  {
+   "id": "D4",
+   "text": "Cipher Pharmaceuticals Q3 2026 earnings call transcript, 13 November 2026, stockanalysis.com (Quartr). Third-party transcript (HTML; no page numbers).",
+   "document": "D4",
+   "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/"
+  },
+  {
+   "id": "D5",
+   "text": "Cipher Pharmaceuticals press release, 'Cipher Receives Health Canada Approval of Natroba (Spinosad)', 10 December 2026 (HTML; no page numbers).",
+   "document": "D5",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-receives-health-canada-approval-of-natroba-spinosad/"
+  },
+  {
+   "id": "D6",
+   "text": "Yahoo Finance analysis page for CPH.TO, revenue estimates pulled via yfinance on 19 December 2026 (HTML; no page numbers).",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "D7",
+   "text": "Bank of Canada Valet API, daily USD/CAD (FXUSDCAD) observations, pulled 19 December 2026.",
+   "document": "D7",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5"
+  },
+  {
+   "id": "D8",
+   "text": "Cipher Pharmaceuticals, Quarterly Report Q2 2026, filed August 2026. PDF page numbers.",
+   "document": "D8",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf"
+  },
+  {
+   "id": "D9",
+   "text": "Cipher Pharmaceuticals, Quarterly Report Q1 2026, filed May 2026. PDF page numbers.",
+   "document": "D9",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/05/Cipher-Quarterly-Report-Q1-2026.pdf"
+  },
+  {
+   "id": "D10",
+   "text": "Cipher Pharmaceuticals, Quarterly Report Q3 2025, filed November 2025. PDF page numbers.",
+   "document": "D10",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2025/11/Cipher-Quarterly-Report-Q3-2025.pdf"
+  },
+  {
+   "id": "D11",
+   "text": "Cipher Pharmaceuticals, 2024 Annual Report, March 2025. PDF page numbers.",
+   "document": "D11",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2025/03/Cipher-Annual-Report-2024.pdf"
+  },
+  {
+   "id": "D12",
+   "text": "FRED series T10YIE, 10-Year Breakeven Inflation Rate, CSV downloaded with curl on 19 December 2026.",
+   "document": "D12",
+   "url": "https://fred.stlouisfed.org/series/T10YIE"
+  },
+  {
+   "id": "A1",
+   "text": "Net revenue 50,451 / 33,363 (2025 / 2024, thousands USD). D1, p.8.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8
+  },
+  {
+   "id": "A2",
+   "text": "Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 83
+  },
+  {
+   "id": "A3",
+   "text": "Adjusted EBITDA 28,057 / 15,684 / 12,719 (2025 / 2024 / 2023). D1, p.14.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 14
+  },
+  {
+   "id": "A4",
+   "text": "Cost of products sold 10,029 / 9,260 (2025 / 2024); gross profit = net revenue - cost of products sold. D1, p.9.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 9
+  },
+  {
+   "id": "A5",
+   "text": "Segment note, nine months ended September 30, 2026 (2025): Canada Product revenue 13,454 (12,716); U.S. Product revenue 20,326 (22,544); Licensing revenue 3,492 (2,973); Total net revenue 37,272 (38,233). D2, p.41.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41
+  },
+  {
+   "id": "A6",
+   "text": "Key performance measures YTD 2026: Net revenue 37,272; Gross profit 30,353; Adjusted EBITDA 21,789. D2, p.5.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5
+  },
+  {
+   "id": "A7",
+   "text": "Segment note, three months ended September 30, 2026 (2025): Canada Product revenue 4,333 (3,973); U.S. Product revenue 7,139 (8,100); Licensing revenue 1,228 (760). D2, p.41.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41
+  },
+  {
+   "id": "A8",
+   "text": "Segment note Q1 2026 (Q1 2025): Canada Product revenue 4,493 (4,605); U.S. Product revenue 6,898 (6,679); Licensing revenue 1,114 (735). D9, segment note.",
+   "document": "D9",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/05/Cipher-Quarterly-Report-Q1-2026.pdf"
+  },
+  {
+   "id": "A9",
+   "text": "Segment note, three and six months ended June 30, 2026 (2025): Q2 Canada 4,628 (4,138); Q2 U.S. product 6,289 (7,765); Q2 licensing 1,150 (1,478). D8, p.39.",
+   "document": "D8",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/08/Cipher-Quarterly-Report-Q2-2026.pdf",
+   "page": 39
+  },
+  {
+   "id": "A10",
+   "text": "Segment note, nine months ended September 30, 2024: Canada Product revenue 10,788; U.S. Product revenue 5,480; Licensing revenue 5,273. Segment note, three months ended September 30, 2024: Canada 3,835; U.S. product 5,480; Licensing 1,055. D10 (Q3 2025 report comparative segment note).",
+   "document": "D10",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2025/11/Cipher-Quarterly-Report-Q3-2025.pdf"
+  },
+  {
+   "id": "A11",
+   "text": "Quarterly Adjusted EBITDA: Q3 2024 4,086; Q4 2024 4,966; Q1 2025 6,186; Q2 2025 7,586; Q3 2025 7,317; Q4 2025 6,968; Q1 2026 7,710; Q2 2026 6,842; Q3 2026 7,237 (thousands USD). D2 p.5; D10 p.5; D1 p.5.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5
+  },
+  {
+   "id": "A12",
+   "text": "SG&A breakdown Q3 2026: Salaries and benefits 1,294; Share-based compensation 230; Acquisition, restructuring and other costs 12; Professional fees 510; Selling and marketing 940; Recovery of legal costs (2,172); Other general and administrative 358; Total 1,172. Research and development 18. D2, pp.9, 11.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11
+  },
+  {
+   "id": "A13",
+   "text": "Gross margin on Natroba and its authorized generic Spinosad was 86% for the nine months ended September 30, 2026; Gross margin on the Company's Canadian product portfolio was 71% for the nine months ended September 30, 2026. D2, p.10.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10
+  },
+  {
+   "id": "A14",
+   "text": "Depreciation and amortization for 2025 ... includes $6.9 million for amortization of intangible assets and $0.3 million for depreciation of property and equipment (D&A 7,232). D1, MD&A; cash flow statement D1.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf"
+  },
+  {
+   "id": "A15",
+   "text": "Depreciation and amortization for the nine months ended September 30, 2026 ... includes $5.2 million for amortization of intangible assets and $0.2 million for depreciation of property and equipment (Q3: $1.7 million and $0.1 million). D2, p.10.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10
+  },
+  {
+   "id": "A16",
+   "text": "Balance sheet at December 31, 2025: Cash and cash equivalents 7,493; Accounts receivable 11,206; Inventory 8,190; Prepaid expenses 1,158; Accounts payable and accrued liabilities 6,391; Income taxes payable 7; Interest payable 6; Contract liabilities 18,349; Long-term debt 5,000; lease obligations 289 current + 216 non-current. D1, p.53.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 53
+  },
+  {
+   "id": "A17",
+   "text": "Balance sheet at September 30, 2026: Cash and cash equivalents 15,327; Trade and other receivables 18,453; Inventory 8,231; Prepaid 1,005; Accounts payable and accrued liabilities 6,362; Contract liabilities 14,941; Long-term debt nil; lease obligations 304 + 340; Deferred tax assets 39,292. D2, p.27.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 27
+  },
+  {
+   "id": "A18",
+   "text": "As at September 30, 2026, the Company had 25,231,012 common shares issued and outstanding, compared to 25,281,181 common shares as at December 31, 2025. D2, p.18.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 18
+  },
+  {
+   "id": "A19",
+   "text": "The Company has available total recognized and unrecognized non-capital losses of $135,637 (2024 $154,382) ... The non-capital losses expire in varying amounts from 2029 to 2040. D1, p.81 (note 17). Statutory rate 26.5%.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 81
+  },
+  {
+   "id": "A20",
+   "text": "Cash flow FY2025: Purchase of property and equipment (28); Purchase of intangible assets (173); Payment of lease obligations (306); Purchase of common shares under a common share repurchase plan (5,381). D1, cash flow statement.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf"
+  },
+  {
+   "id": "A21",
+   "text": "Cash flow nine months 2026: Purchase of property and equipment (12); Purchase of intangible assets (817); Payment of lease obligations (254); Repayment of long-term debt (5,000); Purchase of common shares (2,086). D2, p.30.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 30
+  },
+  {
+   "id": "A22",
+   "text": "In October 2026, Cipher received payment of $5.7 million in respect of the compensatory damages, attorneys' fees and expenses, and related interest ... total cash balance to approximately $20.0 million following the end of the quarter. D3.",
+   "document": "D3",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/"
+  },
+  {
+   "id": "A23",
+   "text": "As of March 30, 2026, the balance on the Company's revolving credit facility had been reduced to $nil and remains $nil as of September 30, 2026. D2, p.7.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 7
+  },
+  {
+   "id": "A24",
+   "text": "Adjusted EBITDA reconciliation, nine months 2026: Arbitration related costs and recoveries (4,453); Acquisition, restructuring and other costs 271; Share-based compensation 857. D2, p.15.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 15
+  },
+  {
+   "id": "A25",
+   "text": "Product revenue from Natroba ... decreased by $1.0 million or 12% to $7.1 million for the three months ended September 30, 2026 ... due to lower sales volumes to Medicaid covered patients in 2026 ... arising from reductions in the number of covered lives under Medicaid programs. D2, p.9.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 9
+  },
+  {
+   "id": "A26",
+   "text": "No amounts have been recognized for the 15% royalty, as the Company requires additional information to reliably estimate the royalty earned to-date. D3.",
+   "document": "D3",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/"
+  },
+  {
+   "id": "G1",
+   "text": "Business Strategy & Outlook in the Q3 2026 release lists focus areas only (Driving market share growth of Natroba; Acquiring or in-licensing complementary products; Out-licensing; Health Canada approval for Natroba). No numeric revenue or EBITDA outlook. D3; D2 searched.",
+   "document": "D3",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/"
+  },
+  {
+   "id": "G2",
+   "text": "Interim CEO: 'The commercial initiatives we put in place this year, including expanded awareness campaigns and broader retail pharmacy availability, are beginning to take effect, and we expect them to continue to gain traction as we work through the impact of lower Medicaid enrollment.' D3, 12 November 2026.",
+   "document": "D3",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/"
+  },
+  {
+   "id": "G3",
+   "text": "Interim CEO: 'we expect this expanded coverage to continue contributing to market share growth over time, particularly in key markets where a sizable portion of the patient population has drug coverage through publicly funded drug plans'; 'we expect this expanded access to support further growth of the product.' D4, 13 November 2026.",
+   "document": "D4",
+   "url": "https://stockanalysis.com/quote/tsx/CPH/transcripts/731193-q3-2026/"
+  },
+  {
+   "id": "G4",
+   "text": "Licensing revenue ... increase ... primarily attributable to higher product shipments on which the Company earns revenue from supplying product, partially offset by lower royalty revenue. D2, p.8.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 8
+  },
+  {
+   "id": "G5",
+   "text": "Health Canada has issued a Notice of Compliance (NOC), approving Natroba (Spinosad) topical suspension, for the treatment of two indications: (i) head lice, and (ii) scabies. ... which we intend to leverage in making this highly effective treatment for head lice and scabies available to Canadians. D5, 10 December 2026. No launch date or dollar amount given.",
+   "document": "D5",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-receives-health-canada-approval-of-natroba-spinosad/"
+  },
+  {
+   "id": "G6",
+   "text": "Interim CEO, Q2 2026 call: 'we ultimately determined that not continuing with the process was the right decision at this time ... the deal did not materialize.' Q3 2026 MD&A: acquisition costs related to 'an acquisition opportunity, which ultimately did not materialize.' D2, p.11.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11
+  },
+  {
+   "id": "G7",
+   "text": "During Q3 2026, the Company implemented a stocking program to make Natroba and/or its authorized generic Spinosad available at all Walmart pharmacy locations across the U.S. D3. President on the call declined to quantify the stocking share of Q3 sequential growth. D4.",
+   "document": "D3",
+   "url": "https://www.cipherpharma.com/press-releases/cipher-pharmaceuticals-reports-third-quarter-2026-results/"
+  },
+  {
+   "id": "E1",
+   "text": "Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "E2",
+   "text": "Yahoo Finance revenue consensus used in the 29 October 2026 case, CAD: FY2026 avg 70,849,480 (70,297,000-71,263,950); FY2027 avg 81,352,800 (74,944,680-92,376,380). Converted then at 1.3622.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "S1",
+   "text": "Natroba Q4 2026E unscaled = Q4 2025 7.446 x (1 + nine-month 2026 YoY -9.8%). Why: the Medicaid covered-lives loss is structural (A25) and still drove Q3 (-12% YoY); the 14% sequential Q3 rise includes an unquantified Walmart stocking program (G7), so the nine-month rate is used rather than a rebound. Volume effect."
+  },
+  {
+   "id": "S2",
+   "text": "Canadian portfolio Q4 2026E unscaled = Q4 2025 4.191 x (1 + 9.0%). Why: Q2 and Q3 2026 grew 11.8% and 9.1% YoY, and public listings took effect in B.C. (17 Aug), Quebec (27 Aug) and Alberta (1 Oct 2026) (G3); +9% holds about the Q3 rate into Q4. Volume effect."
+  },
+  {
+   "id": "S3",
+   "text": "Licensing Q4 2026E unscaled = nine-month 2026 quarterly average 3.492 / 3 = 1.164. Why: 2026 licensing is running above 2025 on partner shipments that are variable period to period (G4); the 2026 run rate is the best guide for Q4."
+  },
+  {
+   "id": "S4",
+   "text": "Natroba FY2027E unscaled = FY2026E unscaled x 1.00. Why: Medicaid pressure persists while commercial-channel initiatives gain traction (G2); a flat year balances the two. Q3 sequential improvement is not extrapolated because the Walmart stocking share is undisclosed (G7)."
+  },
+  {
+   "id": "S5",
+   "text": "Canadian portfolio FY2027E unscaled = FY2026E unscaled x 1.10. Why: first full year of public drug plan coverage in B.C., Quebec and Alberta, where management expects expanded access to support further growth and market share gains (G3). Volume effect. Keeps the prior case's +10%."
+  },
+  {
+   "id": "S6",
+   "text": "Licensing FY2027E unscaled = FY2026E unscaled x 0.95. Why: Absorica portfolio faces a competitive landscape with reduced net selling prices (G4); shipments are lumpy. The Absorica LD Canada 15% royalty is not added: not recognized and not estimable (A26), and the consensus total would include any analyst estimate of it."
+  },
+  {
+   "id": "S7",
+   "text": "FY2027E cash operating cost = 4 x Q3 2026 cash opex 3.120 x (1 + inflation). Base +3%, bear +8%, bull 0%. Why: Q3 cash opex is above the Q1-Q2 average because selling and marketing rose for Natroba awareness and Epuris coverage (A12); +3% is wage and price inflation on that higher run rate. No cost is added for a Natroba Canada launch; management plans to use the existing Canadian infrastructure (G5)."
+  },
+  {
+   "id": "S8",
+   "text": "mc = average of me and the FY2027E gross margin, per scenario. Judgment for the fade margin."
+  },
+  {
+   "id": "S9",
+   "text": "gsnext (FY2028E) = FY2027E line build carried one more year on the base-case (scaled) FY2027E lines: Natroba flat (S4), Canada +6% (coverage gains mature after the first full public-listing year), licensing -5% (S6); Natroba Canada not added because no launch date or amount was given (G5). Company gsnext = FY2028E total / FY2027E revenue - 1."
+  },
+  {
+   "id": "S10",
+   "text": "ebitda_basis = organic. No acquisition has closed; the Q2 2026 process did not materialize (G6) and no deal is in the window."
+  },
+  {
+   "id": "S11",
+   "text": "Bear uses Q3 2025 line gross margins for Natroba and Canada (84% and 70%, prior case A9 basis) instead of nine-month 2026 86% and 71%; base and bull hold nine-month 2026 margins."
+  },
+  {
+   "id": "S12",
+   "text": "Piclidenoson milestone probability 0.5: payable only if clinical and regulatory milestones are met; interim analysis results expected Q1 2027; no source states a probability."
+  },
+  {
+   "id": "S13",
+   "text": "Piclidenoson milestone date 2027-12-31: the filing gives no payment date; a source that gives only a year-equivalent window (results in Q1 2027, submissions later) is placed at the FY2027 year-end."
+  },
+  {
+   "id": "S14",
+   "text": "Bear/bull revenue totals = Yahoo consensus low/high for each year (E1), converted at C1. Scenario levers: consensus range position, line gross margins (bear), FY2027 cash-opex inflation."
+  },
+  {
+   "id": "E3",
+   "text": "Bank of Canada daily USD/CAD rate 1.4426 on 18 December 2026 (1.4449 on 17 December). D7.",
+   "document": "D7",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5"
+  },
+  {
+   "id": "C1",
+   "text": "FX = Bank of Canada USD/CAD 1.4426 on 18 December 2026 (E3). Yahoo shows the consensus in CAD; spot is used because the estimates are current CAD figures. The prior case used Yahoo's FY25 implied rate 1.3622.",
+   "document": "D7",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5",
+   "inputs": [
+    "E3",
+    "E1"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "YoY = current / prior - 1.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8,
+   "inputs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Consensus in USD = CAD consensus (E1) / FX (C1).",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "E1",
+    "C1"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Q4 2026E revenue = FY2026E consensus in USD (C3) - nine-month 2026 revenue (A6).",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C3",
+    "A6"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Q3 2026 cash operating cost = Q3 gross profit (12.700 - 2.343 = 10.357) - Q3 adjusted EBITDA 7.237 = 3.120. Equivalent: SG&A 1.172 + legal-cost recovery 2.172 - SBC 0.230 - acquisition costs 0.012 + R&D 0.018 = 3.120 (A12).",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "A12",
+    "A6"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Licensing gross margin = (9M gross profit 30.353 - 20.326 x 86% - 13.454 x 71%) / 3.492 = 0.9508. Residual; uses rounded A13 margins.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10,
+   "inputs": [
+    "A6",
+    "A5",
+    "A13"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Gross margin = gross profit / net revenue.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 9,
+   "inputs": [
+    "A1",
+    "A4",
+    "A6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Forecast gross margin = sum of line revenue x line margin / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10,
+   "inputs": [
+    "A13",
+    "C7"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C5",
+    "A6",
+    "C9"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Adjusted EBITDA margin = adjusted EBITDA / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "C10",
+    "C3"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Growth rates from A1, A3, C3, C10.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "A1",
+    "A3",
+    "C3",
+    "C10",
+    "S7"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "me = FY27E adjusted EBITDA / FY27E revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "S7",
+    "E1"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Scale factors: Q4 = Q4E total (C4) / sum of unscaled Q4 lines; FY27 = FY27E consensus USD / sum of unscaled FY27 lines.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C4",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "C3"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Unscaled bottom-up revenue: FY26E = 9MA + unscaled Q4 lines; FY27E = sum of unscaled FY27 lines.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "Unscaled bottom-up EBITDA = revenue x line margins - cash opex on the unscaled revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C15",
+    "C5",
+    "S7",
+    "A13"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "Views ratios = view / base.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C15",
+    "C3",
+    "C16"
+   ]
+  },
+  {
+   "id": "A27",
+   "text": "The Company has development and regulatory milestone payments of CDN$1.0 million related to its near-term pipeline product, Piclidenoson, that become payable upon achievement of certain clinical trial and regulatory approval metrics. D2, p.18.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 18
+  },
+  {
+   "id": "A13_2",
+   "text": "Gross margin on Natroba and its authorized generic Spinosad was 86% for the nine months ended September 30, 2026; Gross margin on the Company's Canadian product portfolio was 71% for the nine months ended September 30, 2026. D2, p.10.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10
+  },
+  {
+   "id": "A1_2",
+   "text": "Net revenue 50,451 / 33,363 (2025 / 2024, thousands USD). D1, p.8.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8
+  },
+  {
+   "id": "A2_2",
+   "text": "Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 83
+  },
+  {
+   "id": "A2_3",
+   "text": "Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 83
+  },
+  {
+   "id": "A2_4",
+   "text": "Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 83
+  },
+  {
+   "id": "A2_5",
+   "text": "Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 83
+  },
+  {
+   "id": "A2_6",
+   "text": "Segment note 19: Canada Product revenue 16,907 / 14,790; U.S. Product revenue 29,990 / 11,950; Licensing revenue 3,554 / 6,623; Total net revenue 50,451 / 33,363 (2025 / 2024). D1, p.83.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 83
+  },
+  {
+   "id": "A3_2",
+   "text": "Adjusted EBITDA 28,057 / 15,684 / 12,719 (2025 / 2024 / 2023). D1, p.14.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 14
+  },
+  {
+   "id": "A5_2",
+   "text": "Segment note, nine months ended September 30, 2026 (2025): Canada Product revenue 13,454 (12,716); U.S. Product revenue 20,326 (22,544); Licensing revenue 3,492 (2,973); Total net revenue 37,272 (38,233). D2, p.41.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41
+  },
+  {
+   "id": "A5_3",
+   "text": "Segment note, nine months ended September 30, 2026 (2025): Canada Product revenue 13,454 (12,716); U.S. Product revenue 20,326 (22,544); Licensing revenue 3,492 (2,973); Total net revenue 37,272 (38,233). D2, p.41.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41
+  },
+  {
+   "id": "A6_2",
+   "text": "Key performance measures YTD 2026: Net revenue 37,272; Gross profit 30,353; Adjusted EBITDA 21,789. D2, p.5.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5
+  },
+  {
+   "id": "C10_2",
+   "text": "Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C5",
+    "A6",
+    "C9"
+   ]
+  },
+  {
+   "id": "C10_3",
+   "text": "Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C5",
+    "A6",
+    "C9"
+   ]
+  },
+  {
+   "id": "C10_4",
+   "text": "Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C5",
+    "A6",
+    "C9"
+   ]
+  },
+  {
+   "id": "C10_5",
+   "text": "Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C5",
+    "A6",
+    "C9"
+   ]
+  },
+  {
+   "id": "C10_6",
+   "text": "Q4E adjusted EBITDA = Q4E gross profit - Q3 cash opex (C5); FY26E = 9M adjusted EBITDA + Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C5",
+    "A6",
+    "C9"
+   ]
+  },
+  {
+   "id": "C11_2",
+   "text": "Adjusted EBITDA margin = adjusted EBITDA / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "C10",
+    "C3"
+   ]
+  },
+  {
+   "id": "C11_3",
+   "text": "Adjusted EBITDA margin = adjusted EBITDA / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "C10",
+    "C3"
+   ]
+  },
+  {
+   "id": "C11_4",
+   "text": "Adjusted EBITDA margin = adjusted EBITDA / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "C10",
+    "C3"
+   ]
+  },
+  {
+   "id": "C11_5",
+   "text": "Adjusted EBITDA margin = adjusted EBITDA / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "C10",
+    "C3"
+   ]
+  },
+  {
+   "id": "C11_6",
+   "text": "Adjusted EBITDA margin = adjusted EBITDA / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "C10",
+    "C3"
+   ]
+  },
+  {
+   "id": "C12_2",
+   "text": "Growth rates from A1, A3, C3, C10.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "A1",
+    "A3",
+    "C3",
+    "C10",
+    "S7"
+   ]
+  },
+  {
+   "id": "C12_3",
+   "text": "Growth rates from A1, A3, C3, C10.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "A1",
+    "A3",
+    "C3",
+    "C10",
+    "S7"
+   ]
+  },
+  {
+   "id": "C12_4",
+   "text": "Growth rates from A1, A3, C3, C10.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "A1",
+    "A3",
+    "C3",
+    "C10",
+    "S7"
+   ]
+  },
+  {
+   "id": "C12_5",
+   "text": "Growth rates from A1, A3, C3, C10.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "A1",
+    "A3",
+    "C3",
+    "C10",
+    "S7"
+   ]
+  },
+  {
+   "id": "C12_6",
+   "text": "Growth rates from A1, A3, C3, C10.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "A1",
+    "A3",
+    "C3",
+    "C10",
+    "S7"
+   ]
+  },
+  {
+   "id": "C13_2",
+   "text": "me = FY27E adjusted EBITDA / FY27E revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "S7",
+    "E1"
+   ]
+  },
+  {
+   "id": "C13_3",
+   "text": "me = FY27E adjusted EBITDA / FY27E revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 5,
+   "inputs": [
+    "S7",
+    "E1"
+   ]
+  },
+  {
+   "id": "C14_2",
+   "text": "Scale factors: Q4 = Q4E total (C4) / sum of unscaled Q4 lines; FY27 = FY27E consensus USD / sum of unscaled FY27 lines.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C4",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "C3"
+   ]
+  },
+  {
+   "id": "C15_2",
+   "text": "Unscaled bottom-up revenue: FY26E = 9MA + unscaled Q4 lines; FY27E = sum of unscaled FY27 lines.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ]
+  },
+  {
+   "id": "C16_2",
+   "text": "Unscaled bottom-up EBITDA = revenue x line margins - cash opex on the unscaled revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 11,
+   "inputs": [
+    "C15",
+    "C5",
+    "S7",
+    "A13"
+   ]
+  },
+  {
+   "id": "C17_2",
+   "text": "Views ratios = view / base.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C15",
+    "C3",
+    "C16"
+   ]
+  },
+  {
+   "id": "C17_3",
+   "text": "Views ratios = view / base.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C15",
+    "C3",
+    "C16"
+   ]
+  },
+  {
+   "id": "C2_2",
+   "text": "YoY = current / prior - 1.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8,
+   "inputs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "id": "C2_3",
+   "text": "YoY = current / prior - 1.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8,
+   "inputs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "id": "C2_4",
+   "text": "YoY = current / prior - 1.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8,
+   "inputs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "id": "C2_5",
+   "text": "YoY = current / prior - 1.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 8,
+   "inputs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "id": "C4_2",
+   "text": "Q4 2026E revenue = FY2026E consensus in USD (C3) - nine-month 2026 revenue (A6).",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C3",
+    "A6"
+   ]
+  },
+  {
+   "id": "C4_3",
+   "text": "Q4 2026E revenue = FY2026E consensus in USD (C3) - nine-month 2026 revenue (A6).",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/",
+   "inputs": [
+    "C3",
+    "A6"
+   ]
+  },
+  {
+   "id": "C6_2",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_3",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_4",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_5",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_6",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_7",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_8",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C6_9",
+   "text": "Line FY26E = 9MA (A5) + scaled Q4E.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 41,
+   "inputs": [
+    "A5"
+   ]
+  },
+  {
+   "id": "C8_2",
+   "text": "Gross margin = gross profit / net revenue.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 9,
+   "inputs": [
+    "A1",
+    "A4",
+    "A6"
+   ]
+  },
+  {
+   "id": "C8_3",
+   "text": "Gross margin = gross profit / net revenue.",
+   "document": "D1",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/03/Cipher-Annual-Report-2025.pdf",
+   "page": 9,
+   "inputs": [
+    "A1",
+    "A4",
+    "A6"
+   ]
+  },
+  {
+   "id": "C9_2",
+   "text": "Forecast gross margin = sum of line revenue x line margin / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10,
+   "inputs": [
+    "A13",
+    "C7"
+   ]
+  },
+  {
+   "id": "C9_3",
+   "text": "Forecast gross margin = sum of line revenue x line margin / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10,
+   "inputs": [
+    "A13",
+    "C7"
+   ]
+  },
+  {
+   "id": "C9_4",
+   "text": "Forecast gross margin = sum of line revenue x line margin / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10,
+   "inputs": [
+    "A13",
+    "C7"
+   ]
+  },
+  {
+   "id": "C9_5",
+   "text": "Forecast gross margin = sum of line revenue x line margin / revenue.",
+   "document": "D2",
+   "url": "https://www.cipherpharma.com/wp-content/uploads/2026/11/Cipher-Quarterly-Report-Q3-2026.pdf",
+   "page": 10,
+   "inputs": [
+    "A13",
+    "C7"
+   ]
+  },
+  {
+   "id": "E1_2",
+   "text": "Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "E1_3",
+   "text": "Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "E1_4",
+   "text": "Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "E1_5",
+   "text": "Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "E1_6",
+   "text": "Yahoo Finance revenue consensus CPH.TO, CAD, yfinance 19 December 2026: current year (FY2026) avg 71,484,600, low 69,881,790, high 72,638,070, 4 analysts; next year (FY2027) avg 75,486,970, low 71,550,660, high 79,488,860, 4 analysts; yearAgoRevenue 68,725,360. No FY2028 estimate shown. No EBITDA consensus. D6.",
+   "document": "D6",
+   "url": "https://finance.yahoo.com/quote/CPH.TO/analysis/"
+  },
+  {
+   "id": "S11_2",
+   "text": "Bear uses Q3 2025 line gross margins for Natroba and Canada (84% and 70%, prior case A9 basis) instead of nine-month 2026 86% and 71%; base and bull hold nine-month 2026 margins."
+  },
+  {
+   "id": "S1_2",
+   "text": "Natroba Q4 2026E unscaled = Q4 2025 7.446 x (1 + nine-month 2026 YoY -9.8%). Why: the Medicaid covered-lives loss is structural (A25) and still drove Q3 (-12% YoY); the 14% sequential Q3 rise includes an unquantified Walmart stocking program (G7), so the nine-month rate is used rather than a rebound. Volume effect."
+  },
+  {
+   "id": "S1_3",
+   "text": "Natroba Q4 2026E unscaled = Q4 2025 7.446 x (1 + nine-month 2026 YoY -9.8%). Why: the Medicaid covered-lives loss is structural (A25) and still drove Q3 (-12% YoY); the 14% sequential Q3 rise includes an unquantified Walmart stocking program (G7), so the nine-month rate is used rather than a rebound. Volume effect."
+  },
+  {
+   "id": "S2_2",
+   "text": "Canadian portfolio Q4 2026E unscaled = Q4 2025 4.191 x (1 + 9.0%). Why: Q2 and Q3 2026 grew 11.8% and 9.1% YoY, and public listings took effect in B.C. (17 Aug), Quebec (27 Aug) and Alberta (1 Oct 2026) (G3); +9% holds about the Q3 rate into Q4. Volume effect."
+  },
+  {
+   "id": "S2_3",
+   "text": "Canadian portfolio Q4 2026E unscaled = Q4 2025 4.191 x (1 + 9.0%). Why: Q2 and Q3 2026 grew 11.8% and 9.1% YoY, and public listings took effect in B.C. (17 Aug), Quebec (27 Aug) and Alberta (1 Oct 2026) (G3); +9% holds about the Q3 rate into Q4. Volume effect."
+  },
+  {
+   "id": "S3_2",
+   "text": "Licensing Q4 2026E unscaled = nine-month 2026 quarterly average 3.492 / 3 = 1.164. Why: 2026 licensing is running above 2025 on partner shipments that are variable period to period (G4); the 2026 run rate is the best guide for Q4."
+  },
+  {
+   "id": "S3_3",
+   "text": "Licensing Q4 2026E unscaled = nine-month 2026 quarterly average 3.492 / 3 = 1.164. Why: 2026 licensing is running above 2025 on partner shipments that are variable period to period (G4); the 2026 run rate is the best guide for Q4."
+  },
+  {
+   "id": "S4_2",
+   "text": "Natroba FY2027E unscaled = FY2026E unscaled x 1.00. Why: Medicaid pressure persists while commercial-channel initiatives gain traction (G2); a flat year balances the two. Q3 sequential improvement is not extrapolated because the Walmart stocking share is undisclosed (G7)."
+  },
+  {
+   "id": "S4_3",
+   "text": "Natroba FY2027E unscaled = FY2026E unscaled x 1.00. Why: Medicaid pressure persists while commercial-channel initiatives gain traction (G2); a flat year balances the two. Q3 sequential improvement is not extrapolated because the Walmart stocking share is undisclosed (G7)."
+  },
+  {
+   "id": "S5_2",
+   "text": "Canadian portfolio FY2027E unscaled = FY2026E unscaled x 1.10. Why: first full year of public drug plan coverage in B.C., Quebec and Alberta, where management expects expanded access to support further growth and market share gains (G3). Volume effect. Keeps the prior case's +10%."
+  },
+  {
+   "id": "S5_3",
+   "text": "Canadian portfolio FY2027E unscaled = FY2026E unscaled x 1.10. Why: first full year of public drug plan coverage in B.C., Quebec and Alberta, where management expects expanded access to support further growth and market share gains (G3). Volume effect. Keeps the prior case's +10%."
+  },
+  {
+   "id": "S6_2",
+   "text": "Licensing FY2027E unscaled = FY2026E unscaled x 0.95. Why: Absorica portfolio faces a competitive landscape with reduced net selling prices (G4); shipments are lumpy. The Absorica LD Canada 15% royalty is not added: not recognized and not estimable (A26), and the consensus total would include any analyst estimate of it."
+  },
+  {
+   "id": "S6_3",
+   "text": "Licensing FY2027E unscaled = FY2026E unscaled x 0.95. Why: Absorica portfolio faces a competitive landscape with reduced net selling prices (G4); shipments are lumpy. The Absorica LD Canada 15% royalty is not added: not recognized and not estimable (A26), and the consensus total would include any analyst estimate of it."
+  },
+  {
+   "id": "S7_2",
+   "text": "FY2027E cash operating cost = 4 x Q3 2026 cash opex 3.120 x (1 + inflation). Base +3%, bear +8%, bull 0%. Why: Q3 cash opex is above the Q1-Q2 average because selling and marketing rose for Natroba awareness and Epuris coverage (A12); +3% is wage and price inflation on that higher run rate. No cost is added for a Natroba Canada launch; management plans to use the existing Canadian infrastructure (G5)."
+  },
+  {
+   "id": "S7_3",
+   "text": "FY2027E cash operating cost = 4 x Q3 2026 cash opex 3.120 x (1 + inflation). Base +3%, bear +8%, bull 0%. Why: Q3 cash opex is above the Q1-Q2 average because selling and marketing rose for Natroba awareness and Epuris coverage (A12); +3% is wage and price inflation on that higher run rate. No cost is added for a Natroba Canada launch; management plans to use the existing Canadian infrastructure (G5)."
+  },
+  {
+   "id": "S8_2",
+   "text": "mc = average of me and the FY2027E gross margin, per scenario. Judgment for the fade margin."
+  },
+  {
+   "id": "S8_3",
+   "text": "mc = average of me and the FY2027E gross margin, per scenario. Judgment for the fade margin."
+  },
+  {
+   "id": "S9_2",
+   "text": "gsnext (FY2028E) = FY2027E line build carried one more year on the base-case (scaled) FY2027E lines: Natroba flat (S4), Canada +6% (coverage gains mature after the first full public-listing year), licensing -5% (S6); Natroba Canada not added because no launch date or amount was given (G5). Company gsnext = FY2028E total / FY2027E revenue - 1."
+  }
+ ]
 }
