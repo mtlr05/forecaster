@@ -30,6 +30,12 @@ _FROM_FORECAST = {
     "ebitda_basis": "forecast.ebitda_basis",
 }
 
+# Year-0 figures the growth rates compound from. Copied from organic, or totals.
+_YEAR0 = {
+    "revenue": "baseline.revenue",
+    "ebitda": "baseline.ebitda",
+}
+
 # Plain case fields. Finagle does not store these as leaves.
 _PLAIN = {"year", "path", "ticker"}
 
@@ -61,6 +67,9 @@ def check_request(request, forecast=None):
                 errors.append(
                     "forecaster.%s.%s needs value, tag, and evidence" % (name, path)
                 )
+        for path in _YEAR0.values():
+            if path not in block:
+                errors.append("forecaster.%s is missing %s" % (name, path))
     prompt = request.get("prompt_inputs", [])
     if not isinstance(prompt, list):
         errors.append("prompt_inputs must be a list")
@@ -99,6 +108,11 @@ def forecast_mismatches(request, forecast):
         if expected is None:
             errors.append("forecast has no finagle block for %s" % name)
             continue
+        year0 = _year0_values(forecast, name)
+        if year0 is None:
+            errors.append("forecast has no year-0 revenue and EBITDA for %s" % name)
+        else:
+            expected.update(year0)
         for path, fact in block.items():
             if not _is_fact(fact):
                 continue
@@ -717,6 +731,37 @@ def _forecast_leaves(forecast, scenario):
     if isinstance(disclosure, dict) and "status" in disclosure:
         found["forecast.acquisition_disclosure.status"] = _unwrap(disclosure["status"])
     return found
+
+
+def _year0_values(forecast, scenario):
+    """Year-0 revenue and EBITDA for one scenario, from organic or totals."""
+    baseline = forecast.get("baseline_period")
+    if not baseline:
+        return None
+    series = _year0_block(forecast, scenario)
+    if not isinstance(series, dict):
+        return None
+    found = {}
+    for metric, path in _YEAR0.items():
+        node = (series.get(metric) or {}).get(baseline)
+        if node is None:
+            return None
+        found[path] = _unwrap(node)
+    return found
+
+
+def _year0_block(forecast, scenario):
+    if scenario != "base":
+        node = (forecast.get("scenarios") or {}).get(scenario)
+        if isinstance(node, dict) and isinstance(node.get("organic"), dict):
+            return node["organic"]
+        if isinstance(node, dict) and isinstance(node.get("totals"), dict) and not node.get("organic"):
+            return node["totals"]
+    if isinstance(forecast.get("organic"), dict):
+        return forecast["organic"]
+    if isinstance(forecast.get("totals"), dict):
+        return forecast["totals"]
+    return None
 
 
 def _finagle_block(forecast, scenario):
